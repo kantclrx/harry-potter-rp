@@ -8,9 +8,9 @@
 
 ## The gift (what Kant knows)
 - He sees how a spell is built. To him it is like the back of an open clock: wheels, springs, something driving it, something it stops against. He calls it เฟือง. It also has a beat he can hear.
-- He has known since he was 6. He knows his mother is a witch who stopped; she forbids the subject and will not say why. She does not know how much he has taught himself.
+- He has known since he was 6. He knows his mother is a witch who stopped; she forbids the subject and will not say why. She learned part of it on 24 Jul 1991 (T2).
 - Without a wand he can: nudge small things, still or start a small mechanism, hold or wind a spell that is already there.
-- A spell runs round the house. It was running down; he has quietly wound it for about a year. His mother does not know.
+- A spell runs round the house. It was running down; he has quietly wound it for about a year. His mother found out on 24 Jul 1991 (T2).
 
 ## Rules (Owner's choices, 25 Dec 2026)
 - **Openly overpowered: a genius on the level of the young Dumbledore.** Never weaken him to make a scene work. Learns very fast, adapts spells, later invents his own.

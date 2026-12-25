@@ -5,7 +5,7 @@
 - She is a Reader too, weaker than Kant. Ravenclaw 1967-74. McGonagall and Flitwick taught her; Flitwick was proud of her.
 - Her elder brother Corwin became a Death Eater and in spring 1979 brought her to Voldemort to read a ward. She looked at HIM and saw that he was not whole: pieces cut off and kept elsewhere. She understood enough to know that anyone who can see this will be killed. A Reader is the one person who could recognise a Horcrux by looking.
 - She faked her death (October 1979: a burnt house, her broken wand), pregnant, and went to Daniel Vale, a Muggle clock mender she had already married in secret. She told nobody, not even Dumbledore. She has been ashamed of that ever since: people died whom her knowledge might have saved.
-- Her hiding spell is built into the 14 clocks of the shop. It bends attention away: letters, owls, wizards passing by. It needs winding with magic; she stopped daring to use any, and it has been running down. **Kant has kept it alive for a year.** The other half of her wand is in the tall clock in the shop.
+- Her hiding spell is built into the 14 clocks of the shop. It bends attention away: letters, owls, wizards passing by. It needs winding with magic; she stopped daring to use any, and it has been running down. **Kant has kept it alive for a year** (she knows since T2). The other half of her wand is in the tall clock in the shop.
 - Daniel knows she is a witch who ran from "her brother's people". He does not know what she saw.
 
 ## 2. Who wants him
