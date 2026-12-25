@@ -7,6 +7,8 @@ Thai text roleplay. The Owner is the player; Claude is the game master (GM). Sta
 - An exact world calendar runs behind the scenes; the Owner does not need to see it.
 - This repo is public by the Owner's choice. Tell the Owner before adding GM secrets of our own story, and never add personal information.
 
+- The hero is a hidden genius on the level of the young Dumbledore: see story/hero.md before any story work.
+
 ## Rules
 - Talk to the Owner in plain Thai. Numbers as digits.
 - No sexual content, at any age or in any form (the cast are children who grow up in the story). Friendship and innocent closeness only.
@@ -20,4 +22,4 @@ Thai text roleplay. The Owner is the player; Claude is the game master (GM). Sta
 Events of our own story go in lore/story-events.json (same format as canon-events.json).
 
 ## Files in lore/
-timeline, canon-events.json, birthdays.json, date-conflicts | characters, characters-2 | magic, lessons, world, bestiary-herbarium | history-families | thai-terms (use these spellings) | real-world.md/.json (Britain 1991-98) | gm-research (how to run it) | check-story, check-world, check-wikibooks (fact-check logs), check-book1 (facts read from the book itself, ch. 1-5: these win over every other file). _FORMAT.md explains the source tags.
+timeline, canon-events.json, birthdays.json, date-conflicts | characters, characters-2 | magic, lessons, world, bestiary-herbarium | history-families | thai-terms (use these spellings) | real-world.md/.json (Britain 1991-98) | magic-extended (spells and potions beyond the novels, with rulings) | book-facts/ (from the books themselves) | gm-research (how to run it) | check-story, check-world, check-wikibooks (fact-check logs), check-book1 (facts read from the book itself, ch. 1-5: these win over every other file). _FORMAT.md explains the source tags.
