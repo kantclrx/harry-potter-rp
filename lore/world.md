@@ -34,8 +34,8 @@ The Marauder's Map shows seven ways out; Filch knows four of them [B3c10].
 | To Honeydukes cellar | One-eyed witch, tap with wand, "Dissendium" | Usable; Filch unaware (per the twins) [B3] |
 | To Shrieking Shack | Knot at the base of Whomping Willow freezes the tree | Usable, dangerous [B3] |
 | Mirror, 4th floor | behind mirror | Caved in by 1992-93 [B3] |
-| Gregory the Smarmy | behind statue | twins found it in their first week [B5]; destination not stated |
-| Filch's four | not individually identified (Gregory the Smarmy may be one [?]) | watched or known to Filch |
+| Gregory the Smarmy | behind statue | twins found it in their first week; Filch knows it [B5]; destination not stated |
+| Filch's four | Gregory the Smarmy is one [B5]; the other three not identified | watched or known to Filch |
 | Room of Requirement → Hog's Head | made in 1997-98 [B7] | not one of the map's original seven |
 Internal shortcuts: doors behind tapestries, trick stairs [B1][B4]. The Room of Requirement does not appear on the map [B5].
 
@@ -66,7 +66,7 @@ No canon bell schedule; clock times below marked [?] are a playable convention.
 | ~12:00-13:00 [?] | Lunch |
 | afternoon | Lessons; ends late afternoon [B1] (flying at 15:30 [B1]) |
 | ~17:00-19:00 [?] | Dinner |
-| evening | Common room, homework, library (closes about 20:00 [B1, ?]); curfew, exact hour not stated |
+| evening | Common room, homework, library (closes 20:00 [B4]); curfew, exact hour not stated |
 | midnight Wed | First-year Astronomy [B1] |
 
 ### Known first-year timetable (1991)
@@ -108,8 +108,8 @@ Chocolate Frogs (collectable Famous Wizard cards), Bertie Bott's Every Flavour B
 
 ## 12. Rules, discipline, points
 - Start-of-term notices: forest forbidden; no magic in corridors between classes; Quidditch trials in second week; 1991 third-floor corridor [B1].
-- Also: no wandering after curfew; no duelling; first years no brooms; banned items list on Filch's door (grew to 437) [B4]; students may not do magic outside school while under 17 [B2].
-- Points given/taken by staff; prefects taking points conflicts (see end). Hourglasses of gems: rubies Gryffindor, emeralds Slytherin, sapphires Ravenclaw, yellow (topaz) Hufflepuff [B5, stones partly ?].
+- Also: no wandering after curfew; no duelling; first years no brooms; banned items list viewable in Filch's office (437 items by 1994) [B4]; students may not do magic outside school while under 17 [B2].
+- Points given/taken by staff; prefects may dock points, but not from other prefects [B2][B5]. Hourglasses of gems: rubies Gryffindor, emeralds Slytherin, sapphires Ravenclaw, diamonds Hufflepuff [B5][P].
 - Detentions: lines, cleaning without magic, polishing trophies, forest work with Hagrid (1992, at night) [B1-B2]. Serious offences: expulsion (wand snapped; Hagrid's case) [B1-B2].
 - Prefects: chosen 5th year, one boy and one girl per house, badge; escort first years, patrol, can give detention, prefect carriage on train [B5]. Head Boy/Girl from 7th year [B1-B3].
 - House Cup: Slytherin had won seven years running before 1992 [B1].
@@ -121,7 +121,7 @@ Owls deliver to breakfast; pets or school owls from the Owlery [B1]. Daily Proph
 Gobstones Club [B6 mention, ?]; Frog Choir and Flitwick's choir [F]; Charms Club [B5 mention, ?]; Duelling Club (1992 only, Lockhart) [B2]; Slug Club (Slughorn's invitation dinners, he teaches 1996-98; earlier in the 1940s-70s) [B6]; Dumbledore's Army (1995) [B5]; wizard chess, Quidditch. 1991 has no official club list in canon.
 
 ## 15. Letter and equipment (first year) [B1c5]
-Letter: green ink, purple wax seal with crest (lion, eagle, badger, snake around H), addressed to the exact room; Headmaster Dumbledore's titles; term starts 1 Sept; reply owl by 31 July; signed Deputy Headmistress M. McGonagall. Muggle-raised children get a staff visit [B6]; a half-blood raised knowing magic just gets the owl.
+Letter: green ink, purple wax seal with crest (lion, eagle, badger, snake around H), addressed to the exact room; Headmaster Dumbledore's titles; term starts 1 Sept; reply owl by 31 July; signed Deputy Headmistress M. McGonagall. Muggle-born children get a staff visit [B6][P]; a half-blood raised knowing magic just gets the owl.
 - Uniform: 3 sets plain black work robes; 1 plain black pointed hat (day); 1 pair protective gloves (dragon hide or similar); 1 black winter cloak, silver fastenings; name tags on all.
 - Books: Standard Book of Spells Grade 1 (Goshawk); A History of Magic (Bagshot); Magical Theory (Waffling); A Beginner's Guide to Transfiguration (Switch); One Thousand Magical Herbs and Fungi (Spore); Magical Drafts and Potions (Jigger); Fantastic Beasts and Where to Find Them (Scamander); The Dark Forces: A Guide to Self-Protection (Trimble).
 - Kit: wand; pewter cauldron size 2; glass or crystal phials; telescope; brass scales.
@@ -134,7 +134,7 @@ Letter: green ink, purple wax seal with crest (lion, eagle, badger, snake around
 
 ## 17. Quidditch
 - Seven players: 3 Chasers, 2 Beaters, Keeper, Seeker. Quaffle = 10 points; Snitch = 150 and ends the match; 2 Bludgers, Beaters with bats [B1].
-- No time limit; ends on Snitch catch or captains' agreement [B1][B3]. 700 fouls exist; penalties are shots at the hoops [B1][B3]. Only players' wands barred from use against others; referee Madam Hooch [B1].
+- No time limit; ends on Snitch catch or captains' agreement [B1][B3]. 700 fouls exist; penalties are shots at the hoops [B1][B3]. No wand use during a match [W]; referee Madam Hooch [B1].
 - House matches: 6 a year, Cup decided on points [B3]. First years barred (Harry is the exception, youngest in a century) [B1].
 
 ### Brooms
@@ -153,7 +153,7 @@ Letter: green ink, purple wax seal with crest (lion, eagle, badger, snake around
 |---|---|---|---|---|
 | 1991-92 | Wood (C, Keeper); A. Johnson, Spinnet, Bell; F+G Weasley; H. Potter | Flint (C, Chaser) [B1]; Pucey; Bletchley; Higgs (Seeker); rest unnamed | not stated | not stated |
 | 1992-93 | same [B2] | Flint; D. Malfoy (Seeker) [B2] | partly not stated | Diggory joins? [?]. Final matches cancelled |
-| 1993-94 | same [B3] | Flint; Malfoy; Pucey; Montague; Warrington; Derrick, Bole; Bletchley [B3] | R. Davies (C); Cho Chang (Seeker) [B3] | Diggory (C, Seeker) [B3] |
+| 1993-94 | same [B3] | Flint; Malfoy; Montague; Warrington; Derrick, Bole; Bletchley [B3] | R. Davies (C); Cho Chang (Seeker) [B3] | Diggory (C, Seeker) [B3] |
 | 1994-95 | no Quidditch (Tournament) [B4] | | | |
 | 1995-96 | A. Johnson (C); Bell, Spinnet; Ron (Keeper); Ginny (Seeker after Harry's ban); Sloper, Kirke [B5] | Montague (C); Malfoy; Crabbe, Goyle [B5] | Davies (C); Chang [B5] | Summerby (Seeker); Z. Smith [B5-B6, roles ?] |
 | 1996-97 | Harry (C); Ron; Ginny, Bell, D. Robins, Dean Thomas (sub); Coote, Peakes; McLaggen (stand-in) [B6] | Urquhart (C); Vaisey; Harper (sub Seeker) [B6] | Chang [B6, ?] | Z. Smith, Cadwallader [B6] |
@@ -168,7 +168,7 @@ Letter: green ink, purple wax seal with crest (lion, eagle, badger, snake around
 |---|---|---|
 | Ollivander wand | 7 G | [B1c5] |
 | Daily Prophet (owl) | 5 Kn (1991); 1 Kn (1995) | [B1c5][B5] |
-| Dragon liver, per ounce | 16 or 17 S | [B1c5] editions/sources differ [?] |
+| Dragon liver, per ounce | 16 S | [B1c5] later printings; early ones say 17 S (= 1 G) [W] |
 | Unicorn horn (each) | 21 G | [B1c5] |
 | Black beetle eyes, a scoop | 5 Kn | [B1c5] |
 | Harry's trolley haul (some of everything) | 11 S 7 Kn | [B1c6] |
@@ -328,14 +328,13 @@ Blue Peter, Art Attack (from 1990), Grange Hill, Neighbours, EastEnders, Coronat
 ## Conflicts and gaps
 - Secrecy statute: signed 1689 vs established 1692; both appear.
 - Common-room and school-day clock times: not stated in canon; times in section 8 are convention.
-- Dragon liver 16 vs 17 Sickles; Prophet 5 Kn (1991) vs 1 Kn (1995).
+- Dragon liver 16 (later printings) vs 17 Sickles; Prophet 5 Kn (1991) vs 1 Kn (1995).
 - A web result gave Harry's wand as 11 G; the book figure is 7 G.
-- Prefects taking points: Percy takes points as a prefect [B2], but book 5 says prefects cannot (only the Inquisitorial Squad) [B5]. Canon contradicts itself.
+- Prefects taking points: early printings of book 5 said only teachers could; the 2004 revision says prefects cannot dock fellow prefects [B5][W]. Use the revision.
 - Floor numbers for library, hospital wing, several classrooms, Gregory statue and Headmaster's gargoyle come from the Lexicon map (which says it is not canon); the gargoyle's floor is inconsistent.
 - "Seven passages": the three Filch does not know are mirror, Willow, Honeydukes; the four he knows are not clearly identified.
 - Hogwarts student numbers: about 1,000 (Rowling) vs ~40 per year in Harry's year [?].
 - Quidditch: Ravenclaw/Hufflepuff 1991-92 line-ups not stated; Diggory's first year on the team unsure; Charlie Weasley's final year inconsistent.
-- Gryffindor hourglass etc.: Hufflepuff stones are yellow, type varies.
 - First-year lesson days other than Potions/Astronomy/Flying: not stated.
 - Items tagged [B#] from memory should be spot-checked before they carry a plot.
 

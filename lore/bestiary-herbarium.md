@@ -92,7 +92,7 @@ Checking: most book tags come from the researcher's knowledge of the books, not 
 | Troll XXXX | to 12 ft; mountain (bald grey), forest (green), river (purple) | Stupid, violent, eats raw flesh | Levitate its own club [B1] | some trained as guards [B3][B5] |
 | Unicorn XXXX | White horse, horn; foals gold, silver at 2; N. European forests | Shy, prefers witches' touch | gentle approach | Tail hair (wand core, bandages), horn; blood keeps alive but curses [B1] |
 | Werewolf XXXXX (only when transformed) | Wolf with shorter snout, human-like eyes, tufted tail; worldwide | Hunts humans at full moon; bite transmits | Wolfsbane keeps mind [B3]; animals ignored [B3] | Powdered silver + dittany seals a bite wound [B6]; no cure |
-| Winged horses XX-XXXX | Abraxan (huge palomino), Aethonan (chestnut, British), Granian (grey, fast), Thestral (black, skeletal, invisible unless seen death) | must be Disillusioned | - | Thestral tail hair: Elder Wand core [B7]; Abraxans drink single-malt [B4] |
+| Winged horses XX-XXXX | Abraxan (huge palomino), Aethonan (chestnut, British), Granian (grey, fast), Thestral (black, skeletal, invisible unless seen death) | must be Disillusioned | - | Thestral tail hair: Elder Wand core [P]; Abraxans drink single-malt [B4] |
 | Yeti XXXX (Bigfoot) | to 15 ft, white hair; Tibet | Eats anything | fire | - |
 
 2017 edition / film-era extras (use only if wanted) [W][F]: Hidebehind, Hodag, Horned Serpent (XXXXX), Snallygaster, Thunderbird, Wampus Cat (XXXXX). Swooping Evil, Zouwu etc. are [F] only.
@@ -106,7 +106,7 @@ Checking: most book tags come from the researcher's knowledge of the books, not 
 | Hungarian Horntail | black, bronze horns, tail spikes | longest fire range; most dangerous |
 | Swedish Short-Snout | silver-blue | blue hot flame; hide for gloves and shields |
 | Chinese Fireball | scarlet, gold spikes | mushroom fire; eats mammals |
-| Peruvian Vipertooth | small copper, venomous | fastest; likes humans |
+| Peruvian Vipertooth | small copper, venomous | fastest; partial to eating humans |
 | Romanian Longhorn | dark green, gold horns | horn traded (Class B) |
 | Ukrainian Ironbelly | metallic grey, to 6 t | largest; Gringotts one [B7] |
 | Antipodean Opaleye | pearly, pupil-less eyes | New Zealand; least needless killing |
@@ -196,7 +196,7 @@ Money: 29 Knuts = 1 Sickle, 17 Sickles = 1 Galleon [B1].
 | Omnioculars | replay, slow motion [B4] | 10 Galleons each |
 | Spellotape | magic sticky tape; bad wand repair [B2] | - |
 | Howler | shouting letter; worse if ignored [B2] | - |
-| Self-inking, Smart-Answer, Spell-Checking quills | quill spells wear off [B6]; exams use anti-cheating quills [B5] | not stated |
+| Self-inking, Smart-Answer, Spell-Checking quills | quill spells wear off [B6]; exams use anti-cheating quills [B1][B5] | not stated |
 | Wizard chess, Gobstones, Exploding Snap | pieces fight; losing stone squirts stink; cards explode [B1][B3] | not stated |
 | Chocolate Frogs + cards | frog hops; collectible witch/wizard cards [B1] | not stated (trolley spree 11 Sickles 7 Knuts) |
 | Bertie Bott's, Drooble's gum, Fizzing Whizbees, Pepper Imps, Acid Pops, Ice Mice, Sugar Quills | sweets; Drooble bubbles last days; Acid Pop burns holes [B1][B3] | not stated |

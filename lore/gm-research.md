@@ -81,7 +81,7 @@ Left = canon [B#]. Right = **[GM]** plausible result if broken. General ruling: 
 | Why did the Map not show a diary-ghost / a thing in Quirrell? | not stated | Map names living people with their own body; riders and memories do not register |
 | Why a whole Tournament for one Portkey? | Portkey cup at the maze centre [B4]; reason not stated | Victim had to vanish where death looks like an accident; an ordinary Portkey cannot be slipped past school wards, the organisers' cup already had leave |
 | Why did Sirius get no trial? | Sent without one by Crouch [B3][B4] | Wartime powers; a street of witnesses; nobody wanted to look again |
-| Why not use Fidelius everywhere? | Secret lives in one Keeper; if the Keeper dies it freezes as it was [P]; (B7 says confidants become Keepers [B7]: see conflicts) | Hard charm, needs a willing trusted person, and trust is the weak point |
+| Why not use Fidelius everywhere? | Secret lives in one Keeper; if the Keeper dies, everyone already told becomes a Keeper [B7] | Hard charm, needs a willing trusted person, and trust is the weak point |
 | Harry saw no Thestrals on the ride home after Cedric? | Rowling: the death had not sunk in [W, seen via search summary] | Death must be witnessed and understood |
 | Why not Accio a Horcrux / the villain? | Horcruxes guarded against it (cave) [B6] | Strong dark objects and people are warded; Accio needs a target you can picture |
 | Polyjuice everywhere? | A month to brew, needs hair, lasts about an hour [B2] | School and Ministry check by private questions once war starts |
@@ -129,7 +129,7 @@ Avoid: a second heir-of-a-founder, a fifth secret Marauder, a secret Potter rela
 - **Safety at book level**: children get hurt and mended; death is rare and weighty; no romantic or sexual content.
 
 ## Conflicts and gaps
-- Fidelius: FAQ summary says after the Keeper dies no one new can be told [P]; book 7 has all confidants become Keepers [B7]. Use the book. 
+- Fidelius: after the Keeper dies, everyone already told becomes a Keeper [B7][P]; whether they can then tell new people: the FAQ summary says no [P], B7 treats them as full Keepers. Use the book.
 - Rowling's "original forty" page as fetched lists 39 names and spells "Trevor Boot", "Madhari Patel", "Isobel MacDougal"; books use Terry Boot, Patil, Morag MacDougal [B1]. Books win.
 - Veritaserum and Map answers come from the Lexicon's JKR FAQ page via an automated summary; exact wording not checked. Thestral explanation seen only in a search summary.
 - Not stated / not found: why a Portkey plan; why diary or possession is not on the Map.

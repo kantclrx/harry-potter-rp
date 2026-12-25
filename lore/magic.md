@@ -39,7 +39,7 @@ Lines marked **GM:** are play suggestions, not canon.
 - **Death:** no spell truly brings back the dead. [B4] Inferi are animated corpses, not revived people [B6]. Priori Incantatem echoes [B4], portraits, ghosts (imprints of wizards who chose to stay [B5]) and Resurrection Stone shades [B7] are not resurrection.
 - **Love:** cannot be manufactured; love potions make obsession only. [B6] A loving sacrifice can give lasting protection. [B1][B7]
 - **Immortality:** only via rare dark or unique means (Horcrux, Philosopher's Stone). [B1][B6]
-- **Time:** Hour-Reversal (Time-Turner); safe limit about 5 hours; longer trips did severe harm (Eloise Mintumble, 1402). [P] In B3 events are a closed loop: what you "change" had already happened; being seen by your past self is dangerous. All Ministry Time-Turners smashed June 1996 [B5][B6].
+- **Time:** Hour-Reversal (Time-Turner); safe limit about 5 hours; longer trips did severe harm (Eloise Mintumble, sent from 1899 to 1402, died after return). [P] In B3 events are a closed loop: what you "change" had already happened; being seen by your past self is dangerous. All Ministry Time-Turners smashed June 1996 [B5][B6].
 - Conjured objects tend not to last; conjuration is N.E.W.T. work. [B6][P]
 - Magic cannot fully undo Dark injuries (cursed wounds, werewolf bites, George's ear lost to Sectumsempra). [B7][B3]
 - Muggle electronics fail around Hogwarts' magic. [B4]
@@ -90,7 +90,7 @@ Columns: incantation | effect | look | counter | who/limit (tag = where seen). "
 | Spell | Effect | Look | Counter | Who / limits |
 |---|---|---|---|---|
 | **Wingardium Leviosa** | levitate object | swish and flick | stop concentrating/Fin | Flitwick class; Ron drops troll's club [B1] |
-| **Fire-making spell** (incant. not stated) | start fire | - | water | Hermione, Devil's Snare [B1] |
+| **Fire-making spell** (incant. not stated) | start fire | bluebell flames at Devil's Snare | water | Hermione (same spell as Bluebell flames below) [B1] |
 | **Match-to-needle** (no incant.) | transfiguration | match turns silver, pointed | reverse | first McGonagall lesson; Hermione only progresses [B1] |
 | **Pineapple dance** (no incant.) | animate fruit | tap-dancing | Fin | Flitwick's exam [B1] |
 | **Mouse-to-snuffbox** | transfiguration | - | reverse | exam [B1] |
@@ -107,7 +107,7 @@ Columns: incantation | effect | look | counter | who/limit (tag = where seen). "
 | Jelly-Legs Jinx | wobbling legs | - | Fin | [B3][B4] |
 | Flipendo | knockback jinx | - | Shield | [G] |
 | Spongify | soften surface | - | Fin | [G] |
-| Softening Charm | cushion a surface | - | - | Weasley-era [B4][B7] |
+| Softening Charm | cushion a surface | - | - | same spell as Spongify below [G][P] |
 | Reparo | mend break | pieces join | - | not Dark damage or wands [B4] |
 
 ### Year 2
@@ -265,7 +265,7 @@ Time "-" = not stated. Year = shown brewed/discussed.
 |---|---|---|---|---|---|
 | Cure for Boils | heals boils | one lesson | dried nettles, snake fangs, horned slugs, porcupine quills | quills before fire off = melted cauldron, boils [B1] | 1 |
 | Forgetfulness Potion | memory loss | - | - | exam [B1] | 1 |
-| Swelling Solution | swells body part | lesson | dried nettles? [?], pufferfish eyes [F?] | Deflating Draught cures [B2] | 2 |
+| Swelling Solution | swells body part | lesson | bat spleens, dried nettles, pufferfish eyes [W] | Deflating Draught cures [B2] | 2 |
 | Polyjuice | take a human's form about 1 hour | about a month | lacewing flies (stewed 21 days), leeches, fluxweed (picked at full moon), knotgrass, bicorn horn, boomslang skin, bit of target [B2] | never animals (Hermione's cat accident) | N.E.W.T.; brewed yr 2 |
 | Shrinking Solution | shrinks/youthens | lesson | daisy roots, caterpillar, shrivelfig, rat spleen, leech juice [B3] | wrong = poison | 3 |
 | Wolfsbane | werewolf keeps mind | a goblet daily the week before full moon | not stated | very hard; Snape for Lupin [B3] | adult |
@@ -313,12 +313,12 @@ Years 1-2 core: Astronomy, Charms, DADA, Herbology, History of Magic, Potions, T
 ### Set books
 | Year | Books |
 |---|---|
-| 1 (1991 list [B1]) | Standard Book of Spells Gr.1 (Goshawk); A History of Magic (Bagshot); Magical Theory (Waffling); A Beginners' Guide to Transfiguration (Switch); One Thousand Magical Herbs and Fungi (Spore); Magical Drafts and Potions (Jigger); Fantastic Beasts (Scamander); The Dark Forces: A Guide to Self-Protection (Trimble). Kit: wand, pewter cauldron size 2, phials, telescope, brass scales, robes; owl, cat or toad; first-years no broom |
+| 1 (1991 list [B1]) | Standard Book of Spells Gr.1 (Goshawk); A History of Magic (Bagshot); Magical Theory (Waffling); A Beginner's Guide to Transfiguration (Switch); One Thousand Magical Herbs and Fungi (Spore); Magical Drafts and Potions (Jigger); Fantastic Beasts (Scamander); The Dark Forces: A Guide to Self-Protection (Trimble). Kit: wand, pewter cauldron size 2, phials, telescope, brass scales, robes; owl, cat or toad; first-years no broom |
 | 2 (1992 [B2]) | SBoS Gr.2; Lockhart: Break with a Banshee, Gadding with Ghouls, Holidays with Hags, Travels with Trolls, Voyages with Vampires, Wanderings with Werewolves, Year with the Yeti |
-| 3 (1993 [B3]) | SBoS Gr.3; Intermediate Transfiguration [B4/?]; The Monster Book of Monsters; Unfogging the Future; Runes and Arithmancy texts (Numerology and Gramatica); Home Life and Social Habits of British Muggles |
+| 3 (1993 [B3]) | SBoS Gr.3; Intermediate Transfiguration [B3]; The Monster Book of Monsters; Unfogging the Future; Runes and Arithmancy texts (Numerology and Gramatica); Home Life and Social Habits of British Muggles |
 | 4 (1994 [B4]) | SBoS Gr.4 (+ dress robes); rest not fully listed |
 | 5 (1995 [B5]) | SBoS Gr.5; Defensive Magical Theory (Slinkhard) |
-| 6 (1996 [B6]) | SBoS Gr.6; Advanced Potion-Making (Borage); Confronting the Faceless (DADA); A Guide to Advanced Transfiguration; Advanced Rune Translation |
+| 6 (1996 [B6]) | SBoS Gr.6; Advanced Potion-Making (Borage); Quintessence: A Quest (Charms); Confronting the Faceless (DADA); A Guide to Advanced Transfiguration; Advanced Rune Translation |
 | 7 (1997 [B7]) | not listed; Hermione carries Spellman's Syllabary |
 
 Syllabus and book carry-over beyond these lists: not stated.
@@ -375,13 +375,13 @@ Ministry rating: X boring; XX harmless/tameable; XXX competent wizard can cope; 
 | Grindylow | XX | break its grip (Relashio) | yr3, lake |
 | Red Cap | XXX | DADA practice | yr3 |
 | Kappa | XXXX | bow so water spills, or cucumber | yr3 |
-| Hinkypunk | XXX | don't follow its light | yr3 |
+| Hinkypunk | not rated (not in FB) | don't follow its light | yr3 |
 | Boggart | not rated | Riddikulus, stay in company | yr3 |
 | Cornish Pixie | XXX | Freezing Charm | yr2 |
 | Doxy | XXX | Doxycide | Grimmauld |
 | Ghoul | XX | harmless noise | - |
 | Hippogriff | XXX | bow, wait, never insult | yr3 |
-| Thestral | XXXX | visible only to those who have seen death; calm if unprovoked | yr5 |
+| Thestral | no own rating (winged horses XX-XXXX; XXXX is Umbridge's claim) | visible only to those who have seen death; calm if unprovoked | yr5 |
 | Unicorn | XXXX | prefers female touch; blood cursed | yr1, yr4 |
 | Centaur | XXXX (they refused Being status) | respect; proud | forest |
 | Merpeople | XXXX (same) | diplomacy | lake |
@@ -392,7 +392,7 @@ Ministry rating: X boring; XX harmless/tameable; XXX competent wizard can cope; 
 | Werewolf | XXXXX (in wolf form) | flee; Wolfsbane | - |
 | Dragons | XXXXX | trained keepers; breeding banned | yr1, yr4 |
 | Troll | XXXX | knock out; keep away | yr1 |
-| Three-headed dog | XXXXX? [?] | music lulls | yr1 |
+| Three-headed dog | not rated (not in FB) | music lulls | yr1 |
 | Sphinx | XXXX | answer riddle | yr4 |
 | Manticore, Chimaera, Nundu, Lethifold | XXXXX | avoid (Lethifold: Patronus) | - |
 | Dementor | not a beast; unclassified | Patronus, chocolate after | yr3 |
@@ -422,7 +422,7 @@ Ministry rating: X boring; XX harmless/tameable; XXX competent wizard can cope; 
 - Set books: Lexicon list and B1-B6 memory differ slightly (Lexicon files Magical Theory possibly under Charms; says Intermediate Transfiguration is used years 3-5, partly inferred).
 - Muggle Studies teacher before Burbage, and Kettleburn's exact leaving: thin sourcing.
 - Creature ratings: from the Fantastic Beasts textbook by recall; only the X-XXXXX scale and a few (Flobberworm, Acromantula, Bowtruckle, Unicorn, Thestral) seen on the web, some via fan lists.
-- Potion details for Swelling Solution [?]; Felix/Veritaserum/Wolfsbane ingredients not stated in books.
+- Swelling Solution ingredients rest on the Lexicon page [W]; Felix/Veritaserum/Wolfsbane ingredients not stated in books.
 - "Antlers hex", Homenum vs Hallows cloak: [?].
 - Fandom wiki refused fetching (HTTP 402); Lexicon guessed pages 404; pojo 403.
 
