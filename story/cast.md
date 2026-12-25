@@ -1,0 +1,12 @@
+# People of our story (what may be known; hidden sides are in gm-secrets.md)
+| Who | Looks | Voice and manner | Wants |
+|---|---|---|---|
+| **แม่ เอลินอร์ เวล** (Elinor, 35, witch who stopped) | thin, straight back; black hair pinned with a pencil, first white strands; light grey eyes, the same as Kant's; cardigan sleeves pulled over her hands | แม่ / ลูก; soft, exact, changes the subject by giving you something to do; goes quiet when afraid | keep him unseen |
+| **พ่อ แดเนียล เวล** (Daniel, 39, Muggle, clock mender) | big shoulders, brown curls going grey, magnifier pushed up on his forehead, ink and oil on his cuffs | พ่อ / ลูก; slow Yorkshire warmth, bad jokes, talks to clocks | that nobody in the house has to be afraid |
+| **คุณพิม** the shop cat (Pym) | grey tabby, torn left ear | sleeps in the case of the clock that does not work | warm places |
+
+## Not met yet
+- โทบี้ แฮดลีย์ (Toby Hadley, b. 3 May 1980, Muggle-born, Leeds): round face, sandy hair that stands up at the back, gap in his front teeth, football shirt under his robes; talks when nervous, takes radios apart. ฉัน / นาย.
+- อิโมเจน ธอร์น (Imogen Thorne, b. 11 Nov 1979, pure-blood family come down in the world): long dark red plait, straight brows, freckles across a sharp nose, mended gloves; quick, proud, notices everything, hates owing anyone. ฉัน / นาย.
+- Canon children with room for a story: Sally-Anne Perks, Neville, Lisa Turpin, Morag MacDougal, Terry Boot. Older: Cedric Diggory.
+- Houses of Toby and Imogen are decided after the Hat has chosen for Kant (one with him, one not).

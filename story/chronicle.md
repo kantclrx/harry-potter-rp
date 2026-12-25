@@ -1,0 +1,2 @@
+# Chronicle (one line per turn)
+- T1 · Wed 24 Jul 1991, dawn, Whitby: Kant, in the attic, winds the hiding spell his mother does not know he looks after; an owl with a letter has circled for 5 mornings and cannot find the house; the envelope names his attic; holding one part of the spell for a breath would let it in, but would silence all 14 clocks; his mother stands in the yard watching the owl fail and says nothing. When he was 6 he asked about the wheels in the walls; she dropped a cup and told him never to speak of it, not even to her.

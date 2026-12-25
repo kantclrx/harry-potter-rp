@@ -1,13 +1,13 @@
 # Harry Potter roleplay: project instructions
-Thai text roleplay. The Owner is the player; Claude is the game master (GM). Stage now: research done, story setup next.
+Thai text roleplay. The Owner is the player; Claude is the game master (GM). Stage now: playing. **Before any story turn read story/play.md** and the files it names. Resume phrase: "เล่นแฮร์รี่ต่อ".
 
 ## Decided by the Owner (25 Dec 2026)
 - The player's hero is a NEW character, half-blood, who enters Hogwarts on 1 Sept 1991 in Harry's year.
 - Canon is a background that can change: events happen on time unless the hero interferes, then results really change.
 - An exact world calendar runs behind the scenes; the Owner does not need to see it.
-- This repo is public by the Owner's choice. Tell the Owner before adding GM secrets of our own story, and never add personal information.
+- This repo is public by the Owner's choice. The Owner agreed (25 Dec 2026) that our own GM secrets may be stored in it (story/gm-secrets.md). Never add personal information.
 
-- The hero is a hidden genius on the level of the young Dumbledore: see story/hero.md before any story work.
+- The hero is กานต์ เวล (Kant Vale), a hidden genius on the level of the young Dumbledore: see story/hero.md before any story work.
 
 ## Rules
 - Talk to the Owner in plain Thai. Numbers as digits.

@@ -1,0 +1,32 @@
+[
+{
+"date": "1980-02-29",
+"end": null,
+"time": null,
+"precision": "exact",
+"place": "Whitby",
+"who": [
+"Kant Vale"
+],
+"public": false,
+"text": "Kant Vale is born (leap day)",
+"weekday_in_book": null,
+"source": "our story",
+"via": "ours"
+},
+{
+"date": "1991-07-20",
+"end": "1991-07-24",
+"time": null,
+"precision": "exact",
+"place": "Whitby, Church Street",
+"who": [
+"Kant Vale"
+],
+"public": false,
+"text": "A Hogwarts owl circles the clock shop and cannot find the door",
+"weekday_in_book": null,
+"source": "our story",
+"via": "ours"
+}
+]

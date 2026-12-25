@@ -1,0 +1,40 @@
+# GM ONLY. Spoilers. The Owner agreed on 25 Dec 2026 to keep this in the public repo. Never hint at it out of character.
+
+## 1. The truth
+- Mother: Elinor Vale, 35, born Elinor **Aldermere** (she says "Marsh"). The Aldermeres were spellwrights: old families hired them to build wards and curses. About one child in a generation is a **Reader**, who sees how magic is built. Books say the line ended in 1979.
+- She is a Reader too, weaker than Kant. Ravenclaw 1967-74. McGonagall and Flitwick taught her; Flitwick was proud of her.
+- Her elder brother Corwin became a Death Eater and in spring 1979 brought her to Voldemort to read a ward. She looked at HIM and saw that he was not whole: pieces cut off and kept elsewhere. She understood enough to know that anyone who can see this will be killed. A Reader is the one person who could recognise a Horcrux by looking.
+- She faked her death (October 1979: a burnt house, her broken wand), pregnant, and went to Daniel Vale, a Muggle clock mender she had already married in secret. She told nobody, not even Dumbledore. She has been ashamed of that ever since: people died whom her knowledge might have saved.
+- Her hiding spell is built into the 14 clocks of the shop. It bends attention away: letters, owls, wizards passing by. It needs winding with magic; she stopped daring to use any, and it has been running down. **Kant has kept it alive for a year.** The other half of her wand is in the tall clock in the shop.
+- Daniel knows she is a witch who ran from "her brother's people". He does not know what she saw.
+
+## 2. Who wants him
+- **Corwin Aldermere**, 41: pleaded Imperius in 1981; respected ward-maker, contracts with Gringotts and the Ministry; elegant, patient, sad about his "dead" sister, and means it. Wants a Reader back in the family. He sells the wards he once broke. First trace: his mark in the ironwork of old wards; in person not before year 2, unless Kant is exposed.
+- **Quirrell and what he carries**, year 1: needs to get past the Stone's protections. A child who can read spells is a key. He notices Kant about October, tests him kindly, then uses fear. This runs beside the book's plot, not instead of it. Kant must not learn what is under the turban before he earns it: he sees that Quirrell's magic has **two beats**, one of them not his.
+- Later: Lucius (collects talent), then Voldemort himself. Year 2: the diary has a beat (first piece Kant can see). This is the long spine of the story: he can see what must be destroyed, and those who know it must kill him or own him.
+- Dumbledore: recognises Elinor's eyes at the Sorting, says nothing, watches; he fears what cleverness did to him and Grindelwald. He will be kind and will not tell Kant everything. McGonagall is uneasy about the name Marsh. Snape remembers a rumour about the Aldermeres.
+
+## 3. What Kant can read (ladder, so that power never spoils a mystery)
+| When | He can read | He cannot |
+|---|---|---|
+| now | simple household spells, one maker | why it was made |
+| year 1 | school charms, wards, jinxes; that Hogwarts itself has one huge slow beat | living people's minds, very old or layered magic: a blur |
+| Harry's scar | a stitch left over from something that should have ended; it aches to look at | what it is (year 5-6) |
+| Quirrell | two beats | whose |
+| the Mirror | that it is asking, not showing | how to fool it |
+Reading takes a clear look and some moments. He can be lied to like anyone. Never let it answer "who did it".
+
+## 4. Year 1 plan (canon dates in the calendar)
+1. 24 Jul: the letter. The mother's fear against his wish. She gives in or he goes round her: his choice.
+2. Early Aug: Diagon Alley, the wand (its core and wood answer the way he plays), someone nearly recognises Elinor.
+3. 1 Sep: train, friends, Hat. The Hat knows an Aldermere when it sits on one and says so only inside his head.
+4. Sep: lessons, hiding, first slip. Flitwick sees it first. Imogen Thorne suspects.
+5. Oct: the third-floor door has the wrong kind of beat. Quirrell's interest. Halloween: the troll; his own part of the castle that night.
+6. Nov-Dec: broom jinx (he sees whose magic it is NOT: Snape's is holding it off). A Christmas letter from home hides something.
+7. Jan-Mar: finds the name Aldermere in a library book marked "extinct 1979".
+8. Apr-Jun: Quirrell makes his offer. The night of the trapdoor has a place for him that is not Harry's place.
+
+## 5. Friends (hidden sides)
+- Toby Hadley: terrified the letter was a mistake; will be tempted to let Kant do his work.
+- Imogen Thorne: her family lost everything to a ward that failed; the ward-maker was Corwin Aldermere. If she learns Kant's blood before he tells her, it breaks something.
+- Sally-Anne Perks: in the books she is at the Sorting and gone by fifth year. Why she disappears is ours to tell, and Kant's to prevent.
