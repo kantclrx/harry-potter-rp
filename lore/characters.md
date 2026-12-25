@@ -28,7 +28,7 @@ The official article prints 39 names; the 40th, Runcorn, is visible in the noteb
 
 | Name | House (books) | Notebook: house / blood | Note |
 |---|---|---|---|
-| Abbott, Hannah | Hufflepuff [B1] | H / Muggle-born | later declared pure-blood by Rowling [P] [?] |
+| Abbott, Hannah | Hufflepuff [B1] | H / Muggle-born | Rowling later said pure-blood, then settled on half-blood (Lexicon) [P] |
 | Bones, Susan | Hufflepuff [B1] | H / half | |
 | Boot, "Trevor" -> Terry | Ravenclaw [B1] | R / Muggle-born | blood in print not stated; "Trevor" went to Neville's toad |
 | Brocklehurst, Mandy | Ravenclaw [B1] | R / half | |
@@ -196,13 +196,13 @@ Common "standing 1 Sept 1991": 11 years old (Hermione turns 12 on 19 Sept), firs
 - Father a Death Eater. Personality: as Crabbe, follows orders. Speech: grunts, few words.
 
 #### Millicent Bulstrode
-- Born 1979-80. Slytherin. Half-blood [?]. Looks: large, square, heavy jaw [B2]. Pet: a cat [B2]. Personality: physical, fights dirty (headlock in duelling club [B2]); Inquisitorial Squad [B5].
+- Born 1979-80. Slytherin. Half-blood [?]. Looks: large, square, heavy jaw [B2], black hair. Pet: a cat [B2]. Personality: physical, fights dirty (headlock in duelling club [B2]); Inquisitorial Squad [B5].
 
 #### Daphne Greengrass
-- Born c.1979-80. Slytherin [P]. Pure-blood. Looks/wand/pet/personality: not stated. Family: younger sister Astoria (born c.1982). Books: only name at OWL exam [B5].
+- Born c.1979-80. Slytherin [P]. Pure-blood [?]. Looks/wand/pet/personality: not stated. Family: younger sister Astoria (born c.1982). Books: only name at OWL exam [B5].
 
 #### Hannah Abbott
-- Born c.1980. Hufflepuff. Blood: pure [P] vs Muggle-born in draft [?].
+- Born c.1980. Hufflepuff. Half-blood (Rowling's latest remark, per Lexicon) [P]; earlier said pure-blood, Muggle-born in draft.
 - Looks: pink face, blonde pigtails [B1]. Wand/pet: not stated.
 - Personality: kind, anxious, easily swayed, collects Chocolate Frog cards. Fears: exams (breaks down Y5 [B5]).
 - Hiding: nothing. Grief: mother killed 1996 [B6]. Skills: prefect Y5, D.A. Speech: flustered, earnest.
@@ -213,8 +213,8 @@ Common "standing 1 Sept 1991": 11 years old (Hermione turns 12 on 19 Sept), firs
 - Personality: sensible, fair, direct (asks about the Patronus [B5]). D.A.
 
 #### Ernie Macmillan
-- Born 1980 [W]. Hufflepuff. Pure-blood, boasts nine wizard generations [B2].
-- Looks: stout [B2]. Personality: pompous, earnest, honourable; publicly retracts when wrong. Speech: formal, speech-like, a bit grand. Skills: prefect Y5, D.A., studies hard.
+- Born 1980, between 21 Apr and 31 Aug (Lexicon). Hufflepuff. Pure-blood, boasts nine wizard generations [B2].
+- Looks: stout [B2], blond. Personality: pompous, earnest, honourable; publicly retracts when wrong. Speech: formal, speech-like, a bit grand. Skills: prefect Y5, D.A., studies hard.
 
 #### Justin Finch-Fletchley
 - Born c.1980. Hufflepuff. Muggle-born; was down for Eton [B2].
@@ -355,7 +355,7 @@ Year = school year they are in during 1991-92.
 - Teaches Care of Magical Creatures from 1993.
 
 #### Quirinus Quirrell
-- Birth not stated (young). Defence teacher 1991-92; taught Muggle Studies before [P]. Ravenclaw [P]. Half-blood [P].
+- Birthday 26 Sep (Lexicon), year not stated (young). Defence teacher 1991-92; taught Muggle Studies before [P]. Ravenclaw [P]. Half-blood [P].
 - Pale, twitching eye, purple turban, smell of garlic [B1]. Wand: alder, unicorn, 9 in [P].
 - Timid act over ambition and humiliation. Wants: recognition, the Stone for his master. Fears: Voldemort.
 - Hiding: everything, from summer 1991. Speech: stammers (put on). Dies June 1992.
@@ -470,7 +470,7 @@ Past staff: Armando Dippet (Head before Dumbledore); Galatea Merrythought (Defen
 - First-war survivors/members: Dumbledore, McGonagall [?], Hagrid, Snape (secretly), Moody, Lupin, Sirius (jailed), Pettigrew (traitor), Aberforth (rough barman, goats), Elphias Doge (wheezy old friend), Dedalus Diggle (small, violet top hat, excitable), Emmeline Vance (stately), Sturgis Podmore (straw hair), Mundungus Fletcher (squat, ginger, petty crook), Arabella Figg (squib, cats, watches Harry), Alice and Frank Longbottom (St Mungo's).
 - Dead in first war: James, Lily, Fabian and Gideon Prewett, Marlene McKinnon, Edgar Bones, Caradoc Dearborn (missing), Benjy Fenwick, Dorcas Meadowes.
 - Join later: Molly, Arthur, Bill, Charlie, Fleur, Tonks (b. c.1973; Metamorphmagus, clumsy), Kingsley Shacklebolt (tall, bald, deep calm voice, Auror), Hestia Jones, Fred, George.
-- Bill (b. 29 Nov c.1970 [?]; 20): Gringotts curse-breaker in Egypt, long hair, fang earring. Charlie (b. 12 Dec c.1972 [?]; 18): dragon keeper in Romania, stocky, burns.
+- Bill (b. 29 Nov 1970 [?]; 20): Gringotts curse-breaker in Egypt, long hair, fang earring. Charlie (b. 12 Dec 1972 [?]; 18): dragon keeper in Romania, stocky, burns.
 
 ### 5c. Death Eaters and allies (state in Sept 1991)
 | Name | 1991 | Notes |
@@ -542,8 +542,8 @@ Past staff: Armando Dippet (Head before Dumbledore); Galatea Merrythought (Defen
 | Oliver Wood | c.1976 | 15 | W |
 | Percy Weasley | 22 Aug 1976 | 15 | P |
 | Tonks | c.1973 | c.18 | W |
-| Charlie Weasley | 12 Dec 1972 or 1973 | 17-18 | ? |
-| Bill Weasley | 29 Nov 1970 or 1971 | 19-20 | ? |
+| Charlie Weasley | 12 Dec 1972 | 18 | ? |
+| Bill Weasley | 29 Nov 1970 | 20 | ? |
 | Gilderoy Lockhart | 26 Jan 1964 | 27 | P |
 | Sirius Black | 3 Nov 1959 | 31 | W |
 | Lupin | 10 Mar 1960 | 31 | P |
@@ -565,10 +565,10 @@ Birthday only (year not stated): Flitwick 17 Oct, Sprout 15 May, Slughorn 28 Apr
 
 ## Conflicts and gaps
 1. Original forty: article says forty but prints 39; Runcorn appears only in the photo [W].
-2. Notebook vs final: Corner and Goldstein drafted Hufflepuff, books Ravenclaw; Hannah Muggle-born in draft, pure-blood per later Rowling remark; Finnigan's symbol is scribbled.
+2. Notebook vs final: Corner and Goldstein drafted Hufflepuff, books Ravenclaw; Hannah Muggle-born in draft, later pure-blood, finally half-blood per Rowling; Finnigan's symbol is scribbled.
 3. Year size: Rowling lists about 40, yet elsewhere has spoken of a far larger school (hundreds to about a thousand). The RP may add classmates freely.
 4. Birth years for students are largely computed (school-year arithmetic anchored on 1992 = Nick's 500th deathday), not stated in books. Weekdays in the books often contradict real calendars.
-5. Bill and Charlie: years differ between sources; B1 remarks about when Gryffindor last won the Cup (Charlie as Seeker) do not fit a Charlie who left only in summer 1991.
+5. Bill and Charlie: years differ between sources (Lexicon argues 1971 and 1973; 1970 and 1972 used here); B1 remarks about when Gryffindor last won the Cup (Charlie as Seeker) do not fit a Charlie who left only in summer 1991.
 6. Marcus Flint is in his final year in 1993-94 again although old enough to have left (explained as a repeat).
 7. Professors' tenure: McGonagall "thirty-nine years in December" [B5] fits a 1956 start; Snape "fourteen years" in 1995 fits 1981. Trelawney "nearly sixteen years" in 1996 fits about 1980.
 8. Dean's blood status: books leave it unknown in 1997; wizard father is extra material.

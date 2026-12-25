@@ -114,7 +114,7 @@ Staff: Dumbledore (Head); McGonagall (Deputy, Gryffindor, Transfiguration); Snap
 
 ## Spring term
 - Mon 6 Jan 1992: term starts. Harry has green-light nightmares.
-- Jan: Draco leg-locks Neville; a Chocolate Frog card from Neville leads Harry to Flamel as Dumbledore's partner; Hermione's big book: the Philosopher's Stone [B1 ch13]. Trio now knows what the dog guards.
+- Feb, days before the match (Lexicon: ~Fri 21 Feb): Draco leg-locks Neville; a Chocolate Frog card from Neville leads Harry to Flamel as Dumbledore's partner; Hermione's big book: the Philosopher's Stone [B1 ch13]. Trio now knows what the dog guards.
 - ~Sat 22 Feb 1992 Sat: **Gryffindor beats Hufflepuff**, Snape refereeing; Harry catches in about five minutes; Dumbledore attends; Ron and Neville brawl with Draco's group in the stands [B1 ch13]. Gryffindor takes the House lead. Evening: Harry, on broom, hears Snape threaten Quirrell in the Forest. HIDDEN: real meaning (Snape is guarding against Quirrell).
 - Mar-Apr: Quirrell grows paler and thinner. Hermione makes revision timetables.
 - ~Sun 12 Apr 1992 to ~Fri 24 Apr 1992: Easter holidays (heavy homework, students stay).
@@ -154,7 +154,7 @@ Staff: Dumbledore (Head); McGonagall (Deputy, Gryffindor, Transfiguration); Snap
 | Halloween | notices Hermione missing or is in that toilet | tells a prefect -> no troll fight -> trio may not form; Hermione stays isolated |
 | Match | sits near the staff stand | sees Quirrell muttering, not only Snape -> early suspicion; Voldemort may turn violent sooner |
 | Christmas | stays at school | night wanderer finds the Mirror; may speak with Dumbledore |
-| Library, Jan | reads Frog cards | names Flamel early -> trio has months to act or tell staff |
+| Library, Jan-Feb | reads Frog cards | names Flamel early -> trio has months to act or tell staff |
 | Match, Feb | near the Forest edge | sees Quirrell go to meet Snape |
 | Norbert | sees smoke and drawn curtains | tells a teacher -> Hagrid risks sacking; carries the crate -> takes points and detention in a canon child's place |
 | Detention | own offence that week | in the Forest, sees the hooded figure; Voldemort knows of another witness |
@@ -253,7 +253,8 @@ Staff: **Lupin** DADA; **Hagrid** Care of Magical Creatures (Kettleburn retired)
 | ~Thu 3 Feb 1994 | Firebolt returned; Scabbers vanishes, blood on sheet | |
 | ~Sat 5 Feb 1994 | **Gryffindor beats Ravenclaw**; that night Sirius at Ron's bed with a knife | Gryffindor sees the panic; Neville's password list blamed |
 | ~Sat 12 Feb 1994 | Hogsmeade; map confiscated | |
-| ~Apr | Buckbeak's case lost (appeal later); Hermione slaps Draco, quits Divination | hearing date ~Fri 11 Feb 1994 [L] |
+| ~Fri 11 Feb 1994 | Buckbeak's hearing lost (appeal later); news ~12 Feb | hearing date [L] |
+| ~Apr | Hermione slaps Draco, quits Divination | |
 | ~Sat 16 Apr 1994 | **Gryffindor 230 - 20 Slytherin; Quidditch Cup** | |
 | ~3 Jun 1994 to 6 Jun 1994 (book Mon-Thu) | exams; Lupin's DADA obstacle course | |
 | ~6 Jun 1994 (book Thursday) | execution day, full moon: Shrieking Shack; Pettigrew exposed and escapes; Time-Turner saves Buckbeak and Sirius; Trelawney's true prophecy | KNOWS: trio, Dumbledore, Lupin, Sirius; Snape disbelieves. Public: Black escaped again |
@@ -357,7 +358,7 @@ Staff: **Snape** Head; **Amycus Carrow** (Dark Arts), **Alecto Carrow** (Muggle 
 | Wed 24 Dec 1997* to ~Fri 26 Dec 1997 | Godric's Hollow; Ron returns; locket destroyed (HIDDEN) |
 | winter-spring | Potterwatch pirate radio (password needed) |
 | Easter 1998 | Ginny does not return; Neville moves into the Room of Requirement; others follow |
-| ~Mar/Apr | Snatchers take the trio; Malfoy Manor; Dobby dies (HIDDEN) |
+| ~early Apr | Snatchers take the trio; Malfoy Manor; Dobby dies (HIDDEN) |
 | Fri 1 May 1998 | Gringotts broken into, dragon escapes; trio reaches Hogwarts via the Hog's Head; Snape flees; under-age evacuated through the Room of Requirement; some slip back |
 | Sat 2 May 1998* | battle; Fred, Lupin, Tonks, Colin, Snape die; Voldemort dies at dawn; about 50 defenders dead |
 | Jun 1998 | no canon account of repairs, exams or feast (not stated) |

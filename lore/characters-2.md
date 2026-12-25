@@ -297,6 +297,8 @@ GM idea: says go home, then quietly acts.
 | Augusta | Lexicon (clothes only) | ns |
 | Crouch Sr | memory | ns |
 
+Checked later (see check-story.md): Lexicon character pages opened for the 35 main people; only Pansy Parkinson's page would not load.
+
 ## Sources (this pass)
 - https://www.hp-lexicon.org/character/ profile pages (about 110 in total across both passes), e.g. /character/flint-family/marcus-flint/, /character/penelope-clearwater/, /character/alicia-spinnet/, /character/black-family/narcissa-black-malfoy/, /character/longbottom-family/augusta-gran-longbottom/
 - Sources listed in characters.md.

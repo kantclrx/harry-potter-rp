@@ -17,6 +17,7 @@
 |---|---|---|---|
 | Y1 Gry | Wed midnight | Astronomy | [B1] |
 | Y1 Gry | 3 times a week | Herbology, greenhouses behind castle | [B1] |
+| Y1 Gry | Thursday | Transfiguration (Friday-breakfast talk of yesterday's homework) | [B1][L] |
 | Y1 Gry + Sly | Friday morning | double Potions | [B1] |
 | Y1 Gry | Friday afternoon | free (Hagrid's tea about 3) | [B1] |
 | Y1 Gry + Sly | Thursday 3:30 (2nd week, about 12 Sept) | first Flying lesson | [B1], date [L] |
@@ -41,7 +42,7 @@
 - Same pairings tend to persist year to year for Gryffindor (Potions Sly, Herbology Huf) [B1-B5]; for other houses [D].
 
 ### Suggested Year 1 grid per house [D, entirely invented except bold]
-Gryffindor (bold = canon): Mon Herbology / Charms / lunch / History. Tue Transfiguration / DADA / lunch / Herbology. Wed History / Charms / lunch / Transfiguration; **00:00 Astronomy**. Thu Herbology / DADA / lunch / **Flying 3:30 (weeks 2 on)**. Fri **double Potions** / lunch / **free**.
+Gryffindor (bold = canon): Mon Herbology / Charms / lunch / History. Tue DADA / Charms / lunch / Herbology. Wed History / Charms / lunch / Transfiguration; **00:00 Astronomy**. Thu Herbology / **Transfiguration** / lunch / **Flying 3:30 (weeks 2 on)**. Fri **double Potions** / lunch / **free**.
 Slytherin: **Fri morning Potions with Gry; Flying with Gry**. Everything else free.
 Hufflepuff and Ravenclaw: no canon slot at all. Sensible: share Potions and Flying with each other [D]; Sprout's and Flitwick's own houses see them as Head of House in class.
 Year 2 grid per house [D]: keep the Y1 grid, drop Flying, move Herbology to Greenhouse Three.
@@ -100,7 +101,7 @@ Canon below is Gryffindor unless said. Other houses get the same syllabus [D]; t
 - L1: register; Flitwick squeaks and topples from his books on reaching Harry's name [B1].
 - Early weeks: basic wand movements [B1]. He sent Neville's toad zooming round the room [B1].
 - Halloween: Wingardium Leviosa on feathers, in pairs. Swish-and-flick; cautionary tale of Baruffio, who mis-said a sound and ended under a buffalo. Seamus sets his feather alight (Harry, his partner, beats it out with a hat); Hermione paired with Ron, corrects him, succeeds; Flitwick applauds. Ron's remark afterwards sends her crying [B1].
-- Exam: make a pineapple tap-dance across a desk, one pupil at a time [B1]. Flitwick told Hermione she scored 112% [B1] [?].
+- Exam: make a pineapple tap-dance across a desk, one pupil at a time [B1]. Flitwick told Hermione she scored 112% [B1][L].
 
 ### Herbology
 - Three times weekly; care and uses of strange plants and fungi [B1].
@@ -155,7 +156,7 @@ Herbology in Greenhouse Three with Hufflepuff; Transfiguration; lunch; DADA. Her
 
 ### Transfiguration
 - Turn a beetle into a button; Ron's wand crackles, stinks of rotten eggs, squashes the beetle; McGonagall not pleased; Harry only gives his beetle exercise [B2].
-- Later: Exams announced for 1 June in class; Neville, startled, vanishes a desk leg [B2].
+- Later: rabbits into slippers [B2][L]. Exams announced for 1 June in class; Neville, startled, vanishes a desk leg [B2].
 
 ### DADA (Lockhart)
 - L1: three-sided sheet of 54 questions about him (favourite colour lilac, ambition, ideal gift), 30 minutes. Hermione full marks, +10 Gry. Then a cage of Cornish pixies: chaos, Neville hung from the chandelier by his ears, ink and books fly, his nonsense incantation fails, he flees and leaves the trio to round them up [B2][L].
@@ -168,7 +169,7 @@ Herbology in Greenhouse Three with Hufflepuff; Transfiguration; lunch; DADA. Her
 ### Potions (Gry+Sly)
 - Swelling Solution: under cover of a firework in Goyle's cauldron (thrown by Harry), Hermione raids Snape's stores; splashed pupils swell and need Deflating Draught [B2].
 - After Dumbledore's removal Slytherins swagger; Malfoy suggests Snape for Headmaster [B2].
-- Homework: antidote/ingredient work [D].
+- Homework: heavy; includes Hair-Raising Potions [B2][L].
 
 ### History of Magic
 - Hermione interrupts a lecture on the International Warlock Convention of 1289 to ask about the Chamber; Binns, startled, miscalls pupils' names and tells the legend of the founders [B2].
@@ -274,7 +275,7 @@ All student groups need Umbridge's approval in Y5 [B5].
 
 ## 12. Exams and failure
 - Y1-4, 6: internal end-of-year exams in June: written papers plus practicals; marks posted about a week later (Y1) or on the last day (Y3) [B1][B3]. Anti-cheating quills [B1].
-- Grades: O, E, A pass; P, D, T fail [B5][B6][L]. Whether Y1-4 internal exams use these letters: not stated (Y1 gives percentages, e.g. 112%) [B1] [?].
+- Grades: O, E, A pass; P, D, T fail [B5][B6][L]. Whether Y1-4 internal exams use these letters: not stated (Y1 gives percentages, e.g. 112%) [B1].
 - O.W.L. (end Y5): two weeks; Ministry examiners (Marchbanks, Tofty) arrive the evening before; Great Hall; theory mornings, practicals afternoons; Astronomy practical at night; McGonagall announces anti-cheating rules; results by owl in July [B5].
 - N.E.W.T. end Y7 [B5].
 - Failing: a failed O.W.L. blocks that N.E.W.T. (whether it can be retaken: not stated) [B5][B6]. For Y1-4: Harry and Ron assume very bad failure could get someone thrown out (they half hoped Goyle would be) [B1]; repeating a year exists only via Rowling's remark that Marcus Flint did [P][?]. Remedial classes, summer resits, rules for holding back: not stated.

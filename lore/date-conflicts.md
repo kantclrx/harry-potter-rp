@@ -8,7 +8,7 @@ Rule used in canon-events.json: `date` is the date the books or the calendar sou
 | B1, 27-31 Jul 1991 (letters, birthday) | 31 Jul = Tuesday (so Fri 27 to Mon 30 before it) | 31 Jul 1991 = Wednesday | (a) keep dates, show book weekdays (b) keep weekdays, shift dates one day (c) Lexicon fix: drop a day before the birthday, add it back after. Harry's birthday must stay 31 Jul |
 | B1, 1 Sept 1991 onward | first Friday, flying Thursday, Saturday match | matches (6 Sep Fri, 12 Sep Thu, 9 Nov Sat) | none needed |
 | B2, 14 Feb 1993 | lessons run that day | Sunday | (a) Valentine on a school Sunday (b) move to Mon 15 |
-| B3, exams and climax June 1994 | Mon 3 to Thu 6 June | 6 Jun 1994 = Monday (3rd = Friday) | (a) keep dates (b) keep weekdays: 9 to 12 Jun (moon still wrong) |
+| B3, exams and climax June 1994 | Mon 3 to Thu 6 June | 6 Jun 1994 = Monday (3rd = Friday) | (a) keep dates (b) keep weekdays: 6 to 9 Jun, as the Lexicon PoA calendar does (moon still wrong) |
 | B4, whole year | 1 Sep Monday, World Cup Monday, Goblet night Saturday 31 Oct, Yule Ball Friday | 1 Sep 1994 Thursday; 31 Oct Monday; 25 Dec Sunday | (a) run GoF on book weekdays as its own internal calendar (recommended) (b) keep real weekdays and let match/Hogsmeade days move |
 | B4, first lessons | both arrival and first lessons read as Monday (B4 internal slip) | - | Lexicon drops a day; file follows it (lessons 1 Sep, book weekday Monday) |
 | B5, whole year | 2 Sep Monday, hearing Thursday 12 Aug, Valentine's Saturday | 2 Sep 1995 Saturday; 12 Aug Saturday; 14 Feb 1996 Wednesday | same two options as B4 |
