@@ -100,7 +100,7 @@ Canon below is Gryffindor unless said. Other houses get the same syllabus [D]; t
 - L1: register; Flitwick squeaks and topples from his books on reaching Harry's name [B1].
 - Early weeks: basic wand movements [B1]. He sent Neville's toad zooming round the room [B1].
 - Halloween: Wingardium Leviosa on feathers, in pairs. Swish-and-flick; cautionary tale of Baruffio, who mis-said a sound and ended under a buffalo. Seamus sets his feather alight (Harry, his partner, beats it out with a hat); Hermione paired with Ron, corrects him, succeeds; Flitwick applauds. Ron's remark afterwards sends her crying [B1].
-- Exam: make a pineapple tap-dance across a desk, one pupil at a time [B1]. Flitwick told Hermione she scored 112% [B1].
+- Exam: make a pineapple tap-dance across a desk, one pupil at a time [B1]. Flitwick told Hermione she scored 112% [B1] [?].
 
 ### Herbology
 - Three times weekly; care and uses of strange plants and fungi [B1].
@@ -274,7 +274,7 @@ All student groups need Umbridge's approval in Y5 [B5].
 
 ## 12. Exams and failure
 - Y1-4, 6: internal end-of-year exams in June: written papers plus practicals; marks posted about a week later (Y1) or on the last day (Y3) [B1][B3]. Anti-cheating quills [B1].
-- Grades: O, E, A pass; P, D, T fail [B5][B6][L]. Whether Y1-4 internal exams use these letters: not stated (Y1 gives percentages, e.g. 112%) [B1].
+- Grades: O, E, A pass; P, D, T fail [B5][B6][L]. Whether Y1-4 internal exams use these letters: not stated (Y1 gives percentages, e.g. 112%) [B1] [?].
 - O.W.L. (end Y5): two weeks; Ministry examiners (Marchbanks, Tofty) arrive the evening before; Great Hall; theory mornings, practicals afternoons; Astronomy practical at night; McGonagall announces anti-cheating rules; results by owl in July [B5].
 - N.E.W.T. end Y7 [B5].
 - Failing: a failed O.W.L. blocks that N.E.W.T. (whether it can be retaken: not stated) [B5][B6]. For Y1-4: Harry and Ron assume very bad failure could get someone thrown out (they half hoped Goyle would be) [B1]; repeating a year exists only via Rowling's remark that Marcus Flint did [P][?]. Remedial classes, summer resits, rules for holding back: not stated.

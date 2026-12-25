@@ -93,7 +93,7 @@ Staff: Dumbledore (Head); McGonagall (Deputy, Gryffindor, Transfiguration); Snap
 **Thu 12 Sep 1991 Thu - flying lesson day** (Thursday*) [B1 ch9]
 - Notice goes up earlier that week. ~15:30 Gryffindor and Slytherin with Hooch. Neville breaks a wrist; Draco takes his Remembrall; Harry dives for it; McGonagall takes him to Wood; made Seeker (meant to be secret; the twins know by dinner).
 - Draco sets a midnight duel as a trap. Harry, Ron, Hermione, Neville, running from Filch, go through the locked door: three-headed dog on a trapdoor. KNOWS: those four. Rest of school: nothing.
-- ~Thu 19 Sep 1991: owls deliver the Nimbus 2000 at breakfast, about a week later [B1 ch10]. Practice three evenings a week.
+- ~Fri 20 Sep 1991: owls deliver the Nimbus 2000 at breakfast, about a week later [B1 ch10]. Practice three evenings a week.
 
 **Thu 31 Oct 1991* - Halloween** [B1 ch10]
 - Charms: Wingardium Leviosa; Ron's remark; Hermione cries in a girls' toilet all afternoon.
@@ -175,7 +175,7 @@ Changes: **Lockhart** DADA; Ginny, Colin Creevey, Luna start; Draco becomes Slyt
 ## Autumn term
 - Tue 1 Sep 1992* Tue: barrier sealed (Dobby); Harry and Ron fly the car, hit the Whomping Willow, Ron's wand snaps [B2 ch5]. Muggles see it; the Evening Prophet prints it that day. Snape wants expulsion; detentions. Ginny sorted into Gryffindor; she is writing in the diary.
 - Wed 2 Sep 1992: Howler at breakfast. Colin with camera trails Harry.
-- ~Thu 3 Sep 1992: Mandrakes in greenhouse three; Lockhart's quiz about himself, Cornish pixie shambles [B2 ch6].
+- Wed 2 Sep 1992 (same day as the Howler): Mandrakes in greenhouse three; Lockhart's quiz about himself, Cornish pixie shambles [B2 ch6].
 - ~Sat 5 Sep 1992 Sat: Slytherin claims the pitch with new brooms; Draco says "Mudblood"; Ron's slug curse; Hagrid explains. Evening detentions: Harry hears the voice in Lockhart's office; Ron polishes trophies [B2 ch7].
 - ~October: colds, Pepperup steaming from ears; Ginny looks ill (diary: HIDDEN). Hagrid: something is killing his roosters.
 - Sat 31 Oct 1992* Sat: Nick's 500th Deathday party (trio attend; Myrtle). Voice again; **Attack 1: Mrs Norris** petrified, writing on the wall says the Chamber is open, water on the floor. The crowd leaving the feast sees it; Draco shouts that Mudbloods are next [B2 ch8].
@@ -196,7 +196,7 @@ Changes: **Lockhart** DADA; Ginny, Colin Creevey, Luna start; Draco becomes Slyt
 - Jan-Feb: Harry and Ron find the diary in Myrtle's flooded toilet (Ginny threw it away) [B2 ch13].
 - ~early Feb: Hermione out. No new attacks; mood lifts; Lockhart takes credit.
 - Sun 14 Feb 1993* (a Sunday, but classes run): Lockhart's Valentine dwarves; Ginny sees Harry has the diary. That evening Riddle shows Harry Hagrid's capture, 1943.
-- ~Mar: Harry's dormitory ransacked, diary taken (Ginny). Only a Gryffindor could get in.
+- ~Fri 7 May 1993 (evening before the match): Harry's dormitory ransacked, diary taken (Ginny). Only a Gryffindor could get in.
 - ~Sun 11 Apr 1993 Easter holidays: second-years choose third-year subjects.
 - Spring: Mandrakes turn moody, then party, then climb into each other's pots = nearly ready [B2 ch13-14].
 - Sat 8 May 1993 Sat: match day; Harry hears the voice; Hermione runs to the library. **Attack 4: Hermione and Penelope Clearwater** petrified nearby with a mirror [B2 ch14]. Gryffindor v Hufflepuff cancelled as teams come out; no Cup that year.
@@ -255,8 +255,8 @@ Staff: **Lupin** DADA; **Hagrid** Care of Magical Creatures (Kettleburn retired)
 | ~Sat 12 Feb 1994 | Hogsmeade; map confiscated | |
 | ~Apr | Buckbeak's case lost (appeal later); Hermione slaps Draco, quits Divination | hearing date ~Fri 11 Feb 1994 [L] |
 | ~Sat 16 Apr 1994 | **Gryffindor 230 - 20 Slytherin; Quidditch Cup** | |
-| ~Mon 6 Jun 1994 to Thu 9 Jun 1994 | exams; Lupin's DADA obstacle course | |
-| ~Thu 9 Jun 1994 | execution day, full moon: Shrieking Shack; Pettigrew exposed and escapes; Time-Turner saves Buckbeak and Sirius; Trelawney's true prophecy | KNOWS: trio, Dumbledore, Lupin, Sirius; Snape disbelieves. Public: Black escaped again |
+| ~3 Jun 1994 to 6 Jun 1994 (book Mon-Thu) | exams; Lupin's DADA obstacle course | |
+| ~6 Jun 1994 (book Thursday) | execution day, full moon: Shrieking Shack; Pettigrew exposed and escapes; Time-Turner saves Buckbeak and Sirius; Trelawney's true prophecy | KNOWS: trio, Dumbledore, Lupin, Sirius; Snape disbelieves. Public: Black escaped again |
 | next day | Snape lets slip "werewolf"; Lupin resigns | school knows |
 | ~Fri 17 Jun 1994 | feast: Gryffindor House Cup, third year running | |
 - **Ordinary student:** Prophet: Black still at large, sightings, Ministry embarrassed. Fat Lady gossip, Dementors at gates, Buckbeak talk from Slytherins. Never knows: Animagi, map, Time-Turner, Black's innocence.
@@ -284,7 +284,7 @@ Staff: **"Moody"** DADA (really Crouch Jr: HIDDEN); Grubbly-Plank covers CoMC in
 | Mar | Witch Weekly smear of Hermione, hate mail; Hogsmeade; trio meets Sirius in a cave (HIDDEN) |
 | late May | Third Task explained; Crouch Sr appears raving, Krum stunned, Crouch vanishes (killed: HIDDEN) |
 | 24 Jun* | Prophet calls Harry disturbed; Third Task at dusk; Cedric killed, Voldemort returns; Moody unmasked; Crouch Jr Kissed |
-| late Jun | leaving feast: Dumbledore says Voldemort killed Cedric; train home |
+| ~2-3 Jul 1995 | leaving feast: Dumbledore says Voldemort killed Cedric; train home |
 - **Ordinary student:** Prophet: World Cup riot and Ministry blunders (Skeeter), raid on Moody's dustbins with Arthur Weasley mocked, Tournament coverage, Hagrid exposé, Harry hit-pieces; nothing official about a return. Sees three tasks from the stands (little visible in tasks two and three).
 - **Doors:** Goblet (under-17s cannot enter; can watch who approaches); notices the hip flask, the thefts from Snape's stores, or a wrong name on the map; helps a champion or Neville; in the grounds when Crouch appears -> Crouch Sr survives, the plot unravels; touches maze or cup -> prevents or shares the graveyard; Cedric alive but no other witness -> Ministry still doubts.
 
@@ -296,7 +296,7 @@ Staff: **Umbridge** DADA, then High Inquisitor, then Head; Trelawney sacked, **F
 | Aug 1995 | Dementors in Surrey (2 Aug); Order at Grimmauld Place; Harry cleared at hearing 12 Aug*. Order and who sent Dementors: HIDDEN |
 | 1 Sep* | Thestrals seen by some; Umbridge's feast speech |
 | Mon 2 Sep* | first classes; Harry's outburst -> detentions with the blood quill (he hides it) |
-| ~8 Sep | Decree 23: High Inquisitor; inspections begin |
+| ~9 Sep | Decree 23: High Inquisitor; inspections begin |
 | ~5 Oct | Hogsmeade; DA founded at the Hog's Head (about 25-28 students) |
 | ~7 Oct | Decree 24: all groups disbanded; Hedwig hurt |
 | ~9 Oct | first DA meeting, Room of Requirement; the signed list is jinxed |
@@ -375,10 +375,10 @@ Staff: **Snape** Head; **Amycus Carrow** (Dark Arts), **Alecto Carrow** (Muggle 
 - Full moons in B3 do not fit the real 1993-94 moon; do not use an astronomy table for Lupin.
 - Flamel's age and Nick's Deathday imply different years; Dudley's PlayStation (summer 1994) predates its release [L].
 ## Source disagreements
-- Nimbus delivery 19 vs 20 Sep 1991 (two Lexicon pages).
+- Nimbus delivery 19 vs 20 Sep 1991 (two Lexicon pages): 20 used.
 - Lexicon calendar summary showed -5 points at first Potions; book gives 1 + 1. Book wins.
-- Lockhart's first lesson 2 vs 3 Sep 1992.
-- PoA climax 6 vs 9 Jun 1994 (two Lexicon pages). PoA final: April (book: first Saturday after Easter) vs "May" on the Lexicon timeline.
+- Lockhart's first lesson 2 vs 3 Sep 1992: 2 used (book: Howler and first lessons the same morning); the Lexicon calendar has 3.
+- PoA climax 6 vs 9 Jun 1994 (two Lexicon pages): 6 used, matching canon-events.json. PoA final: April (book: first Saturday after Easter) vs "May" on the Lexicon timeline.
 - DH Malfoy Manor: 30 Mar (timeline page) vs April (calendar page).
 - A second Lexicon PS calendar assumes 31 Jul was Tuesday and puts the first letter on 24 June.
 - B5 Quidditch final: end of May vs 1 Jun (calendar page).

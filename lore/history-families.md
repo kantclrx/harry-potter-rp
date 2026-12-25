@@ -203,7 +203,7 @@ Source: anonymous Pure-Blood Directory, early 1930s, believed by Cantankerus Not
 |Carrow|Amycus, Alecto|Death Eaters [B6]|not stated|
 |Crouch|Barty Sr, heads International Magical Co-operation; son hidden|Sr anti-Dark, ruthless|not stated|
 |Fawley|none named for 1991; Minister Hector (past)|not stated|not stated|
-|Flint|Marcus (6th year, Slytherin Quidditch captain)|Slytherin|not stated|
+|Flint|Marcus (5th year in 1991-92, Slytherin Quidditch captain)|Slytherin|not stated|
 |Gaunt|extinct by name; only heir is Riddle|supremacist|Little Hangleton shack [B6]|
 |Greengrass|Daphne (first year), Astoria (born c.1982)|not stated|not stated; a blood curse on an ancestor surfaces in Astoria [P]/Cursed Child[?]|
 |Lestrange|three in Azkaban|Death Eaters|family vault at Gringotts|

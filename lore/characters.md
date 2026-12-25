@@ -499,7 +499,7 @@ Past staff: Armando Dippet (Head before Dumbledore); Galatea Merrythought (Defen
 |---|---|
 | Weasley | Arthur, Molly; Bill, Charlie, Percy, Fred, George, Ron, Ginny; Great-aunt Muriel; ghoul; owl Errol |
 | Malfoy | Lucius, Narcissa, Draco; grandfather Abraxas |
-| Black | Walburga (dead by 1991 [?]), Sirius, Regulus; cousins Bellatrix, Narcissa, Andromeda (married Muggle-born Ted Tonks; daughter Nymphadora) |
+| Black | Walburga (d.1985 [P] family tree), Sirius, Regulus; cousins Bellatrix, Narcissa, Andromeda (married Muggle-born Ted Tonks; daughter Nymphadora) |
 | Longbottom | Augusta, Frank, Alice, Neville, Algie, Enid |
 | Lovegood | Xenophilius (white candyfloss hair, cross-eyed), Luna |
 | Diggory | Amos, wife, Cedric |

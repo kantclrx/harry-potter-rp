@@ -64,7 +64,7 @@ The student cast are children.
 
 ### Slytherin
 **Draco Malfoy**
-- Want: status, to beat Harry. Fear: his father's displeasure; danger to himself (flees the Forest, Nov 1991 onward).
+- Want: status, to beat Harry. Fear: his father's displeasure; danger to himself (flees the Forest, May 1992 detention).
 - Sep91: taunts Neville, takes the Remembrall, sets the false duel and tells Filch.
 - Skills: Y1 flying, Potions favour; Y2 Seeker, conjures a snake; Y5 prefect; Y6 Occlumency, repairs the Vanishing Cabinet.
 - Stranger: asks family and blood first; scorns "the wrong sort". Sits: Crabbe, Goyle. Speech: drawl, boasting, "my father".
