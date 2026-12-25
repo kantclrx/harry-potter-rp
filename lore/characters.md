@@ -116,7 +116,7 @@ Common "standing 1 Sept 1991": 11 years old (Hermione turns 12 on 19 Sept), firs
 
 #### Neville Longbottom
 - Born 30 Jul 1980 [P]. Gryffindor. Pure-blood.
-- Looks: round face, plump [B1]; hair/eyes not stated.
+- Looks: round face, plump [B1]; blond hair (Rowling interview, per Lexicon) [P]; eyes not stated.
 - Family: parents Frank and Alice (St Mungo's); raised by grandmother Augusta; great-uncle Algie.
 - Wand: his father's (until 1996); cherry, unicorn hair from 1996 [B6]. Pet: toad Trevor.
 - Personality: timid, forgetful, kind, stubbornly brave.
@@ -247,7 +247,7 @@ Year = school year they are in during 1991-92.
 | Fred, George Weasley | G | 3rd | 1989-96 | card below |
 | Lee Jordan | G | 3rd | 1989-96 | dreadlocks, tarantula, Quidditch commentator [B1] |
 | Angelina Johnson | G | 3rd | 1989-96 | tall, black; Chaser, captain 1995 [B5] |
-| Alicia Spinnet | G | 3rd [?] | 1989-96 | Chaser |
+| Alicia Spinnet | G | 3rd [B2] | 1989-96 | Chaser |
 | Kenneth Towler | G | 3rd [?] | - | twins gave him boils [B5] |
 | Patricia Stimpson | G | 3rd [?] | - | faints over OWLs [B5] |
 | Katie Bell | G | 2nd | 1990-97 | Chaser; cursed necklace 1996 [B6] |
@@ -258,7 +258,7 @@ Year = school year they are in during 1991-92.
 | Percy Weasley | G | 5th | 1987-94 | card below |
 | Oliver Wood | G | 5th | 1987-94 | card below |
 | Penelope Clearwater | R | 5th | 1987-94 | prefect, long curly hair, petrified 1993 [B2] |
-| Marcus Flint | S | 5th/6th [?] | c.1986-94 | Slytherin captain, big, poor teeth; repeats a year [P][?] |
+| Marcus Flint | S | 5th [B1, corrected printings] | c.1986-94 | Slytherin captain, big, poor teeth; still at school 1993-94, so repeats a year |
 | Terence Higgs | S | unknown | - | Slytherin Seeker 1991 [B1] |
 | Miles Bletchley | S | 3rd [W] | 1989-96 | Keeper |
 | Adrian Pucey | S | 3rd-4th [W] | - | Chaser [B1] |
@@ -300,7 +300,7 @@ Year = school year they are in during 1991-92.
 - Speech: finish each other's thoughts, mock-formal banter. Skills: Beaters, inventions, secret passages.
 
 #### Oliver Wood
-- c.1976 [W]; 14-15. Fifth year. Burly. Keeper, captain. Wants the Quidditch Cup above all. Speech: long intense pep talks. Leaves 1994 for Puddlemere reserves.
+- c.1976 [W]; 15. Fifth year. Burly. Keeper, captain. Wants the Quidditch Cup above all. Speech: long intense pep talks. Leaves 1994 for Puddlemere reserves.
 
 #### Cedric Diggory
 - Autumn 1977 [W] (turned 17 before Oct 31 1994 [B4]); 13. Hufflepuff. Tall, dark hair, grey eyes [B4]. Parents Amos and Mrs Diggory.
@@ -539,7 +539,7 @@ Past staff: Armando Dippet (Head before Dumbledore); Galatea Merrythought (Defen
 | Fred, George | 1 Apr 1978 | 13 | P |
 | Angelina Johnson | Oct 1977 | 13 | W |
 | Cedric Diggory | autumn 1977 | 13 | W |
-| Oliver Wood | c.1976 | 14-15 | W ? |
+| Oliver Wood | c.1976 | 15 | W |
 | Percy Weasley | 22 Aug 1976 | 15 | P |
 | Tonks | c.1973 | c.18 | W |
 | Charlie Weasley | 12 Dec 1972 or 1973 | 17-18 | ? |
