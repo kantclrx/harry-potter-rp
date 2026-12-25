@@ -20,11 +20,11 @@ Tags per _FORMAT.md. [B#] tags are from the researcher's knowledge of the books 
 | 1612 | Goblin rebellion; Hogsmeade inn used as HQ | [B3] |
 | 1631 | Code of Wand Use: non-humans barred from carrying wands (goblin grievance) | [B4][P] |
 | 1637 | Werewolf Code of Conduct | [B: Fantastic Beasts] |
-| 1689 signed, 1692 in force | International Statute of Secrecy | [B1][P][?] |
+| 1689 signed, 1692 in force | International Statute of Secrecy | [B2][B7][P][?] |
 
 ## 2. Goblin rebellions and grievances
 - Frequent in 17th-18th c.; Binns's class covers them at length [B4][B5].
-- Named: 1612 [B3]; 18th-century wave [B4]; leaders/figures Urg the Unclean, Bodrod the Bearded, Ug the Unreliable appear in coursework [B4][B5][?] exact roles.
+- Named: 1612 [B3]; 18th-century wave [B4]; leaders/figures Urg the Unclean, Bodrod the Bearded, Ug the Unreliable come up in 1995 exams, but Ron says he invented some of the names: treat as doubtful [B4].
 - 1752: Minister Boot resigns over a mishandled rebellion; successor Flack resigns when goblins ally with werewolves; Gore crushes revolts [P].
 - 1865: goblins given full control of Gringotts [P][?].
 - Root issues: wand ban; ownership of goblin-made objects (goblins see a buyer as renting until death) [B7].
@@ -83,7 +83,7 @@ Wizards' Council, then Ministry of Magic (formed 1707; first Minister had been C
 | Object | Where | Tag |
 |---|---|---|
 |Sword|not stated (appears from the Hat in 1993)|[B2]|
-|Sorting Hat|Headmaster's office|[B1][B4]|
+|Sorting Hat|Headmaster's office|[B2][B4]|
 |Diadem (Horcrux)|Room of Requirement, hidden by Voldemort; Helena had stolen it and hid it in Albania, where the Bloody Baron killed her, centuries earlier|[B7]|
 |Cup (Horcrux)|Lestrange vault, Gringotts|[B7]|
 |Locket (Horcrux)|12 Grimmauld Place with Kreacher since 1979|[B6][B7]|
@@ -169,7 +169,7 @@ Wizards' Council, then Ministry of Magic (formed 1707; first Minister had been C
 |Dedalus Diggle|alive|
 |Aberforth Dumbledore|alive; Hog's Head|
 |Rubeus Hagrid|alive; gamekeeper|
-Also linked in the first war, not in the photo list: McGonagall, Arabella Figg (Squib, Little Whinging), Mundungus Fletcher, Snape as spy [B5][B7][?] formal membership. Arthur and Molly were not in the first Order as far as shown [?].
+Also linked in the first war, not in the photo list: McGonagall, Arabella Figg (Squib, Little Whinging), Mundungus Fletcher, Snape as spy [B5][B7][?] formal membership. Arthur and Molly were not in the first Order: said of Molly, implied for Arthur [B5].
 
 ## 8. Trials and aftermath [B4 ch.19, 27, 30 unless noted]
 | Person | Outcome | In 1991 |
@@ -186,7 +186,7 @@ Also linked in the first war, not in the photo list: McGonagall, Arabella Figg (
 |Ludo Bagman|acquitted unanimously (passed info to Rookwood unknowingly)|free; heads Games and Sports by 1994, date of appointment not stated|
 |Lucius Malfoy|claimed Imperius; went free [B1][B2]|free, rich, school governor|
 |Avery|claimed Imperius|free|
-|Crabbe, Goyle, Nott, Macnair|free; how not stated [B4 ch.33]|free; Macnair works for Ministry as executioner [B3]|
+|Crabbe, Goyle, Nott, Macnair|cleared about 1982 [B4 ch.36]|free; Macnair works for Ministry as executioner [B3]|
 |Carrows, Yaxley, Rowle, Selwyn|no 1980s trial stated|status not stated|
 |Hagrid|1943 expulsion still on record|wand broken|
 
@@ -213,7 +213,7 @@ Source: anonymous Pure-Blood Directory, early 1930s, believed by Cantankerus Not
 |Nott|Nott Sr (widower, Death Eater), Theodore (first year)|Voldemort|not stated|
 |Ollivander|Garrick, wandmaker|neutral|Diagon Alley shop|
 |Parkinson|Pansy (first year)|Slytherin|not stated|
-|Prewett|Molly Weasley; great-aunt Muriel (about 101) [B7]; Ignatius (+Lucretia Black, d.1992; Ignatius status not stated)|anti-Voldemort|not stated|
+|Prewett|Molly Weasley; great-aunt Muriel (107 in 1997) [B7]; Ignatius (+Lucretia Black, d.1992; Ignatius status not stated)|anti-Voldemort|not stated|
 |Rosier|Druella (BFT, status not stated); Evan dead|Voldemort|not stated|
 |Rowle|Thorfinn|Death Eater [B6][B7]|not stated|
 |Selwyn|a Death Eater Selwyn [B7]; Umbridge falsely claims kinship|Voldemort|not stated|

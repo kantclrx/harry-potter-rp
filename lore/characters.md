@@ -39,7 +39,7 @@ The official article prints 39 names; the 40th, Runcorn, is visible in the noteb
 | Crabbe, Vincent | Slytherin [B1] | S / pure | |
 | Davis, Tracey | Slytherin [P] | S / unclear (altered star) | half-blood [P][?] |
 | Entwhistle, Kevin | Ravenclaw [P] | R / Muggle-born | |
-| Finch-Fletchley, Justin | Hufflepuff [B2] | H / Muggle-born | |
+| Finch-Fletchley, Justin | Hufflepuff [B1] | H / Muggle-born | |
 | Finnigan, Seamus | Gryffindor [B1] | G / ringed (scribbled) | books: half-blood |
 | Goldstein, Anthony | Ravenclaw [B5] | H / half | moved house |
 | Goyle, Gregory | Slytherin [B1] | S / pure | |
@@ -91,7 +91,7 @@ Common "standing 1 Sept 1991": 11 years old (Hermione turns 12 on 19 Sept), firs
 
 #### Ronald Weasley
 - Born 1 Mar 1980 [P]. Gryffindor. Pure-blood.
-- Looks: tall, thin, gangling; big hands and feet; long nose; freckles; red hair; blue eyes; worn second-hand robes [B1].
+- Looks: tall, thin, gangling; big hands and feet; long nose; freckles; red hair [B1]; blue eyes (later books); worn second-hand robes [B1].
 - Family: sixth of seven children of Arthur and Molly; The Burrow.
 - Wand: Charlie's old one, unicorn hair poking out [B1] (ash, 12 in [P]); willow, unicorn, 14 in from 1993 [B3]. Pet: rat Scabbers (from Percy).
 - Personality: warm, funny, blunt, loyal, envious when overshadowed, lazy about study.
@@ -129,7 +129,7 @@ Common "standing 1 Sept 1991": 11 years old (Hermione turns 12 on 19 Sept), firs
 
 #### Draco Malfoy
 - Born 5 Jun 1980 [P]. Slytherin. Pure-blood.
-- Looks: pale pointed face, sleek white-blond hair, grey eyes [B1]; expensive robes.
+- Looks: pale pointed face [B1]; sleek white-blond hair, grey eyes (later books); expensive robes.
 - Family: Lucius and Narcissa. Wand: hawthorn, unicorn hair, 10 in [B7]. Pet: eagle owl.
 - Personality: proud, sneering, clever, showy, cautious under real danger.
 - Wants: status and his father's approval. Fears: losing both; from 1996, his family being killed.
@@ -174,7 +174,7 @@ Common "standing 1 Sept 1991": 11 years old (Hermione turns 12 on 19 Sept), firs
 
 #### Pansy Parkinson
 - Born c.1979-80. Slytherin. Pure-blood (family on the Sacred list [P]).
-- Looks: hard face, likened to a pug [B1][B3]. Wand/pet: not stated.
+- Looks: hard face [B1], likened to a pug [B3]. Wand/pet: not stated.
 - Personality: sharp-tongued, mocking, loyal to Draco's circle. Wants: standing in Slytherin. Fears: not stated.
 - Speech: shrill taunts. Skills: prefect Y5. In 1998 urges handing Harry over [B7].
 
@@ -188,7 +188,7 @@ Common "standing 1 Sept 1991": 11 years old (Hermione turns 12 on 19 Sept), firs
 - Personality: clever loner who joins no gang [P]. Wants/fears: not stated. Hiding: his father's allegiance (all along). Speech: sparing.
 
 #### Vincent Crabbe
-- Born 1979-80. Slytherin. Pure-blood. Looks: large, thickset, thick neck, pudding-bowl hair [B1].
+- Born 1979-80. Slytherin. Pure-blood. Looks: large, thickset [B1]; thick neck, pudding-bowl hair (later books).
 - Father a Death Eater. Personality: brutish, greedy, slow; in 1998 turns violent and casts Fiendfyre, dies [B7]. Speech: grunts.
 
 #### Gregory Goyle
@@ -266,9 +266,9 @@ Year = school year they are in during 1991-92.
 | Warrington | S | 3rd [W] | 1989-96 | Chaser |
 | Bole, Derrick | S | 3rd+ [W] | - | Beaters from 1993 [B3] |
 | Roger Davies | R | 3rd [?] | - | Ravenclaw captain [B3] |
-| Eddie Carmichael | R | 2nd [?] | - | sells study "aids" [B5] |
+| Eddie Carmichael | R | 2nd [B5] | - | sells study "aids" [B5] |
 | Marcus Belby | R | 2nd | 1990-97 | uncle invented Wolfsbane [B6] |
-| Zacharias Smith | Hf | not stated (D.A. 1995; often taken as Harry's year) [?] | - | sceptical, abrasive Chaser |
+| Zacharias Smith | Hf | not stated (D.A. 1995; often taken as Harry's year) [?] | tall, skinny, blond, upturned nose [B5] | sceptical, abrasive Chaser |
 | Romilda Vane | G | - | 1993-2000 | dark eyes and hair; pushy [B6] |
 | Demelza Robins, Jimmy Peakes, Ritchie Coote | G | - | 1993/94- | Quidditch 1996-97 [B6] |
 | Jack Sloper, Andrew Kirke | G | - | - | stand-in Beaters 1995-96 [B5] |
@@ -334,7 +334,7 @@ Year = school year they are in during 1991-92.
 
 #### Severus Snape
 - 9 Jan 1960 [P]; 31. Potions, Head of Slytherin. Half-blood.
-- Thin, sallow, greasy black hair to shoulders, hooked nose, black eyes, uneven yellow teeth, black robes [B1].
+- Thin, sallow, greasy black hair, hooked nose, cold black eyes [B1]; hair to the shoulders, uneven yellow teeth (later books); black robes.
 - Family: Muggle father Tobias, witch mother Eileen Prince (dead or not: not stated). Wand: not stated. Pet: none.
 - Cold, sarcastic, vindictive, brave. Wants: Lily's son alive, the Defence post. Fears: exposure of his feelings [?].
 - Hiding: love for Lily, his role in the prophecy leak, deal with Dumbledore (1980-81), Death Eater Mark.
@@ -376,7 +376,7 @@ Year = school year they are in during 1991-92.
 | Bathsheda Babbling | Ancient Runes | name from [P] |
 | Charity Burbage | Muggle Studies | murdered 1997 [B7]; start year not stated [?] |
 | Silvanus Kettleburn | Care of Magical Creatures to 1993 | has lost limbs; retires [B3] |
-| Wilhelmina Grubbly-Plank | relief CoMC | brisk, grey crew cut, pipe [B4] |
+| Wilhelmina Grubbly-Plank | relief CoMC | brisk, elderly, cropped grey hair, prominent chin [B4] |
 | Gilderoy Lockhart | Defence 1992-93 | b. 26 Jan 1964; wavy blond hair, forget-me-not robes, fraud; ends in St Mungo's |
 | Remus Lupin | Defence 1993-94 | card in 5 |
 | "Alastor Moody" | Defence 1994-95 | actually Barty Crouch Jr under Polyjuice; real Moody locked in his trunk |
@@ -430,7 +430,7 @@ Past staff: Armando Dippet (Head before Dumbledore); Galatea Merrythought (Defen
 - Harry's godfather; brother Regulus (dead 1979). Dog Animagus (unregistered). Wants: Pettigrew. Fears: not stated. Hiding: Animagus form, innocence claim ignored. Speech: hoarse, fierce, barking laugh. Escapes 1993, dies June 1996.
 
 #### Remus Lupin
-- 10 Mar 1960 [P]; 31. Gryffindor, half-blood, werewolf since age four to five [B6][P]. Thin, prematurely grey-flecked light brown hair, shabby robes, scars [B3].
+- 10 Mar 1960 [P]; 31. Gryffindor, half-blood, werewolf since early childhood [B3][B6], age four to five [P]. Thin, prematurely grey-flecked light brown hair, shabby robes, scars [B3].
 - Wand: cypress, unicorn, 10 1/4 in [P]. Wants: work and acceptance. Fears: the full moon (boggart). Hiding: lycanthropy; that his friends were Animagi. Speech: mild, wry, patient. Sept 1991: poor, drifting.
 
 #### Peter Pettigrew
@@ -442,7 +442,7 @@ Past staff: Armando Dippet (Head before Dumbledore); Galatea Merrythought (Defen
 - Wand: yew, phoenix feather, 13 1/2 in (hidden or kept: not with him in 1991). Snake Nagini (later). Wants: a body, immortality. Fears: death. Hiding: Horcruxes (made 1943 onward). Speech: high, cold, soft. Returns bodily June 1995; dies 2 May 1998.
 
 #### Lucius Malfoy
-- c.1954 [B5]; about 37. Slytherin, pure-blood. Pale, long white-blond hair, grey eyes [B2]. School governor; escaped Azkaban claiming Imperius.
+- c.1954 [B5]; about 37. Slytherin, pure-blood. Pale pointed face, sleek hair [B2]; long white-blond hair, grey eyes (later books). School governor; escaped Azkaban claiming Imperius.
 - Wand: elm, dragon heartstring [B7]. Wants: influence, blood order. Fears: losing position; his master's anger. Hiding: loyalty to the old cause; the diary. Speech: silky, drawling, veiled insults.
 
 #### Narcissa Malfoy
@@ -469,7 +469,7 @@ Past staff: Armando Dippet (Head before Dumbledore); Galatea Merrythought (Defen
 ### 5b. Order of the Phoenix (dormant in 1991; re-formed June 1995)
 - First-war survivors/members: Dumbledore, McGonagall [?], Hagrid, Snape (secretly), Moody, Lupin, Sirius (jailed), Pettigrew (traitor), Aberforth (rough barman, goats), Elphias Doge (wheezy old friend), Dedalus Diggle (small, violet top hat, excitable), Emmeline Vance (stately), Sturgis Podmore (straw hair), Mundungus Fletcher (squat, ginger, petty crook), Arabella Figg (squib, cats, watches Harry), Alice and Frank Longbottom (St Mungo's).
 - Dead in first war: James, Lily, Fabian and Gideon Prewett, Marlene McKinnon, Edgar Bones, Caradoc Dearborn (missing), Benjy Fenwick, Dorcas Meadowes.
-- Join later: Molly, Arthur, Bill, Charlie, Fleur, Tonks (b. c.1973; Metamorphmagus, clumsy), Kingsley Shacklebolt (tall, bald, deep calm voice, Auror), Hestia Jones, Fred, George.
+- Join later: Molly, Arthur, Bill, Charlie, Fleur, Tonks (b. c.1973; Metamorphmagus, clumsy), Kingsley Shacklebolt (tall, bald, deep calm voice, Auror), Hestia Jones. (Fred and George are kept out in 1995: still at school.)
 - Bill (b. 29 Nov 1970 [?]; 20): Gringotts curse-breaker in Egypt, long hair, fang earring. Charlie (b. 12 Dec 1972 [?]; 18): dragon keeper in Romania, stocky, burns.
 
 ### 5c. Death Eaters and allies (state in Sept 1991)
@@ -481,7 +481,7 @@ Past staff: Armando Dippet (Head before Dumbledore); Galatea Merrythought (Defen
 | Bellatrix, Rodolphus, Rabastan Lestrange, Dolohov, Rookwood, Mulciber, Travers | Azkaban | break out 1996 (Travers earlier or later [?]) |
 | Barty Crouch Jr | hidden at home under Imperius | thought dead |
 | Pettigrew | rat | |
-| Yaxley, Selwyn, Rowle, Jugson, Gibbon, Carrows | free / unexposed | appear 1996-98 |
+| Yaxley, Selwyn, Rowle, Jugson, Gibbon, Carrows | free / unexposed | appear 1996-98; Gibbon dies in June 1997 (hit by his own side) [B6] |
 | Regulus Black, Rosier, Wilkes | dead | |
 | Fenrir Greyback | at large | werewolf, bit Lupin |
 
@@ -570,7 +570,7 @@ Birthday only (year not stated): Flitwick 17 Oct, Sprout 15 May, Slughorn 28 Apr
 4. Birth years for students are largely computed (school-year arithmetic anchored on 1992 = Nick's 500th deathday), not stated in books. Weekdays in the books often contradict real calendars.
 5. Bill and Charlie: years differ between sources (Lexicon argues 1971 and 1973; 1970 and 1972 used here); B1 remarks about when Gryffindor last won the Cup (Charlie as Seeker) do not fit a Charlie who left only in summer 1991.
 6. Marcus Flint is in his final year in 1993-94 again although old enough to have left (explained as a repeat).
-7. Professors' tenure: McGonagall "thirty-nine years in December" [B5] fits a 1956 start; Snape "fourteen years" in 1995 fits 1981. Trelawney "nearly sixteen years" in 1996 fits about 1980.
+7. Professors' tenure: McGonagall "thirty-nine years in December" [B5] fits a 1956 start; Snape "fourteen years" in 1995 fits 1981. Trelawney "nearly sixteen years" in Sept 1995 fits about 1980.
 8. Dean's blood status: books leave it unknown in 1997; wizard father is extra material.
 9. Charity Burbage and Quirrell: who taught Muggle Studies in 1991 is not stated.
 10. Gaps (not stated): wands and pets of most students; appearance of Daphne, Terry, Anthony, Lavender; Snape's wand; birthdays of most year-mates.

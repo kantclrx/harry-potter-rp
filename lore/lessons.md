@@ -7,7 +7,7 @@
 - Core Y1-2: Astronomy (Sinistra), Charms (Flitwick, head of Ravenclaw), Defence/DADA (new teacher yearly), Herbology (Sprout, Hufflepuff), History of Magic (Binns), Potions (Snape, Slytherin; Slughorn from Y6), Transfiguration (McGonagall, Gryffindor) [B1-B6]. Flying: Y1 only (Hooch) [B1].
 - Electives picked Easter of Y2, at least two: Ancient Runes, Arithmancy (Vector), Care of Magical Creatures (Kettleburn, then Hagrid from Y3; Grubbly-Plank cover), Divination (Trelawney; Firenze from Y5), Muggle Studies [B2][B3][L].
 - Day: breakfast with owl post; timetables handed out at breakfast on the first day (Y2 by McGonagall); bell; two morning periods with a break; lunch; afternoon period(s); "double" = twice as long [B1-B5][L]. Lexicon gives 9 am start and 1 pm restart [L].
-- Weekends free of lessons; first Friday afternoon free for Y1 Gryffindor [B1].
+- Weekends free of lessons; Friday afternoons free for Y1 Gryffindor [B1].
 - Term: lessons from 2 Sept; Christmas and Easter breaks; exams early June; results about a week later; train in late June [B1-B5][L].
 
 ## 1. Timetables
@@ -24,7 +24,7 @@
 | Y2 Gry | first day | Herbology (with Huf), then Transfiguration, lunch, DADA | [B2][L] |
 | Y2 Gry | second day, morning | Charms | [L] |
 | Y2 Gry + Sly | Thursday afternoon | double Potions | [B2][?] |
-| Y3 Gry | Monday* | Divination, Transfiguration, lunch, Creatures (with Sly) | [B3] |
+| Y3 Gry | first day of term (weekday not stated) | Divination, Transfiguration, lunch, Creatures (with Sly) | [B3] |
 | Y3 Gry + Sly | Thursday, late morning | double Potions; DADA after lunch that day | [B3][L] |
 | Y4 Gry | Monday | Herbology (Huf), Creatures (Sly), lunch, Divination | [B4][L] |
 | Y4 Gry | Thursday / Friday | DADA with Moody Thursday / double Potions Friday | [B4][L] |
@@ -122,11 +122,11 @@ Canon below is Gryffindor unless said. Other houses get the same syllabus [D]; t
 
 ### DADA (Quirrell)
 - Garlic-reeking room, said to be against a Romanian vampire; turban supposedly a gift from an African prince for seeing off a zombie; Seamus asks how, Quirrell goes pink and talks about the weather. The class treats it as a joke [B1].
-- Syllabus, homework, exam content: not stated (curses/jinxes mentioned generally).
+- Known content: Curse of the Bogies, treatments for werewolf bites [B1]; homework and exam content not stated.
 
 ### Astronomy
 - Wednesdays at midnight: telescopes, names of stars, movements of planets [B1].
-- Exam: held; content not stated. Ron complains of having to learn star charts during revision [?].
+- Exam: held; content not stated. Shown: Jupiter's moons; Hermione tests Ron [B1].
 
 ### Flying (Gry+Sly)
 - Notice on the common-room board; Neville nervous, Hermione reciting tips from *Quidditch Through the Ages*; Neville's Remembrall from Gran arrives that week [B1].
@@ -137,7 +137,7 @@ Canon below is Gryffindor unless said. Other houses get the same syllabus [D]; t
 ### Year 1 events that touch class life
 - Halloween troll: -5 Gry (Hermione), +5 each Harry and Ron [B1][L].
 - Snape confiscates *Quidditch Through the Ages* outdoors, -5 (a rule Harry suspects he invented) [B1][L]. -5 Ron for going for Malfoy before Christmas [B1][L].
-- Spring: Hermione starts revising 10 weeks early with colour-coded schedules; teachers pile homework over Easter (Ron reciting the 12 uses of dragon's blood, wand practice) [B1].
+- Spring: Hermione starts revising 10 weeks early with colour-coded schedules; teachers pile homework over Easter (Hermione recites the 12 uses of dragon's blood and practises wand movements) [B1].
 - Norbert night: McGonagall takes 20 from Sly (Malfoy) and 50 each from Harry, Hermione, Neville, plus detention in the Forest [B1][L]. Gryffindors turn cold on Harry; Snape and Sly gloat.
 - Exams: hot week; written papers in a large sweltering room with special anti-cheating quills; then practicals [B1].
 - Results after a week: Hermione top of the year; Harry and Ron good; Neville scrapes through on Herbology; even Goyle passes [B1].
@@ -151,8 +151,8 @@ Double Herbology in Greenhouse Three with Hufflepuff; Transfiguration; lunch; DA
 ### Herbology (Gry+Huf)
 - Sprout arrives with bandages (Whomping Willow damage); Lockhart holds Harry back and annoys her.
 - Repotting young Mandrakes: earmuffs on, pull, plunge into fresh pot with compost. Hermione: +10 (restorative) and +10 (cry is fatal; young ones only knock you out). Demonstration done by Sprout.
-- Four to a tray: Harry, Ron, Hermione, Justin Finch-Fletchley (chatty; had been down for Eton). Neville faints under a young Mandrake's cry. Also: venomous tentacula teething. Pupils end filthy and sweaty.
-- Later: Mandrakes get moody, hold a loud party in March, acne in April, move into each other's pots when mature. Last lesson before Christmas cancelled by snow and to dress the Mandrakes. Spring: pruning Abyssinian Shrivelfigs; Ernie apologises to Harry [B2].
+- Four to a tray: Harry, Ron, Hermione, Justin Finch-Fletchley (chatty; had been down for Eton). (Neville's faint at the Mandrakes is film only.) Also: venomous tentacula teething. Pupils end filthy and sweaty.
+- Later: Mandrakes get moody, acne by early February, a loud party in March, move into each other's pots when mature. Last lesson before Christmas cancelled by snow and to dress the Mandrakes. Spring: pruning Abyssinian Shrivelfigs; Ernie apologises to Harry [B2].
 
 ### Transfiguration
 - Turn a beetle into a button; Ron's wand crackles, stinks of rotten eggs, squashes the beetle; McGonagall not pleased; Harry only gives his beetle exercise [B2].
@@ -164,7 +164,7 @@ Double Herbology in Greenhouse Three with Hufflepuff; Transfiguration; lunch; DA
 - Classes cancelled after June [B2].
 
 ### Charms
-- Day two lesson; Ron's wand misfires [?]. Valentine's Day: a dwarf ambushes Harry on the way to Charms [B2][L]. Syllabus: not stated.
+- Day two lesson; Ron's wand misfires at Flitwick on the first Friday [B2]. Valentine's Day: a dwarf ambushes Harry on the way to Charms [B2][L]. Syllabus: not stated.
 
 ### Potions (Gry+Sly)
 - Swelling Solution: under cover of a firework in Goyle's cauldron (thrown by Harry), Hermione raids Snape's stores; splashed pupils swell and need Deflating Draught [B2].
@@ -179,7 +179,7 @@ Double Herbology in Greenhouse Three with Hufflepuff; Transfiguration; lunch; DA
 Continues; no lesson described.
 
 ### Duelling Club (all houses, 8 pm, Great Hall, golden stage) [B2]
-Lockhart and Snape; Snape blasts him with Expelliarmus. Pairs: Harry/Malfoy, Ron/Seamus, Hermione/Millicent (ends in a headlock), Neville/Justin. Malfoy's Serpensortia; Harry speaks Parseltongue; club does not meet again. Malfoy starts before the signal; Ron's broken wand hurts Seamus; Snape overrules Lockhart's choice of Neville and Justin as the demonstration pair and picks Harry and Malfoy.
+Lockhart and Snape; Snape blasts him with Expelliarmus. Pairs: Harry/Malfoy, Ron/Seamus, Hermione/Millicent (ends in a headlock), Neville/Justin. Malfoy's Serpensortia; Harry speaks Parseltongue; whether the club meets again is not stated. Malfoy starts before the signal; Ron's broken wand hurts Seamus; Snape overrules Lockhart's choice of Neville and Justin as the demonstration pair and picks Harry and Malfoy.
 
 ### Other
 - Detention for the flying car: Ron polishes trophies without magic with Filch; Harry addresses Lockhart's fan mail, 8 pm to midnight [B2][L]. Hagrid (early Sept) says Lockhart was the only applicant and people think the DADA post is jinxed [B2].
@@ -194,7 +194,7 @@ Lockhart and Snape; Snape blasts him with Expelliarmus. Pairs: Harry/Malfoy, Ron
 | Transfiguration | Animagi, McGonagall becomes a tabby; class too distracted to clap [B3] |
 | Creatures (Sly) | L1 hippogriffs: bow first, Harry rides Buckbeak, Malfoy insults him and is slashed. After that only dull flobberworms (lettuce); salamanders in January [B3] |
 | DADA (Lupin) | boggart in the staffroom wardrobe, Riddikulus: Neville dresses boggart-Snape in his gran's clothes; Parvati mummy, Seamus banshee, Dean severed hand, Ron spider. +10 Neville, +5 to others who faced it, +5 Harry and Hermione for answers. Then Red Caps, Kappas, Hinkypunk [B3][L] |
-| DADA (Snape cover) | werewolves; -5 Hermione, detention (bedpans) for Ron, two-roll essay [B3][L] |
+| DADA (Snape cover) | werewolves; -10 and -5 Harry (late), -5 Hermione, detention (bedpans) for Ron, two-roll essay [B3][L] |
 | Potions (Sly) | Shrinking Solution; Malfoy makes Harry and Ron prepare his ingredients; Neville's turns orange, Snape threatens Trevor; Hermione helps, -5 [B3][L]. Ron throws a crocodile heart at Malfoy, -50 [B3][L] |
 | Charms | Cheering Charms (Hermione misses it) [B3] |
 | History | summer essay: why medieval witch burnings were pointless (Wendelin the Weird) [B3] |
@@ -213,32 +213,32 @@ Hermione's extra classes run on a secret Time-Turner [B3]. Muggle Studies essay:
 - Transfiguration: Switching Spells (hedgehogs into pincushions, guinea fowl into guinea pigs), Cross-Species Switching; Yule Ball announced [B4][L].
 - Divination: planets and birth charts; Ron and Harry invent miseries for homework [B4].
 - History: goblin rebellions; notes [B4].
-- Exams: champions exempt; others sit them at the end of June; Harry skips History on the day of the third task [B4][L].
+- Exams: champions exempt; others sit them at the end of June; Harry, exempt, sits at the back; on the morning of the third task he goes to the champions' families instead of History [B4].
 - Points: ferret incident involves McGonagall rebuking Moody; figures mostly not stated.
 
 ## 8. YEAR 5 (1995-96), O.W.L. year
 - Every teacher opens with an exam speech; homework floods from week one [B5].
-- Potions: Draught of Peace (Harry omits hellebore syrup, his sample vanished, zero); 12-inch moonstone essay (Harry D, Ron P, Hermione E) [L]; Strengthening Solution; Invigoration Draught [B5].
+- Potions: Draught of Peace (Harry omits hellebore syrup, his sample vanished, zero); 12-inch moonstone essay (Harry D, Ron P [B5]; Hermione E [L]); Strengthening Solution; Invigoration Draught [B5].
 - Transfiguration: Vanishing (snails, later mice) [B5].
 - Charms: review of Summoning; Silencing Charm on frogs and ravens; teacups growing legs [B5][L].
 - Herbology: essays; self-fertilising shrubs; Harry +20 for passing a watering can (Sprout, after the interview) [B5][L].
 - Creatures: Grubbly-Plank bowtruckles (+10 Hermione); Hagrid: Thestrals (+10), crups, porlocks, knarls [B5].
-- DADA (Umbridge): copy course aims, silent reading of *Defensive Magical Theory* (Slinkhard); -10 and week of detention for Harry, -5 Hermione [B5][L].
+- DADA (Umbridge): copy course aims, silent reading of *Defensive Magical Theory* (Slinkhard); first lesson -10 Harry and detention four evenings Tue-Fri [B5]; Hermione's -5 comes later [L].
 - Divination: dream diaries with *The Dream Oracle*; Umbridge inspects and sacks Trelawney; Firenze teaches under an illusory sky [B5].
 - Astronomy: Jupiter's moons, constellations, essay [B5][L]. History: giant wars; Harry and Ron live on Hermione's notes [B5].
-- Secret D.A. (Room of Requirement): Disarming, Impediment, Stunning, Reductor, Patronus; coins to signal [B5].
+- Secret D.A. (Room of Requirement): Disarming, Impediment, Stunning, Reductor, Shield Charm, Patronus; coins to signal [B5].
 
 ## 9. YEAR 6 (1996-97), N.E.W.T.
 - Entry depends on O.W.L. grade per teacher (Snape wants O, McGonagall E; Slughorn takes E); heads of house build each timetable individually; free periods appear [B6].
 - Harry: DADA, Charms, Transfiguration, Potions, Herbology [B6].
-- DADA (Snape): non-verbal spells first; -points for Harry's cheek, detention; Inferi essay [B6].
+- DADA (Snape): non-verbal spells first; detention for Harry's cheek (the lost points were at the gates on 1 Sep); essays on resisting the Imperius Curse and on Dementors [B6].
 - Potions (Slughorn): identifies Veritaserum, Polyjuice, Amortentia; Felix Felicis prize; Golpalott's Third Law; bezoar stunt; +20, +10, +10, +10 [B6][L].
 - Charms: non-verbal; water-making (Aguamenti); vinegar to wine. Transfiguration: conjuring, human transfiguration (eyebrows). Herbology: Snargaluff pods [B6][L].
 - Apparition: 12 weekly lessons from the first Saturday of Feb, 12 Galleons, Great Hall, Twycross (Destination, Determination, Deliberation), hoops; Susan Bones splinches; test April in Hogsmeade for 17-year-olds [B6][L].
 - Slug Club suppers [B6].
 
 ## 10. YEAR 7 (1997-98)
-Attendance compulsory, checked for blood status. DADA becomes Dark Arts under Amycus Carrow (Cruciatus practised on pupils in detention; Crabbe and Goyle shine); compulsory Muggle Studies under Alecto teaching Muggle contempt; other staff continue; Neville, Ginny, Luna revive the D.A. and hide in the Room of Requirement; the school year breaks in the 2 May battle [B7]. N.E.W.T. exams that year: not stated.
+Attendance compulsory, checked for blood status. DADA becomes Dark Arts under Amycus Carrow (Cruciatus practised on pupils in detention; Crabbe and Goyle shine); compulsory Muggle Studies under Alecto teaching Muggle contempt; other staff continue; Neville, Ginny, Luna revive the D.A.; Luna is seized at Christmas, Ginny stays home after Easter, Neville and later members hide in the Room of Requirement from about mid-April; the school year breaks in the 2 May battle [B7]. N.E.W.T. exams that year: not stated.
 
 ## 11. Study life
 ### Homework
@@ -264,7 +264,7 @@ Common-room tables by the fire, library, empty classrooms at lunch (spell practi
 | S.P.E.W. | Hermione, Y4+ [B4] |
 | D.A. | secret, Y5, Y7 |
 | Slug Club | invitation only, Y6 [B6] |
-| Inquisitorial Squad | Y5, Slytherins [B5] |
+| Inquisitorial Squad | 1996, Slytherins of several years [B5] |
 | Frog Choir, other societies | choir is a film item [F]; chess/other clubs not stated (wizard chess is played casually) |
 All student groups need Umbridge's approval in Y5 [B5].
 
@@ -299,7 +299,7 @@ All student groups need Umbridge's approval in Y5 [B5].
 5. Films differ (e.g. Gry+Sly Transfiguration, Sly Herbology): ignore [F].
 6. Prefects docking points was corrected between editions of book 5 [L].
 7. Class list is a draft, not canon (names/houses changed) [L][P].
-8. Unverified here [?]: Y2 Charms day-two detail, Y2 Potions day, Y5 Tuesday order, library closing hour, Switching Spell homework, Ron's star-chart complaint. All [B#] lines rest on memory, not a re-read.
+8. Unverified here [?]: Y2 Charms day-two detail, Y2 Potions day, Switching Spell homework, Ron's star-chart complaint. All [B#] lines rest on memory, not a re-read.
 
 ## Sources (opened)
 - https://www.hp-lexicon.org/about/books/ps/ps8/ (also ps9, ps10, ps13, ps16, cs6, cs11)

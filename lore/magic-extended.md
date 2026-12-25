@@ -42,7 +42,7 @@ Companion to lore/magic.md; nothing here overrides it. **Books win** over everyt
 | Papyrus Reparo | พาไพรัส เรพาโร | mends torn paper | edges join | - | G-only | 2 | 1 | missing pieces stay missing | restore a shredded note |
 | Illegibilus | อิลเลจิบิลัส | makes writing unreadable | ink blurs | Aparecium, Fin [?] | G-only | 3 | 2 | own parchment or one you touch | protect a diary |
 | Blackboard writing charm | - | chalk writes by itself | moving chalk | Fin | B/F [?] | 3 | 2 | copies what you dictate | take minutes while hands are busy |
-| Anti-cheating charm | - | stops cheating (exam quills and parchment) | purple | staff only | B5 | 8 | 4 | staff magic | GM: exams cannot be beaten by cheap tricks |
+| Anti-cheating charm | - | stops cheating (exam quills and parchment) | - | staff only | B5 | 8 | 4 | staff magic | GM: exams cannot be beaten by cheap tricks |
 | Cribbing spell | - | feeds answers to the writer | none | anti-cheating charms | BK/B [?] | 4 | 3 | against rules; fails in exams | exposing someone else who does it |
 | Memory/proficiency boosting charm | - | sharpens one talent briefly | - | Fin | G-only | 5 | 3 | small edge, then headache; banned in exams and matches | steady a friend before a hard task |
 | Informous | อินฟอร์มัส | records a creature's traits in a bestiary | blue | - | G-only | 3 | 2 | only what you have seen | field notes that reveal a weak point |
@@ -69,7 +69,7 @@ Companion to lore/magic.md; nothing here overrides it. **Books win** over everyt
 | Echo-detection charm | - | sends a pulse to sound out an object | ripple | - | G-only [?] | 4 | 3 | finds hollows, not identity | find false walls |
 | Homonculous Charm | - | a map that tracks people | moving dots | map password | P / B3 implied | 8 | 5 | needs walking every corridor, years | extend your own tiny "who is in the common room" sketch |
 | Animagus reversal | - | forces an Animagus back | blue-white flash | - | B3 | 8 | 5 | only if you know who it is | keep for a big reveal |
-| Stealth sensoring spell | - | notices disguised or unseen people | - | unknown | B5 | 8 | 4 | guards use it (Ministry doors) | GM: why the cloak fails at some doors |
+| Stealth sensoring spell | - | notices disguised or unseen people | - | unknown | B5 | 8 | 4 | Umbridge wards her office doorway with it | GM: why the cloak fails at some doors |
 
 ## 4. Movement and moving things
 | Incantation / name | Thai | Effect | Look | Counter | Src | Y | D | Limit | Clever use |

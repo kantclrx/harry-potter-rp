@@ -82,8 +82,8 @@ Staff: Dumbledore (Head); McGonagall (Deputy, Gryffindor, Transfiguration); Snap
 ## Autumn term
 **Sun 1 Sep 1991* - arrival**
 - 11:00 Hogwarts Express, platform 9 3/4. Harry sits with Ron; Hermione goes down the train hunting Neville's toad; Draco, Crabbe, Goyle call in; Scabbers bites Goyle [B1 ch6].
-- Evening: boats with Hagrid, Sorting [B1 ch7]. Gryffindor: Harry, Ron, Hermione, Neville, Lavender, Seamus, Parvati (also Dean). Slytherin: Draco, Crabbe, Goyle, Millicent Bulstrode, Pansy, Nott, Blaise Zabini. Hufflepuff: Hannah Abbott, Susan Bones, Justin Finch-Fletchley, Ernie Macmillan. Ravenclaw: Terry Boot, Mandy Brocklehurst (Padma Patil; house shown later).
-- Dumbledore's notices: Forest out of bounds; no magic in corridors; Quidditch trials in second week; right-hand third-floor corridor closed to anyone not wishing a very painful death. Harry's scar stings as Quirrell turns beside Snape.
+- Evening: boats with Hagrid, Sorting [B1 ch7]. Gryffindor: Harry, Ron, Hermione, Neville, Lavender, Seamus, Parvati (also Dean). Slytherin: Draco, Crabbe, Goyle, Millicent Bulstrode, Pansy, Blaise Zabini. Hufflepuff: Hannah Abbott, Susan Bones, Justin Finch-Fletchley. Ravenclaw: Terry Boot, Mandy Brocklehurst, Lisa Turpin. House not said that night, known later: Nott (Slytherin), Ernie Macmillan (Hufflepuff, not named that night), the Patils, MacDougal, Moon, Perks.
+- Dumbledore's notices: Forest out of bounds; no magic in corridors; Quidditch trials in second week; right-hand third-floor corridor closed to anyone not wishing a very painful death. Harry's scar stings when Snape looks past Quirrell's turban at him.
 
 **First week**
 - Mon 2 Sep 1991: classes start. Moving stairs, trick doors, Peeves. Harry and Ron are caught by Filch at the forbidden door; Quirrell passing gets them off [B1 ch8].
@@ -103,7 +103,7 @@ Staff: Dumbledore (Head); McGonagall (Deputy, Gryffindor, Transfiguration); Snap
 **November**
 - Fri 8 Nov 1991 Fri: Snape, limping, confiscates Harry's library book (-5); that evening Harry sees the bitten leg in the staff room [B1 ch11].
 - Sat 9 Nov 1991 Sat 11:00 (November*): **Gryffindor 170 - 60 Slytherin**. Harry's broom jinxed (Quirrell); Snape counter-mutters; Hermione sets Snape's robe alight, knocking Quirrell; Harry nearly swallows the Snitch. Lee Jordan commentates. School sees a bucking broom and a strange catch. Trio believes Snape did it. Hagrid lets slip "Fluffy" and "Nicolas Flamel".
-- Late Nov: Hufflepuff v Ravenclaw (result not stated).
+- Late Nov: Hufflepuff v Ravenclaw [?] (our assumption; no such match in the book).
 
 **December**
 - ~Mon 9 Dec 1991: McGonagall lists holiday stayers (Harry, Weasleys); Draco mocks Harry [B1 ch12].
@@ -129,7 +129,7 @@ Staff: Dumbledore (Head); McGonagall (Deputy, Gryffindor, Transfiguration); Snap
 - ~Mon 1 Jun 1992 to Thu 4 Jun 1992: exams, hot classroom, anti-cheating quills: Charms (pineapple tap-dance), Transfiguration (mouse into snuffbox), Potions (Forgetfulness), History of Magic last [B1 ch16]. Harry's scar keeps hurting.
 - ~Thu 4 Jun 1992 (last exam day): after History, Harry sees the stranger's trick. McGonagall: Dumbledore left ten minutes ago for London after an urgent owl (a decoy). Trio warns, is not believed; Snape and McGonagall watch them.
 - That night: Hermione petrifies Neville, who tries to stop them. Through the trapdoor: Fluffy, Devil's Snare (Sprout), winged keys (Flitwick), chess (McGonagall; Ron knocked out), troll already downed (Quirrell), potion riddle (Snape), Mirror (Dumbledore). Harry gets the Stone, Quirrell burns at his touch, Voldemort flees; Dumbledore is back in time [B1 ch17].
-- Harry unconscious about three days. ~Sat 6 Jun 1992: **Ravenclaw crushes Gryffindor** (worst defeat in centuries).
+- Harry unconscious about three days. ~Sat 6 Jun 1992: **Ravenclaw crushes Gryffindor** (heavily; the score is not stated).
 - School knows at once, as rumour: what is secret is naturally known to all. KNOWS true detail: Dumbledore, trio, probably senior staff. Stone destroyed by agreement with Flamel (Harry is told).
 - ~Mon 8 Jun 1992 Leaving Feast: Slytherin colours up; totals Slytherin 472, Ravenclaw 426, Hufflepuff 352, Gryffindor 312; then Ron +50, Hermione +50, Harry +60, Neville +10: Gryffindor **482**, wins the Cup [B1 ch17].
 - Exam results (Hermione top of year); no-holiday-magic notes; train home ~Sat 20 Jun 1992. Quidditch Cup winner 1991-92: not stated.
@@ -137,7 +137,7 @@ Staff: Dumbledore (Head); McGonagall (Deputy, Gryffindor, Transfiguration); Snap
 ### Year 1: an ordinary first-year sees / hears / reads
 - Prophet: Gringotts break-in (culprit unknown, goblins say nothing taken). Little else reported in-book.
 - Feast warning about the third floor: rumours, no facts. Whispering and staring at Harry.
-- Troll night: herded to common rooms; by next day, word that Gryffindors beat it.
+- Troll night: herded to common rooms; the book does not say the school learns who beat it.
 - Match: Harry's broom bucking; only a few talk of a jinx.
 - 150 points gone overnight and who lost them; Malfoy gloating. Unicorn deaths not announced.
 - End: "Potter fought Quirrell" gossip; Quirrell gone; DADA post empty again; the 482 reversal.
@@ -186,7 +186,7 @@ Changes: **Lockhart** DADA; Ginny, Colin Creevey, Luna start; Draco becomes Slyt
 - Sun 8 Nov 1992 very early: Dobby visits; **Attack 2: Colin** petrified on the stairs, film burnt out; Harry overhears staff bring him in [B2 ch10]. School knows next day. Black market in charms, amulets, rotten onions; Neville buys several; Ginny distraught.
 - From ~Mon 9 Nov 1992: trio brews Polyjuice; students move in groups.
 - ~early Dec: holiday list; Draco stays. Hermione raids Snape's stores while Goyle's cauldron blows up.
-- ~Thu 17 Dec 1992 20:00 (a week after the notice*): **Duelling Club**, Lockhart and Snape; Draco conjures a snake; Harry speaks Parseltongue near Justin [B2 ch11]. Much of the school now thinks Harry is the heir.
+- ~Thu 17 Dec 1992 20:00 (a week after the Potions theft; notice the same day): **Duelling Club**, Lockhart and Snape; Draco conjures a snake; Harry speaks Parseltongue near Justin [B2 ch11]. Much of the school now thinks Harry is the heir.
 - ~Fri 18 Dec 1992: blizzard, Herbology off; **Attack 3: Justin and Nick** petrified; Harry found beside them; Peeves raises the alarm. First visit to Dumbledore's office [B2 ch11-12]. Waiting there, Harry sees Fawkes burst into flame and be reborn [B2 ch12].
 - ~Mon 21 Dec 1992: rush to book train seats; few stay (trio, Weasleys, Draco, Crabbe, Goyle).
 - Fri 25 Dec 1992*: Polyjuice. In the Slytherin dungeon common room Draco says he does not know the heir, a Muggle-born died last time, and the Manor has a secret store under the drawing-room floor. Hermione gets cat features; weeks in hospital [B2 ch12].
@@ -196,20 +196,20 @@ Changes: **Lockhart** DADA; Ginny, Colin Creevey, Luna start; Draco becomes Slyt
 - Jan-Feb: Harry and Ron find the diary in Myrtle's flooded toilet (Ginny threw it away) [B2 ch13].
 - ~early Feb: Hermione out. No new attacks; mood lifts; Lockhart takes credit.
 - Sun 14 Feb 1993* (a Sunday, but classes run): Lockhart's Valentine dwarves; Ginny sees Harry has the diary. That evening Riddle shows Harry Hagrid's capture, 1943. Before that, Draco snatches the diary and Harry gets it back with Expelliarmus [B2 ch13].
-- ~Fri 7 May 1993 (evening before the match): Harry's dormitory ransacked, diary taken (Ginny). Only a Gryffindor could get in.
 - ~Sun 11 Apr 1993 Easter holidays: second-years choose third-year subjects.
+- ~Fri 7 May 1993 (evening before the match): Harry's dormitory ransacked, diary taken (Ginny). Only a Gryffindor could get in.
 - Spring: Mandrakes turn moody, then party, then climb into each other's pots = nearly ready [B2 ch13-14].
 - Sat 8 May 1993 Sat: match day; Harry hears the voice; Hermione runs to the library. **Attack 4: Hermione and Penelope Clearwater** petrified nearby with a mirror [B2 ch14]. Gryffindor v Hufflepuff cancelled as teams come out; no Cup that year.
 - Same day: students in common rooms by 18:00, escorted to lessons and toilets, no Quidditch or evening activities. That night: Fudge takes Hagrid to Azkaban; governors, pushed by Lucius, suspend Dumbledore. School knows next day that Head and gamekeeper are gone; the threats to governors are HIDDEN until later.
 - May: McGonagall acting Head; fear; Draco boasts. Ginny tries to confess; Percy interrupts.
 - ~Mon 24 May 1993: Harry and Ron follow spiders; Aragog: the monster is what spiders dread, the 1943 victim died in a bathroom; the Anglia rescues them [B2 ch15].
-- ~late May: in the hospital wing they find a torn page in Hermione's fist: basilisk, pipes [B2 ch16].
+- ~Sat 29 May 1993, same day as Ginny's taking: in the hospital wing they find a torn page in Hermione's fist: basilisk, pipes [B2 ch16].
 - ~Sat 29 May 1993 (days before exams set for 1 June*): Mandrakes to be cut that night. Second wall writing: her skeleton will lie in the Chamber; **Ginny taken**. Students sent to dormitories; train home announced for next day. Harry, Ron and a captured Lockhart go down via Myrtle's sink; rockfall; Harry, Fawkes, the Hat, the sword; basilisk and diary destroyed [B2 ch16-17].
 - Same night: Dumbledore back; Dobby freed; petrified revived; feast in pyjamas; Harry and Ron 200 points each; **Gryffindor wins House Cup** again; exams cancelled; Lockhart, memory gone, leaves; Hagrid returns in the small hours; Lucius sacked as governor [B2 ch18].
 - ~Sat 19 Jun 1993: train home. On the train Ginny reveals that Percy is going out with Penelope Clearwater [B2 ch18].
 
 ### Year 2: an ordinary student sees / hears / reads
-- Evening Prophet 1 Sep: flying Ford Anglia seen by Muggles. Later Prophet: Arthur Weasley fined 50 Galleons over the car, with calls for his resignation; surprise that the attacks have not been reported (Draco reads it at Christmas) [B2 ch5, ch12].
+- Evening Prophet 1 Sep: flying Ford Anglia seen by Muggles. Later Prophet: Arthur Weasley fined 50 Galleons over the car, with calls for his resignation (Draco shows it round at Christmas; that the attacks go unreported is his own remark) [B2 ch5, ch12].
 - Wall messages, a petrified cat, empty desks, heir rumours: first Slytherins, then Potter, then Hagrid.
 - Harry's Parseltongue: seen by a large crowd.
 - Never knows: diary, Ginny as the hand, the basilisk (until afterwards), Aragog, Dobby, Polyjuice.
@@ -282,11 +282,11 @@ Staff: **"Moody"** DADA (really Crouch Jr: HIDDEN); Grubbly-Plank covers CoMC in
 | 25 Dec* | Yule Ball 20:00 to midnight |
 | Jan 1995 | Prophet: Hagrid is half-giant; he hides, then returns; Hogsmeade mid-Jan |
 | 24 Feb* 09:30 | Second Task in the lake; hostages Ron, Hermione, Cho, Gabrielle |
-| Mar | Witch Weekly smear of Hermione, hate mail; Hogsmeade; trio meets Sirius in a cave (HIDDEN) |
+| Mar | Witch Weekly smear of Hermione (Fri); Hogsmeade, trio meets Sirius in a cave (Sat, HIDDEN); hate mail to Hermione (Mon) |
 | late May | Third Task explained; Crouch Sr appears raving, Krum stunned, Crouch vanishes (killed: HIDDEN) |
 | 24 Jun* | Prophet calls Harry disturbed; Third Task at dusk; Cedric killed, Voldemort returns; Moody unmasked; Crouch Jr Kissed |
-| ~2-3 Jul 1995 | leaving feast: Dumbledore says Voldemort killed Cedric; train home |
-- **Ordinary student:** Prophet: World Cup riot and Ministry blunders (Skeeter), raid on Moody's dustbins with Arthur Weasley mocked, Tournament coverage, Hagrid exposé, Harry hit-pieces; nothing official about a return. Sees three tasks from the stands (little visible in tasks two and three).
+| ~1-2 Jul 1995 | leaving feast: Dumbledore tells the whole school Voldemort murdered Cedric; train home next day |
+- **Ordinary student:** Prophet: World Cup riot and Ministry blunders (Skeeter), raid on Moody's dustbins with Arthur Weasley mocked, Tournament coverage, Hagrid exposé, Harry hit-pieces; the Ministry and Prophet say nothing of a return, but Dumbledore tells the whole school at the leaving feast that Voldemort murdered Cedric. Sees three tasks from the stands (little visible in tasks two and three).
 - **Doors:** Goblet (under-17s cannot enter; can watch who approaches); notices the hip flask, the thefts from Snape's stores, or a wrong name on the map; helps a champion or Neville; in the grounds when Crouch appears -> Crouch Sr survives, the plot unravels; touches maze or cup -> prevents or shares the graveyard; Cedric alive but no other witness -> Ministry still doubts.
 
 # 6. YEAR 5 (1995-96) - weekdays as the book uses them
@@ -300,7 +300,7 @@ Staff: **Umbridge** DADA, then High Inquisitor, then Head; Trelawney sacked, **F
 | ~9 Sep | Decree 23: High Inquisitor; inspections begin |
 | ~5 Oct | Hogsmeade; DA founded at the Hog's Head (about 25-28 students) |
 | ~7 Oct | Decree 24: all groups disbanded; Hedwig hurt |
-| ~9 Oct | first DA meeting, Room of Requirement; the signed list is jinxed |
+| ~9 Oct | first DA meeting, Room of Requirement; the list (jinxed and signed at the Hog's Head ~5 Oct) is pinned up |
 | early Nov | **Gryffindor beats Slytherin** ("Weasley is Our King"); fight; Harry, George and Fred banned; Umbridge gains power over punishments (Decree 25) |
 | Nov | Hagrid returns, injured (giant mission: HIDDEN) |
 | 18 Dec | last DA; Arthur attacked that night (HIDDEN) |
@@ -310,10 +310,11 @@ Staff: **Umbridge** DADA, then High Inquisitor, then Head; Trelawney sacked, **F
 | ~late Feb | Quibbler out; Decree 27 bans it; everyone reads it anyway |
 | ~Mar | Trelawney sacked; Firenze |
 | ~Apr | Marietta informs; DA caught; Dumbledore takes the blame and leaves; Decree 28: Umbridge Head; Inquisitorial Squad docks points |
-| after Easter | twins' fireworks, swamp, exit on brooms |
+| day after the flight, before Easter | twins' fireworks |
+| after Easter | twins' swamp, exit on brooms |
 | ~late May | **Gryffindor beats Ravenclaw, wins the Cup** (Ginny Seeker); Harry and Hermione shown Grawp (HIDDEN) |
 | June, two weeks | O.W.L.s; Astronomy practical night: Hagrid attacked and flees, McGonagall Stunned (examinees see it) |
-| days later | History exam vision; Department of Mysteries; Sirius dies |
+| next afternoon (after the Astronomy practical) | History exam vision; Department of Mysteries; Sirius dies |
 | following days | Fudge admits Voldemort; Dumbledore restored; Umbridge leaves; feast; train |
 - **Ordinary student:** Prophet all autumn mocks Harry as attention-seeker and Dumbledore as cracked (stripped of titles); Black "sighted"; Umbridge appointment praised; the breakout; June: Voldemort's return admitted, Harry rehabilitated. Sees decrees on the walls and inspections.
 - **Doors:** joins the DA (name on the parchment); stops or replaces Marietta -> Dumbledore stays; own quill detention -> evidence for parents; spreads the Quibbler; helps the twins; sits O.W.L.s in the same hall (sees the vision); Ministry trip (a DA member could join) -> Sirius may live, or another child is hurt.
@@ -338,7 +339,7 @@ Staff: **Snape** DADA, **Slughorn** Potions (Slug Club), Firenze and Trelawney s
 | ~late Apr | Aragog dies; Harry gets Slughorn's memory (HIDDEN) |
 | ~May | Harry wounds Draco with Sectumsempra; detention; **Gryffindor 450 - 140 Ravenclaw, Cup** |
 | ~late Jun | Death Eaters enter by the Vanishing Cabinet; battle; Snape kills Dumbledore; Greyback mauls Bill; Snape flees |
-| days after | exams uncertain or postponed, some parents collect children; funeral; train |
+| days after | lessons suspended, all exams postponed, some parents collect children; funeral; train |
 - **Ordinary student:** Prophet: "Chosen One" speculation, home-safety leaflet, Stan Shunpike arrested, Inferi and Imperius warnings, deaths read at breakfast, pupils withdrawn. Learns of Dumbledore's death and Snape by morning. Never knows: Horcruxes, cabinet, vow.
 - **Doors:** the Room of Requirement lookouts (Crabbe and Goyle disguised as girls); catches the cabinet repair -> no invasion, Dumbledore still dying of the ring curse; the necklace; the bathroom fight; night of the tower (DA coins call members -> one more wand, someone saved or lost).
 
@@ -348,7 +349,7 @@ Staff: **Snape** Head; **Amycus Carrow** (Dark Arts), **Alecto Carrow** (Muggle 
 | Date | Event |
 |---|---|
 | ~Jul 1997 | Charity Burbage killed (HIDDEN; said to have resigned) |
-| Sun 27 Jul 1997 | Harry moved from Privet Drive; Moody dies |
+| Sun 27 Jul 1997 (book: a Saturday) | Harry moved from Privet Drive; Moody dies |
 | Fri 1 Aug 1997* | Ministry falls; Scrimgeour dead (announced as resigned); Thicknesse under Imperius; wedding raided |
 | Aug | Muggle-born Register; Harry "Undesirable No. 1" |
 | Mon 1 Sep 1997* | Snape named Head; train |
@@ -357,7 +358,8 @@ Staff: **Snape** Head; **Amycus Carrow** (Dark Arts), **Alecto Carrow** (Muggle 
 | ~Sat 20 Dec 1997 | Luna taken off the Christmas train |
 | Wed 24 Dec 1997* to ~Fri 26 Dec 1997 | Godric's Hollow; Ron returns; locket destroyed (HIDDEN) |
 | winter-spring | Potterwatch pirate radio (password needed) |
-| Easter 1998 | Ginny does not return; Neville moves into the Room of Requirement; others follow |
+| Easter 1998 | Ginny does not return |
+| ~mid-Apr 1998 | Neville moves into the Room of Requirement (about two weeks before the battle); others follow |
 | ~early Apr | Snatchers take the trio; Malfoy Manor; Dobby dies (HIDDEN) |
 | Fri 1 May 1998 | Gringotts broken into, dragon escapes; trio reaches Hogwarts via the Hog's Head; Snape flees; under-age evacuated through the Room of Requirement; some slip back |
 | Sat 2 May 1998* | battle; Fred, Lupin, Tonks, Colin, Snape die; Voldemort dies at dawn; about 50 defenders dead |

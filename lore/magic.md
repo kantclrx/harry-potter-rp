@@ -96,7 +96,7 @@ Columns: incantation | effect | look | counter | who/limit (tag = where seen). "
 | **Mouse-to-snuffbox** | transfiguration | - | reverse | exam [B1] |
 | Lumos | wand light | light at tip | Nox | [B2] |
 | Nox | put out Lumos | - | - | [B3] |
-| Alohomora | unlock | - | stronger locking magic | Standard Book Gr.1 per Hermione; she uses it on the third-floor door the midnight-duel night [B1] |
+| Alohomora | unlock | - | stronger locking magic | book not named; Hermione uses it on the third-floor door the midnight-duel night [B1] |
 | Petrificus Totalus | full Body-Bind | limbs snap rigid | Fin / counter-curse | Hermione on Neville; eyes still move [B1] |
 | Locomotor Mortis | Leg-Locker | legs stick | counter-jinx | Malfoy on Neville [B1] |
 | Red sparks (incant. not stated in B1) | distress signal | red sparks | - | forest detention [B1] |
@@ -204,7 +204,7 @@ Columns: incantation | effect | look | counter | who/limit (tag = where seen). "
 | Levicorpus (nonverbal) | hoist by ankle | flash of light | Liberacorpus | Prince's book [B6] |
 | Liberacorpus | release | - | - | [B6] |
 | Muffliato | ears buzz, private talk | - | - | Prince [B6] |
-| Langlock | tongue to palate | - | Fin | vs Peeves [B6] |
+| Langlock | tongue to palate | - | Fin | vs Peeves and Filch [B6] |
 | Sectumsempra | deep slashing | invisible blades | Snape's healing song | Dark; "for enemies" [B6] |
 | Vulnera Sanentur | heals Sectumsempra | - | - | name [F] |
 | Episkey | mend small injuries | hot then cold | - | Tonks on Harry's nose [B6] |
@@ -212,7 +212,7 @@ Columns: incantation | effect | look | counter | who/limit (tag = where seen). "
 | Specialis Revelio | reveal enchantment | - | - | on Prince's book [B6] |
 | Toenail-growing hex (incant. not stated) | nails grow | - | - | Prince [B6] |
 | Cushioning Charm | soft landing | - | - | [B7] |
-| Disillusionment Charm | chameleon camouflage | cold trickle | Fin | Moody [B5] |
+| Disillusionment Charm | chameleon camouflage | cold trickle | second wand rap [B5] | Moody [B5] |
 | Apparition (no incant.) | travel | crack | Anti-Apparition jinx | Destination, Determination, Deliberation; splinching [B6] |
 
 ### Year 7 / adult
@@ -237,7 +237,7 @@ Columns: incantation | effect | look | counter | who/limit (tag = where seen). "
 | Meteolojinx Recanto | stop weather jinx | - | - | [B7] |
 | Erecto | raise tent | tent stands | - | [B7] |
 | Obscuro | blindfold | - | - | [B7] |
-| Mimblewimble | tongue-tie | - | - | [B7] |
+| Tongue-Tying Curse (Mimblewimble in games) | tongue-tie | - | - | curse [B7]; the word is not in the books |
 | Piertotum Locomotor | animate statues, armour | they march | - | McGonagall [B7] |
 | Patronus message (no new incant.) | carry a voice | silver animal speaks | - | Order; adult skill [B7] |
 | Fiendfyre (incant. not stated) | cursed living fire | beast-shaped flames | almost none | destroys Horcruxes; can kill caster [B7] |
@@ -288,7 +288,7 @@ Time "-" = not stated. Year = shown brewed/discussed.
 | Poisons/antidotes (Golpalott's Third Law) | antidote theory | - | - | [B6] | 6 |
 | Elixir of Life | prolongs life | - | Philosopher's Stone | stone destroyed 1992 [B1] | - |
 | Drink of Despair | agony, thirst | - | unknown | cave [B6] | - |
-| Essence of dittany | closes wounds | - | dittany | [B7] | - |
+| Essence of dittany | closes wounds | - | dittany | [B6][B7] | - |
 
 ## 8. Subjects
 Years 1-2 core: Astronomy, Charms, DADA, Herbology, History of Magic, Potions, Transfiguration; Flying (year 1 only). Electives chosen end of year 2, at least two: Arithmancy, Ancient Runes, Care of Magical Creatures, Divination, Muggle Studies. [B2][B3] O.W.L. end of year 5; N.E.W.T. end of year 7; years 6-7 drop to chosen subjects. Apparition = paid extra course yr 6. [B6]
@@ -313,7 +313,7 @@ Years 1-2 core: Astronomy, Charms, DADA, Herbology, History of Magic, Potions, T
 ### Set books
 | Year | Books |
 |---|---|
-| 1 (1991 list [B1]) | Standard Book of Spells Gr.1 (Goshawk); A History of Magic (Bagshot); Magical Theory (Waffling); A Beginner's Guide to Transfiguration (Switch); One Thousand Magical Herbs and Fungi (Spore); Magical Drafts and Potions (Jigger); Fantastic Beasts (Scamander); The Dark Forces: A Guide to Self-Protection (Trimble). Kit: wand, pewter cauldron size 2, phials, telescope, brass scales, robes; owl, cat or toad; first-years no broom |
+| 1 (1991 list [B1]) | Standard Book of Spells Gr.1 (Goshawk); A History of Magic (Bagshot); Magical Theory (Waffling); A Beginner's Guide to Transfiguration (Switch); One Thousand Magical Herbs and Fungi (Spore); Magical Draughts and Potions (Jigger); Fantastic Beasts (Scamander); The Dark Forces: A Guide to Self-Protection (Trimble). Kit: wand, pewter cauldron size 2, phials, telescope, brass scales, robes; owl, cat or toad; first-years no broom |
 | 2 (1992 [B2]) | SBoS Gr.2; Lockhart: Break with a Banshee, Gadding with Ghouls, Holidays with Hags, Travels with Trolls, Voyages with Vampires, Wanderings with Werewolves, Year with the Yeti |
 | 3 (1993 [B3]) | SBoS Gr.3; Intermediate Transfiguration [B3]; The Monster Book of Monsters; Unfogging the Future; Runes and Arithmancy texts (Numerology and Gramatica); Home Life and Social Habits of British Muggles |
 | 4 (1994 [B4]) | SBoS Gr.4 (+ dress robes); rest not fully listed |
@@ -358,7 +358,7 @@ Syllabus and book carry-over beyond these lists: not stated.
 | Remembrall | smoke turns red when you forgot something [B1] |
 | Portkey, Floo powder | travel; Floo needs clear speech [B2][B4] |
 | Howler | shouting letter; worse if unopened [B2] |
-| Deluminator | Dumbledore's; takes/returns lights; guides its owner back [B1][B7] |
+| Deluminator (called Put-Outer in 1981 and 1995) | Dumbledore's; takes/returns lights; guides its owner back [B1][B7] |
 | Room of Requirement | gives what is needed; cannot give food [B5][B7] |
 
 ## 11. Creatures
@@ -381,7 +381,7 @@ Ministry rating: X boring; XX harmless/tameable; XXX competent wizard can cope; 
 | Doxy | XXX | Doxycide | Grimmauld |
 | Ghoul | XX | harmless noise | - |
 | Hippogriff | XXX | bow, wait, never insult | yr3 |
-| Thestral | no own rating (winged horses XX-XXXX; XXXX is Umbridge's claim) | visible only to those who have seen death; calm if unprovoked | yr5 |
+| Thestral | no own rating (winged horses XX-XXXX; Umbridge only says the Ministry classes them dangerous) | visible only to those who have seen death; calm if unprovoked | yr5 |
 | Unicorn | XXXX | prefers female touch; blood cursed | yr1, yr4 |
 | Centaur | XXXX (they refused Being status) | respect; proud | forest |
 | Merpeople | XXXX (same) | diplomacy | lake |
@@ -403,7 +403,7 @@ Ministry rating: X boring; XX harmless/tameable; XXX competent wizard can cope; 
 | Year | Normal | Strong | Exceptional | Evidence |
 |---|---|---|---|---|
 | 1 | feather lifts after weeks; sparks; simple potion with errors | early charms first try, a full Body-Bind | rare natural gift (flying) | Hermione; Harry's Seeker; Neville struggles [B1] |
-| 2 | Disarm, tickling jinx | counter-jinxes, follows hard recipe | Polyjuice at 12 | Hermione [B2] |
+| 2 | Disarm, tickling jinx | counter-jinxes, follows hard recipe | Polyjuice at 13 | Hermione [B2] |
 | 3 | Boggart banishing | most electives at once | corporeal Patronus at 13 | Harry; Animagus work by Marauders took years, done by yr5 [B3] |
 | 4 | Summoning with practice; fails to resist Imperius | Stun, shield | throws off Imperius; Triwizard tasks | Harry, Krum, Cedric [B4] |
 | 5 | O.W.L. charms; weak shields | reliable Stun/Shield; DA level | Protean coins, many Patronuses | DA [B5] |

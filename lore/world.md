@@ -10,19 +10,19 @@ Founded c.990s by the four founders, Scottish Highlands [B2][P]. Hidden from Mug
 | Dungeons | Potions classroom (cold; jars of pickled creatures) and Snape's office [B1-B2]; Slytherin common room, partly under the lake [B2][B7]; numbered dungeons; Nick's deathday party room [B2]; route to the Stone chambers runs below the 3rd-floor trapdoor [B1] |
 | Kitchen level (below Great Hall) | Kitchens; Hufflepuff common room in the same corridor [B4][P] |
 | Ground | Huge oak front doors; Entrance Hall with marble staircase and the four house-point hourglasses [B1][B5]; Great Hall (four house tables + staff table, floating candles, ceiling shows the sky) [B1]; small chamber off the Hall [B1][B4]; staff room [B3]; Filch's office [B2]; Classroom 11 (Firenze's forest-like Divination room from 1996) [B5] |
-| 1st | Hospital Wing (Madam Pomfrey) [W]; McGonagall's office [W]; History of Magic, DADA, Muggle Studies rooms (Lexicon placement) [W] |
+| 1st | Hospital Wing (Madam Pomfrey) [W]; McGonagall's office [W]; History of Magic, DADA, Muggle Studies rooms (Lexicon placement) [W]; in B6 the DADA room is about the 3rd floor |
 | 2nd | Moaning Myrtle's out-of-order girls' bathroom = Chamber of Secrets entrance [B2]; DADA teacher's office [B2-B5] |
 | 3rd | Right-hand corridor forbidden in 1991-92 (Fluffy) [B1]; trophy room [B1]; armour gallery; Charms corridor [B1]; humpbacked one-eyed witch statue [B3] |
 | 4th | Library (Madam Pince; Restricted Section needs a teacher's signed note) [B1-B2]; mirror hiding a caved-in passage [B3]. Mirror of Erised sat in a disused classroom [B1]; its floor is the Lexicon's placement [W] |
 | 5th | Prefects' bathroom: 4th door left of Boris the Bewildered's statue; swimming-pool bath, coloured taps [B4]; statue of Gregory the Smarmy with a passage [B5, floor per Lexicon W] |
 | 6th | A boys' bathroom [B6]; unnamed classrooms |
-| 7th | Gryffindor entrance (Fat Lady) [B1]; Room of Requirement opposite the tapestry of Barnabas the Barmy teaching trolls ballet [B5]; Flitwick's office (window) [B3]; Lexicon also puts the Headmaster's gargoyle here [W] |
+| 7th | Gryffindor entrance (Fat Lady) [B1]; Room of Requirement opposite the tapestry of Barnabas the Barmy teaching trolls ballet [B5]; Flitwick's office (window) [B3]; Headmaster's gargoyle here [B6], though B4 puts it by the second floor |
 | Towers | Gryffindor Tower; Ravenclaw Tower [B5][B7]; North Tower (Divination attic: silver ladder through a trapdoor) [B3]; Astronomy Tower = highest [B6]; Headmaster's office (moving spiral stair behind gargoyle) [B2]; Owlery in the West Tower, straw floor, draughty [B4-B5] |
 
 ## 2. Grounds
 - Black Lake: giant squid, merpeople, grindylows [B1][B4]. Boathouse/underground harbour where first-year boats land [B1].
 - Lawns and beech tree by the lake [B5]. Greenhouses (Greenhouse 1 first years; 3 has more dangerous plants) [B2].
-- Hagrid's wooden hut at the forest edge; pumpkin patch [B1][B3].
+- Hagrid's wooden hut at the forest edge; pumpkin patch [B2][B3].
 - Quidditch pitch: three golden hoops on poles each end, raised stands in house colours, changing rooms [B1].
 - Whomping Willow (planted 1971) [B3]. Gates flanked by winged boars [B3]; Apparition impossible inside the grounds [B3-B6].
 - Forbidden Forest: out of bounds to all students [B1]. Unicorns, centaurs (Ronan, Bane, Firenze, Magorian) [B1][B5], Aragog's acromantula colony [B2], thestral herd [B5], bowtruckles [B5], Arthur's wild Ford Anglia from 1992 [B2], Grawp from 1995 [B5].
@@ -49,7 +49,7 @@ Internal shortcuts: doors behind tapestries, trick stairs [B1][B4]. The Room of 
 Dorm mates stay together all seven years; number per dorm varies by year group [B1, ?]. Gryffindor: each stair serves all seven years; girls can go into the boys' dormitories, not the reverse [B5].
 
 ## 5. Passwords (examples actually used)
-Fat Lady / Sir Cadogan: Caput Draconis, Pig Snout [B1]; Wattlebird [B2]; Fortuna Major, Oddsbodikins, "scurvy cur" [B3]; Balderdash, Fairy Lights [B4]; Mimbulus mimbletonia [B5]; Dilligrout, Baubles, Abstinence, Tapeworm, Quid agis [B6]. Slytherin: "pure-blood" (1992) [B2]. Prefects' bathroom: "pine fresh" [B4]. Headmaster: Sherbet Lemon [B2], Cockroach Cluster [B4], Fizzing Whizbee [B5], Acid Pops, Toffee Eclairs [B6], "Dumbledore" (under Snape) [B7]. Passwords change periodically; prefects pass them on [B1].
+Fat Lady / Sir Cadogan: Caput Draconis, Pig Snout [B1]; Wattlebird [B2]; Fortuna Major, Oddsbodikins, "scurvy cur", Flibbertigibbet [B3]; Balderdash, Fairy Lights, banana fritters [B4]; Mimbulus mimbletonia [B5]; Dilligrout, Baubles, Abstinence, Tapeworm, Quid agis [B6]. Slytherin: "pure-blood" (1992) [B2]. Prefects' bathroom: "pine fresh" [B4]. Headmaster: Sherbet Lemon [B2], Cockroach Cluster [B4], Fizzing Whizbee [B5], Acid Pops, Toffee Eclairs [B6], "Dumbledore" (under Snape) [B7]. Passwords change periodically; prefects pass them on [B1].
 
 ## 6. Room of Requirement
 Walk past the wall three times concentrating on the need; a door appears [B5]. Contents shape to the need; cannot make food (Gamp's Law) [B7]; once occupied it can be held against outsiders if the wish is precise [B5-B6]. Forms: DA training room [B5], Room of Hidden Things [B6-B7], chamber pots for Dumbledore [B4], broom cupboard with cleaning gear for Filch [B5], refuge with hammocks [B7]. Elves call it the Come and Go Room [B5]. Almost nobody knows of it in 1991.
@@ -66,7 +66,7 @@ No canon bell schedule; clock times below marked [?] are a playable convention.
 | ~12:00-13:00 [?] | Lunch |
 | afternoon | Lessons; ends late afternoon [B1] (flying at 15:30 [B1]) |
 | ~17:00-19:00 [?] | Dinner |
-| evening | Common room, homework, library (closes 20:00 [B4]); curfew, exact hour not stated |
+| evening | Common room, homework, library (closes 20:00 [B4]); curfew: fifth years may be out until 21:00 [B5], earlier for younger years |
 | midnight Wed | First-year Astronomy [B1] |
 
 ### Known first-year timetable (1991)
@@ -99,7 +99,7 @@ Hogsmeade weekends: third year and up with signed permission, selected Saturdays
 ## 10. Meals and food
 - Food appears on golden plates; vanishes after [B1].
 - Start feast (1991): roast beef, roast chicken, pork and lamb chops, sausages, bacon, steak, boiled/roast/chip potatoes, Yorkshire pudding, peas, carrots, gravy, ketchup, peppermint humbugs; pudding: ice cream, apple pie, treacle tart, eclairs, jam doughnuts, trifle, strawberries, jelly, rice pudding [B1].
-- Breakfast: porridge, kippers, eggs and bacon, sausages, toast, marmalade [B1-B5]. Drink: pumpkin juice, milk, tea [B1].
+- Breakfast: porridge, kippers, eggs and bacon, sausages, toast, marmalade [B1-B5]. Drink: pumpkin juice [B2], tea [B1].
 - Others: steak and kidney pie/pudding, shepherd's pie, casserole, pork chops, onion soup, custard tart, spotted dick, chocolate gateau, bouillabaisse and blancmange (1994 guests) [B4].
 - Hallowe'en: pumpkins, bats; baked potatoes [B1]. Christmas: roast turkeys, chipolatas, buttered peas, cranberry sauce, flaming puddings with silver Sickles inside [B1].
 
@@ -112,24 +112,24 @@ Chocolate Frogs (collectable Famous Wizard cards), Bertie Bott's Every Flavour B
 - Points given/taken by staff; prefects may dock points, but not from other prefects [B2][B5]. Hourglasses of gems: rubies Gryffindor, emeralds Slytherin, sapphires Ravenclaw, diamonds Hufflepuff [B5][P].
 - Detentions: lines, cleaning without magic, polishing trophies, forest work with Hagrid (1992, at night) [B1-B2]. Serious offences: expulsion (wand snapped; Hagrid's case) [B1-B2].
 - Prefects: chosen 5th year, one boy and one girl per house, badge; escort first years, patrol, can give detention, prefect carriage on train [B5]. Head Boy/Girl from 7th year [B1-B3].
-- House Cup: Slytherin had won seven years running before 1992 [B1].
+- House Cup: Slytherin had won six years running before 1991-92; 1992 would have been the seventh [B1].
 
 ## 13. Post
 Owls deliver to breakfast; pets or school owls from the Owlery [B1]. Daily Prophet delivered by owl, paid into the pouch [B1]. Howlers: red envelope, shouts, explodes if ignored [B2]. Owls find people without addresses (mostly) [B4].
 
 ## 14. Clubs and activities
-Gobstones Club [B6 mention, ?]; Frog Choir and Flitwick's choir [F]; Charms Club [B5 mention, ?]; Duelling Club (1992 only, Lockhart) [B2]; Slug Club (Slughorn's invitation dinners, he teaches 1996-98; earlier in the 1940s-70s) [B6]; Dumbledore's Army (1995) [B5]; wizard chess, Quidditch. 1991 has no official club list in canon.
+Gobstones Club [B5]; Frog Choir and Flitwick's choir [F]; Charms Club [B5 mention, ?]; Duelling Club (1992 only, Lockhart) [B2]; Slug Club (Slughorn's invitation dinners, he teaches 1996-98; earlier in the 1940s-70s) [B6]; Dumbledore's Army (1995) [B5]; wizard chess, Quidditch. 1991 has no official club list in canon.
 
 ## 15. Letter and equipment (first year) [B1c5]
 Letter: green ink, purple wax seal with crest (lion, eagle, badger, snake around H), addressed to the exact room; Headmaster Dumbledore's titles; term starts 1 Sept; reply owl by 31 July; signed Deputy Headmistress M. McGonagall. Muggle-born children get a staff visit [B6][P]; a half-blood raised knowing magic just gets the owl.
 - Uniform: 3 sets plain black work robes; 1 plain black pointed hat (day); 1 pair protective gloves (dragon hide or similar); 1 black winter cloak, silver fastenings; name tags on all.
-- Books: Standard Book of Spells Grade 1 (Goshawk); A History of Magic (Bagshot); Magical Theory (Waffling); A Beginner's Guide to Transfiguration (Switch); One Thousand Magical Herbs and Fungi (Spore); Magical Drafts and Potions (Jigger); Fantastic Beasts and Where to Find Them (Scamander); The Dark Forces: A Guide to Self-Protection (Trimble).
+- Books: Standard Book of Spells Grade 1 (Goshawk); A History of Magic (Bagshot); Magical Theory (Waffling); A Beginner's Guide to Transfiguration (Switch); One Thousand Magical Herbs and Fungi (Spore); Magical Draughts and Potions (Jigger); Fantastic Beasts and Where to Find Them (Scamander); The Dark Forces: A Guide to Self-Protection (Trimble).
 - Kit: wand; pewter cauldron size 2; glass or crystal phials; telescope; brass scales.
 - Optional: owl OR cat OR toad. No own broomstick.
 
 ## 16. Journey and Sorting [B1c6-7]
-- Platform 9¾: walk at the barrier between platforms 9 and 10 at King's Cross [B1]. Scarlet steam engine, 11:00 sharp; compartments; lunch trolley around 12:30; change into robes before arrival; prefect carriage; arrives Hogsmeade station after dark.
-- First years: "firs' years" with Hagrid, steep path, boats of no more than four, through ivy curtain to underground harbour; others ride horseless carriages (pulled by thestrals) [B1][B5].
+- Platform 9¾: walk at the barrier between platforms 9 and 10 at King's Cross [B1]. Scarlet steam engine, 11:00 sharp; compartments; lunch trolley around 12:30; change into robes before arrival; two front compartments for prefects [B1]; arrives Hogsmeade station after dark.
+- First years: "firs' years" with Hagrid, steep path, boats of no more than four, through ivy curtain to underground harbour; others ride horseless carriages (pulled by thestrals) [B3][B5].
 - McGonagall greets them; wait in a small chamber; ghosts drift through; line up in the Hall; three-legged stool; the Hat sings; names alphabetical by surname; Hat talks inside the head and weighs the student's choice; Sorting takes seconds to several minutes (5+ = "Hatstall") [B1][P]. After: Dumbledore's words, feast, notices, school song, prefects lead to common rooms.
 
 ## 17. Quidditch
@@ -153,7 +153,7 @@ Letter: green ink, purple wax seal with crest (lion, eagle, badger, snake around
 |---|---|---|---|---|
 | 1991-92 | Wood (C, Keeper); A. Johnson, Spinnet, Bell; F+G Weasley; H. Potter | Flint (C, Chaser) [B1]; Pucey; Bletchley; Higgs (Seeker); rest unnamed | not stated | not stated |
 | 1992-93 | same [B2] | Flint; D. Malfoy (Seeker) [B2] | partly not stated | Diggory joins? [?]. Final matches cancelled |
-| 1993-94 | same [B3] | Flint; Malfoy; Montague; Warrington; Derrick, Bole; Bletchley [B3] | R. Davies (C); Cho Chang (Seeker) [B3] | Diggory (C, Seeker) [B3] |
+| 1993-94 | same [B3] | Flint; Malfoy; Montague; Warrington; Derrick, Bole [B3]; Keeper unnamed | R. Davies (C); Cho Chang (Seeker) [B3] | Diggory (C, Seeker) [B3] |
 | 1994-95 | no Quidditch (Tournament) [B4] | | | |
 | 1995-96 | A. Johnson (C); Bell, Spinnet; Ron (Keeper); Ginny (Seeker after Harry's ban); Sloper, Kirke [B5] | Montague (C); Malfoy; Crabbe, Goyle [B5] | Davies (C); Chang [B5] | Summerby (Seeker); Z. Smith [B5-B6, roles ?] |
 | 1996-97 | Harry (C); Ron; Ginny, Bell, D. Robins, Dean Thomas (sub); Coote, Peakes; McLaggen (stand-in) [B6] | Urquhart (C); Vaisey; Harper (sub Seeker) [B6] | Chang [B6, ?] | Z. Smith, Cadwallader [B6] |
@@ -188,7 +188,7 @@ Letter: green ink, purple wax seal with crest (lion, eagle, badger, snake around
 | Weasleys' Wheezes basket (Ron's) | 3 G 9 S 1 Kn | [B6] |
 | Burke's payment for Slytherin's locket (1920s) | 10 G | [B6] |
 | Acromantula venom | 100 G a pint | [B6] |
-| Reward for Harry (war) | 10,000 G | [B7] |
+| Reward for Harry (war) | 10,000 G in 1997, 200,000 G by spring 1998 | [B7] |
 | Robes, textbooks, cauldron, scales, telescope, phials, owl, sweets per piece, most brooms, ice cream | not stated | GM convention if needed: full first-year kit ~25-40 G (invention, not canon) |
 
 ## 20. Diagon Alley
@@ -202,7 +202,7 @@ Entry: Leaky Cauldron (landlord Tom), back yard, tap the brick (three up, two ac
 | Potage's Cauldron Shop | cauldrons [B1; name from later material W] |
 | Apothecary (Slug & Jiggers) | ingredients [B1; name W] |
 | Eeylops Owl Emporium | owls [B1] |
-| Quality Quidditch Supplies | brooms, gear [B1-B3] |
+| Quality Quidditch Supplies | brooms, gear [B2-B3]; an unnamed broom window in B1 |
 | Magical Menagerie | pets, pet care [B3] |
 | Florean Fortescue's | ice cream; owner vanishes 1996 [B3][B6] |
 | Gambol and Japes | jokes [B2] |
@@ -228,7 +228,7 @@ Dim side street off Diagon, Dark-Arts trade [B2]. Borgin and Burkes (cursed good
 | Post Office | 300 or so owls, colour-coded by speed [B3] |
 | Shrieking Shack | "most haunted building" (it is not) [B3] |
 | Station; High Street; cave in the hills | [B1][B4] |
-Prices there: only butterbeer (Hog's Head 2 S).
+Prices there: butterbeer (Hog's Head 2 S), a quill 15 S 2 Kn; Knight Bus 11 S [B3][B5].
 
 ## 23. Ministry of Magic (London, underground; visitor phone box dial 62442) [B5c7]
 Minister 1991: Cornelius Fudge (from 1990) [B1][P]; later Scrimgeour (1996), Thicknesse (1997, under Imperius), Shacklebolt (1998).
@@ -241,12 +241,12 @@ Minister 1991: Cornelius Fudge (from 1990) [B1][P]; later Scrimgeour (1996), Thi
 | 5 | International Magical Co-operation |
 | 6 | Magical Transportation: Floo Network Authority, Broom Regulatory Control, Portkey Office, Apparition Test Centre |
 | 7 | Magical Games and Sports |
-| 8 | Atrium (fountain) |
+| 8 | Atrium (fountain; from 1997 the Magic is Might statue [B7]) |
 | 9 | Department of Mysteries |
-| below | old courtrooms (level 10) |
+| below | old courtrooms (stairs down from level 9; no level number given) |
 
 ## 24. Law, courts, prison, press
-- Wizengamot: high court; trials/hearings; plum robes with a silver W [B5]. Chief Warlock Dumbledore until 1995 [B5].
+- Wizengamot: high court; trials/hearings; plum robes with a silver W [B5]. Chief Warlock Dumbledore until July 1995, again from June 1996 [B5].
 - Underage magic: Decree for the Reasonable Restriction of Underage Sorcery (1875); exception to save life [B5]; detected by the Trace, which cannot tell who in a magical home cast it [B6-B7].
 - Unforgivable Curses (Imperius, Cruciatus, Killing): life in Azkaban for use on a person [B4].
 - Muggle-artefact enchanting illegal [B2]; Animagi must register [B3].
@@ -261,7 +261,7 @@ Minister 1991: Cornelius Fudge (from 1990) [B1][P]; later Scrimgeour (1996), Thi
 | Apparition | age 17+, test; splinching; not inside Hogwarts [B3-B6]; side-along possible [B6] |
 | Broom | never in Muggle sight [B1-B2] |
 | Knight Bus | purple triple-decker; stick out wand hand; driver Ernie Prang, conductor Stan Shunpike [B3] |
-| Other | Hogwarts Express; thestrals [B5]; flying carpets banned in Britain [B4]; enchanted cars illegal [B2] |
+| Other | Hogwarts Express; thestrals [B5]; flying carpets banned in Britain [B4]; enchanting a car is legal through a loophole Arthur wrote, if you do not mean to fly it [B2] |
 
 ## 26. St Mungo's (London; enter through shop-window dummy of derelict store Purge and Dowse Ltd) [B5c22]
 Ground: Artefact Accidents. 1st: Creature-Induced Injuries. 2nd: Magical Bugs. 3rd: Potion and Plant Poisoning. 4th: Spell Damage (Janus Thickey long-stay ward). 5th: Visitors' tearoom and shop. Healers wear lime-green robes.
@@ -285,7 +285,7 @@ Beauxbatons (France, Pyrenees; Maxime) [B4][P]; Durmstrang (far north; Karkaroff
 |---|---|
 | House-elves | bound to a family/institution; cannot leave unless given clothes; no wand allowed but strong own magic; most find freedom shameful [B2][B4] |
 | Goblins | run Gringotts; history of rebellions; barred from wands; own idea of ownership of what they make [B1][B4][B7] |
-| Werewolves | transform at full moon; bite spreads it; heavy stigma, hard to get work; Werewolf Registry; Wolfsbane (new, hard to brew) [B3] |
+| Werewolves | transform at full moon; bite spreads it; heavy stigma, hard to get work; Werewolf Registry [FB]; Wolfsbane (new, hard to brew) [B3] |
 | Giants | driven abroad, few left, feared as violent; half-giant ancestry is a scandal (Hagrid) [B4-B5] |
 | Centaurs | proud, read the stars, refused "Being" status; resent being treated as servants [B1][B5] |
 | Merpeople | lake colony; own tongue (Mermish) [B4] |
@@ -293,7 +293,7 @@ Ministry X-XXXXX creature danger scale [P, Fantastic Beasts book].
 
 ## 31. Games, music, pastimes, clothes
 - Games: wizard chess (pieces talk and smash), Exploding Snap, Gobstones (squirts foul liquid), Frog Spawn/joke items, Chocolate Frog card collecting [B1-B4].
-- Music: Weird Sisters (band) [B4]; Celestina Warbeck (singer, radio) [B2][B6]; The Hobgoblins (split up) [B5]; Hogwarts school song sung to any tune [B1].
+- Music: Weird Sisters (band) [B4]; Celestina Warbeck (singer, radio) [B2][B6]; The Hobgoblins (singer retired about 1980) [B5]; Hogwarts school song sung to any tune [B1].
 - Clothes: robes and cloaks, pointed hats for occasions; under robes students wear Muggle-like clothes [B1-B5]; dress robes (4th year list) [B4]; holiday: Weasley-style jumpers. Ties/house uniforms with grey jumpers are film design [F].
 - Writing: quills, ink, parchment rolls; no ballpoints or phones [B1].
 

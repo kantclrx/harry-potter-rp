@@ -38,7 +38,7 @@ Checking: most book tags come from the researcher's knowledge of the books, not 
 | Dugbog XXX | Looks like dead wood with fins and sharp teeth; marshes | Bites ankles; eats Mandrakes (greenhouse pest) | - | - |
 | Erkling XXXX | Elf-like, pointed face; Black Forest, Germany | Cackle lures children to eat them | Ministry controls cut deaths | - |
 | Erumpent XXXX | Grey rhino-sized; Africa | Horn injects fluid that makes target explode | avoid provoking | Horn, tail, fluid: Class B Tradeable; Xenophilius's horn exploded [B7] |
-| Fairy XX | Tiny winged humanoid, 1-5 in; woods | Vain, squabbling; used as decoration [B1] | flattery | Wings in potions |
+| Fairy XX | Tiny winged humanoid, 1-5 in; woods | Vain, squabbling; used as decoration [B3][B4] | flattery | Wings in potions |
 | Fire Crab XXX | Tortoise with jewelled shell; Fiji | Shoots flame from rear | licence needed to keep | Shell prized for cauldrons (poached) |
 | Flobberworm X | 10 in brown worm; damp ditches | Does nothing | overfeeding kills it [B3] | Mucus thickens potions; eats lettuce [B3] |
 | Fwooper XXX | Bright orange/pink/lime/yellow bird; Africa | Song slowly drives listener mad | Sold under Silencing Charm, renewed monthly | Quills and patterned eggs |
@@ -47,7 +47,7 @@ Checking: most book tags come from the researcher's knowledge of the books, not 
 | Gnome XX (Gernumbli) | 1 ft, leathery, potato head; gardens | Bites, burrows | Swing round to dizzy and toss out [B2]; Jarvey | - |
 | Graphorn XXXX | Grey-purple humped, two long horns; European mountains | Very aggressive | hide repels most spells | Horn powder costly in potions; hide tougher than dragon's |
 | Griffin XXXX | Eagle head and forelegs, lion body; Greece | Fierce; skilled wizards befriend; guards treasure | - | - |
-| Grindylow XX | Pale green water demon, little horns; British/Irish lakes | Grabs with strong brittle fingers | Break the fingers' grip [B3]; hot sparks Relashio [B4] | - |
+| Grindylow XX | Pale green water demon, little horns; British/Irish lakes | Grabs with strong brittle fingers | Break the fingers' grip [B3]; Relashio, a jet of boiling water when cast underwater [B4] | - |
 | Hippocampus XXX | Horse front, fish tail; Mediterranean | Gentle, tameable; large translucent eggs | - | Blue roan seen off Scotland 1949 |
 | Hippogriff XXX | Eagle head, horse body; Europe | Proud, deadly talons if insulted | Bow, keep eye contact, don't blink, wait for bow [B3] | Feathers; eats insects, ferrets; owner must Disillusion daily |
 | Horklump X | Pink bristly mushroom-like; Scandinavia origin | Spreads tentacles through gardens | Gnomes eat them; Streeler venom [FB] | Juice used in healing potions [G/W?] |
@@ -91,7 +91,7 @@ Checking: most book tags come from the researcher's knowledge of the books, not 
 | Tebo XXXX | Ash warthog; Congo, Zaire | Turns invisible | - | Hide for shields and clothing |
 | Troll XXXX | to 12 ft; mountain (bald grey), forest (green), river (purple) | Stupid, violent, eats raw flesh | Levitate its own club [B1] | some trained as guards [B3][B5] |
 | Unicorn XXXX | White horse, horn; foals gold, silver at 2; N. European forests | Shy, prefers witches' touch | gentle approach | Tail hair (wand core, bandages), horn; blood keeps alive but curses [B1] |
-| Werewolf XXXXX (only when transformed) | Wolf with shorter snout, human-like eyes, tufted tail; worldwide | Hunts humans at full moon; bite transmits | Wolfsbane keeps mind [B3]; animals ignored [B3] | Powdered silver + dittany seals a bite wound [B6]; no cure |
+| Werewolf XXXXX (only when transformed) | Wolf with shorter snout, human-like eyes, tufted tail; worldwide | Hunts humans at full moon; bite transmits | Wolfsbane keeps mind [B3]; animals ignored [B3] | Powdered silver + dittany seals a bite wound [P]; not in the books; no cure |
 | Winged horses XX-XXXX | Abraxan (huge palomino), Aethonan (chestnut, British), Granian (grey, fast), Thestral (black, skeletal, invisible unless seen death) | must be Disillusioned | - | Thestral tail hair: Elder Wand core [P]; Abraxans drink single-malt [B4] |
 | Yeti XXXX (Bigfoot) | to 15 ft, white hair; Tibet | Eats anything | fire | - |
 
@@ -124,7 +124,7 @@ Checking: most book tags come from the researcher's knowledge of the books, not 
 | Inferius | animated corpse, controlled by Dark wizard [B6] | fire |
 | Banshee | wailing woman, long black hair, green skeletal face [B2][B3] | silence charm (Lockhart's claim) |
 | Vampire | real; rare on page (Sanguini) [B6] | not stated |
-| Hag | warty, rumoured to eat children; drinks at Leaky Cauldron [B1][B3] | - |
+| Hag | warty, rumoured to eat children; seen at the Leaky Cauldron [B3]; Quirrell's trouble with one [B1] | - |
 | Veela | silvery-blonde dancers that enthral; turn bird-headed and throw fire when angry; hair as wand core [B4] | plug ears / look away |
 | Grim | giant spectral black dog, death omen in Divination [B3] | - |
 | Other | owls, toads, rats, cats (pets [B1]); leeches, lacewing flies, boomslang (potions [B2]); blood-sucking bugbear (suspected, B2) | |
@@ -139,7 +139,7 @@ Legal frame [FB]: "Being" = able to understand and share in making law (Grogan S
 | Goblins | Small, long fingers, clever; run Gringotts; Gobbledegook; superb metalworkers, silver armour [B1][B7] | Distrust; history of rebellions [B4]; barred from wands [B4][B7]; believe a goblin-made thing belongs to its maker, purchase is only a loan [B7] |
 | House-elves | Small, bat ears, big eyes; strong own magic, can Apparate inside Hogwarts; bound to family; freed by gift of clothes [B2][B4] | Most are proud to serve and see freedom as shame (Winky); Dobby wants freedom; treatment shapes loyalty (Kreacher) [B5][B7]; 100+ work Hogwarts kitchens [B4] |
 | Centaurs | Herd in the Forest; Magorian, Bane, Ronan, Firenze [B1][B5] | Will not serve humans; resent Ministry "allotted" land; will not harm foals (children) [B5] |
-| Merpeople | Black Lake colony: grey skin, long green hair, yellow eyes, spears; leader Murcus; Mermish (screech above water); carved stone village [B4] | Private; Dumbledore speaks their tongue; fair bargainers [B4]. Warm-water kinds fairer [FB] |
+| Merpeople | Black Lake colony: grey skin, long green hair, yellow eyes, spears; leader Murcus; Mermish (screech above water); carved stone village [B4] | Private; Dumbledore speaks their tongue; strict about rules, honest to the judges [B4]. Warm-water kinds fairer [FB] |
 | Giants | ~20-25 ft, mountain tribes under a Gurg; violent among themselves [B4][B5] | Driven out and killed by wizards; bitter; courted by both sides; resist many spells |
 | Half-giants | Hagrid ~ twice man height; Madame Maxime | face prejudice [B4] |
 | Werewolves | humans with lycanthropy [B3] | shunned, anti-werewolf law (Umbridge) [B5]; some follow Greyback [B6] |
@@ -159,7 +159,7 @@ Herbology: Prof. Pomona Sprout, greenhouses behind the castle; first years three
 | Venomous Tentacula | spiky dark red, creeping feelers | grabs, bites; seeds Class C non-tradeable | seen Y2 [B2]; Y6 [B6] |
 | Shrivelfig (Abyssinian) | figs for Shrinking Solution | prune | Y2 [B2] |
 | Puffapod | pink pods, shiny beans that flower when dropped | handle gently | Y3 [B3] |
-| Flutterby bush | quivering leaves | prune | [B4?] |
+| Flutterby bush | quivering leaves | prune | [B4?][B7] |
 | Bubotuber | black slug-like, swellings of yellow-green pus, petrol smell | raw pus blisters: dragon-hide gloves; diluted cures acne | Y4 (1994) [B4] |
 | Bouncing Bulb | hopping bulbs | hit faces | Y4 [B4] |
 | Screechsnap | wriggling seedlings that squeak | needs dragon-dung fertiliser | Y5 [B5] |
@@ -170,11 +170,11 @@ Herbology: Prof. Pomona Sprout, greenhouses behind the castle; first years three
 | Mimbulus mimbletonia | grey cactus-like with boils; Neville's pet | squirts Stinksap (harmless stink) | pet, 1995 [B5] |
 | Gillyweed | slimy grey-green rat tails; gills and webbing ~1 h in fresh water | Mediterranean; kept in Snape's stores | not a lesson [B4] |
 | Whomping Willow | huge violent willow on grounds, planted 1971 over tunnel | knot near trunk freezes it | avoid [B2][B3] |
-| Dittany | herb/essence closes wounds | - | one-drop healing [B7]; year not stated |
+| Dittany | herb/essence closes wounds | - | a few drops heal [B6][B7]; year not stated |
 | Aconite (= monkshood, wolfsbane) | hooded blue flower | poison | Y1 Potions quiz [B1] |
 | Asphodel, Wormwood | Draught of Living Death | - | [B1][B6] |
 | Fluxweed, Knotgrass | Polyjuice; fluxweed picked at full moon | - | [B2] |
-| Gurdyroot | green onion-like; Lovegood infusion | - | [B7] |
+| Gurdyroot | green onion-like; Lovegood infusion | - | [B6][B7] |
 | Alihotsy (hyena tree) | leaves cause hysterical laughter | - | [FB] |
 | Sopophorous bean, valerian | sleeping draughts; crush bean for juice | - | [B6] |
 | Hellebore, moonstone (mineral) | Draught of Peace | - | [B5] |
@@ -223,7 +223,7 @@ St Mungo's floors [B5]: ground artefact accidents; 1 creature injuries; 2 magica
 | Problem | Signs / cause | Treatment |
 |---|---|---|
 | Dragon pox | contagious, can kill old people; pockmarks, green tinge [B5][B7] | St Mungo's; cure credited to Gunhilda of Gorsemoor [P] |
-| Spattergroit | fungal; purple pustules, loss of speech [B5][B7] | portrait's folk remedy (toad liver, eels' eyes) is not reliable |
+| Spattergroit | fungal; a pocking skin disease [B5]; purple pustules, loss of speech [B7] | portrait's folk remedy (toad liver, eels' eyes) is not reliable |
 | Scrofungulus, Vanishing Sickness | contagious [B5] | not stated |
 | Common cold | | Pepperup Potion; steaming ears [B2] |
 | Broken/missing bones | | charm (Episkey for nose [B6]); Skele-Gro regrows overnight, painful [B2] |

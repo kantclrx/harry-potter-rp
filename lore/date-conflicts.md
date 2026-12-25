@@ -9,9 +9,10 @@ Rule used in canon-events.json: `date` is the date the books or the calendar sou
 | B1, 1 Sept 1991 onward | first Friday, flying Thursday, Saturday match | matches (6 Sep Fri, 12 Sep Thu, 9 Nov Sat) | none needed |
 | B2, 14 Feb 1993 | lessons run that day | Sunday | (a) Valentine on a school Sunday (b) move to Mon 15 |
 | B3, exams and climax June 1994 | Mon 3 to Thu 6 June | 6 Jun 1994 = Monday (3rd = Friday) | (a) keep dates (b) keep weekdays: 6 to 9 Jun, as the Lexicon PoA calendar does (moon still wrong) |
+| B2, ~29 May 1993 | lessons run that day | Saturday | a school Saturday, or use Fri 28 |
 | B4, whole year | 1 Sep Monday, World Cup Monday, Goblet night Saturday 31 Oct, Yule Ball Friday | 1 Sep 1994 Thursday; 31 Oct Monday; 25 Dec Sunday | (a) run GoF on book weekdays as its own internal calendar (recommended) (b) keep real weekdays and let match/Hogsmeade days move |
 | B4, first lessons | both arrival and first lessons read as Monday (B4 internal slip) | - | Lexicon drops a day; file follows it (lessons 1 Sep, book weekday Monday) |
-| B5, whole year | 2 Sep Monday, hearing Thursday 12 Aug, Valentine's Saturday | 2 Sep 1995 Saturday; 12 Aug Saturday; 14 Feb 1996 Wednesday | same two options as B4 |
+| B5, whole year | 2 Sep Monday, hearing Thursday 12 Aug (these two clash inside the book itself); no weekday given for 14 Feb | 2 Sep 1995 Saturday; 12 Aug Saturday; 14 Feb 1996 Wednesday | same two options as B4 |
 | B5, O.W.L.s | Mon-Thu over two weeks | Lexicon's 10-20 June matches 1996 | file uses Lexicon; Sirius dies the night of 20 June |
 | B6 | 1 Mar 1997 Saturday, 21 Apr Monday | match (1997 fits) | none needed |
 
@@ -28,7 +29,8 @@ Keep a per-story override list for Lupin's full moons rather than using real ast
 - B3: Buckbeak's hearing is set for 20 April but happens in February (file: 11 Feb, Lexicon).
 - B3: Fudge's "two weeks" left of summer is really about three.
 - B4: Harry's "fortnight" wait for Sirius is 8 days; 30 Oct counts to Thursday from 1 Sept but the notice says Friday; the scar-pain article mentions "Monday last" several weeks late.
-- B4: Harry's "Sunday" scar dream conflicts with the Saturday chronology.
+- B7: the flight from Privet Drive is called a Saturday; 27 Jul 1997 was a Sunday (26 Jul the Saturday).
+- B3: "Friday 16 October" 1993 was a Saturday; 6 June 1994 (book: a Thursday with a full moon) was a Monday and no full moon.
 - B7: Easter holidays 1998 cannot be fixed; Malfoy Manor is placed in April with month precision, as the Lexicon does; its notes say the break could also start by 21 March.
 
 ## Birthdays
