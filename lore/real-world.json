@@ -1,0 +1,2506 @@
+[
+{
+"date": "1991-06-02",
+"end": "1991-06-03",
+"kind": "weather",
+"place": "Grampians",
+"text": "Early-June snowfall",
+"source": "https://www.trevorharley.com/1991.html"
+},
+{
+"date": "1991-06-07",
+"end": null,
+"kind": "weather",
+"place": "London",
+"text": "Cold midday, only 9C",
+"source": "https://www.trevorharley.com/1991.html"
+},
+{
+"date": "1991-06-09",
+"end": null,
+"kind": "weather",
+"place": "Northern Scotland",
+"text": "Snow down to 600 m, travel problems",
+"source": "https://www.trevorharley.com/1991.html"
+},
+{
+"date": "1991-06-10",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "National Gallery Sainsbury Wing opens",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-06-14",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Robin Hood: Prince of Thieves in cinemas",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-06-28",
+"end": null,
+"kind": "news",
+"place": "Kent/France",
+"text": "Channel Tunnel final breakthrough",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-07-04",
+"end": null,
+"kind": "weather",
+"place": "Kinlochewe",
+"text": "30.3C",
+"source": "https://www.trevorharley.com/1991.html"
+},
+{
+"date": "1991-07-05",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Bank of Credit and Commerce International shut down",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-07-08",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "IRA prisoners shoot their way out of Brixton Prison",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-07-08",
+"end": null,
+"kind": "news",
+"place": "King's Cross-Edinburgh",
+"text": "Full electric East Coast Main Line service starts",
+"source": "https://en.wikipedia.org/wiki/East_Coast_Main_Line"
+},
+{
+"date": "1991-07-16",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Survey: Roald Dahl now children's favourite author",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-08-01",
+"end": null,
+"kind": "weather",
+"place": "Surrey",
+"text": "Severe thunderstorm and local flooding",
+"source": "https://www.trevorharley.com/1991.html"
+},
+{
+"date": "1991-08-05",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1991-08-08",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Hostage John McCarthy freed",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-08-12",
+"end": "1991-08-13",
+"kind": "sky",
+"place": "Britain",
+"text": "Perseid meteor shower peak (approx.)",
+"source": "https://en.wikipedia.org/wiki/Perseids"
+},
+{
+"date": "1991-08-26",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Canary Wharf tower becomes tallest UK building",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-08-26",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1991-08-30",
+"end": null,
+"kind": "news",
+"place": "Tokyo",
+"text": "Scot Liz McColgan wins world athletics gold",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-09-01",
+"end": "1991-09-04",
+"kind": "weather",
+"place": "England/Scotland",
+"text": "Early September heatwave (29.7C Heathrow on 1st; 27C parts of Scotland 2nd-3rd)",
+"source": "https://www.trevorharley.com/1991.html"
+},
+{
+"date": "1991-09-03",
+"end": null,
+"kind": "news",
+"place": "Oxford/Birmingham",
+"text": "Estate riots",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-09-09",
+"end": null,
+"kind": "news",
+"place": "Tyneside",
+"text": "Meadow Well riots",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-09-09",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Children's BBC gets new idents",
+"source": "https://en.wikipedia.org/wiki/1991_in_British_television"
+},
+{
+"date": "1991-09-16",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "First class stamp 24p, second 18p",
+"source": "https://sendlettersonline.co.uk/uk-postage-price-tracker"
+},
+{
+"date": "1991-09-20",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "BBC2 Thunderbirds rerun starts",
+"source": "https://en.wikipedia.org/wiki/1991_in_British_television"
+},
+{
+"date": "1991-09-24",
+"end": null,
+"kind": "news",
+"place": "Beirut",
+"text": "Hostage Jackie Mann freed",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-09-28",
+"end": null,
+"kind": "weather",
+"place": "North/South UK",
+"text": "Gale in north, very wet in south",
+"source": "https://www.trevorharley.com/1991.html"
+},
+{
+"date": "1991-10-27",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Bryan Adams' 16-week number one ends",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-11-05",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Publisher Robert Maxwell found dead",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-11-12",
+"end": null,
+"kind": "weather",
+"place": "UK",
+"text": "Severe gales, heavy rain, thunder, some snow",
+"source": "https://www.trevorharley.com/1991.html"
+},
+{
+"date": "1991-11-18",
+"end": null,
+"kind": "news",
+"place": "Beirut",
+"text": "Terry Waite freed",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-11-23",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Noel's House Party begins on BBC1",
+"source": "https://en.wikipedia.org/wiki/1991_in_British_television"
+},
+{
+"date": "1991-11-24",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Freddie Mercury dies",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-12-05",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Maxwell empire collapses; pension scandal",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-12-12",
+"end": null,
+"kind": "weather",
+"place": "Southern England",
+"text": "Severe freezing fog",
+"source": "https://www.trevorharley.com/1991.html"
+},
+{
+"date": "1991-12-12",
+"end": "1991-12-15",
+"kind": "news",
+"place": "London",
+"text": "Deadly traffic smog",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-12-19",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Unemployment over 2.5 million",
+"source": "https://en.wikipedia.org/wiki/1991_in_the_United_Kingdom"
+},
+{
+"date": "1991-12-21",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Small partial lunar eclipse happens in daytime: NOT visible",
+"source": "https://en.wikipedia.org/wiki/December_1991_lunar_eclipse"
+},
+{
+"date": "1991-12-25",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Christmas number one: Queen: Bohemian Rhapsody / These Are the Days of Our Lives",
+"source": "https://en.wikipedia.org/wiki/List_of_UK_singles_chart_Christmas_number_ones"
+},
+{
+"date": "1991-12-25",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Christmas holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1991-12-26",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Boxing Day holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1992-01-01",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "New Year holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1992-01-02",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "2 January holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1992-01-26",
+"end": null,
+"kind": "weather",
+"place": "UK",
+"text": "Exceptionally high air pressure",
+"source": "https://www.trevorharley.com/1992.html"
+},
+{
+"date": "1992-02-06",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Queen's 40th year on the throne",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-02-18",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Men Behaving Badly debuts",
+"source": "https://en.wikipedia.org/wiki/1992_in_British_television"
+},
+{
+"date": "1992-03-13",
+"end": "1992-03-14",
+"kind": "weather",
+"place": "Scottish Highlands",
+"text": "Blizzards",
+"source": "https://www.trevorharley.com/1992.html"
+},
+{
+"date": "1992-03-19",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Duke and Duchess of York to separate",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-04-01",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Colour TV licence now £80",
+"source": "https://en.wikipedia.org/wiki/History_of_television_licensing_in_the_United_Kingdom"
+},
+{
+"date": "1992-04-02",
+"end": null,
+"kind": "weather",
+"place": "Scottish Borders",
+"text": "Widespread flooding",
+"source": "https://www.trevorharley.com/1992.html"
+},
+{
+"date": "1992-04-09",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "General election, Major re-elected",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-04-10",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Baltic Exchange IRA bomb",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-04-17",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Good Friday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1992-04-20",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Easter Monday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1992-04-27",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Betty Boothroyd first woman Speaker",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-05-04",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Early May bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1992-05-09",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Liverpool win FA Cup",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-05-14",
+"end": null,
+"kind": "weather",
+"place": "Edinburgh",
+"text": "29C",
+"source": "https://www.trevorharley.com/1992.html"
+},
+{
+"date": "1992-05-25",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Spring bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1992-06-09",
+"end": null,
+"kind": "weather",
+"place": "Shetland",
+"text": "Warm spell, June record",
+"source": "https://www.trevorharley.com/1992.html"
+},
+{
+"date": "1992-06-15",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Partial lunar eclipse starts about 04:27 BST at moonset; practically unseeable",
+"source": "https://en.wikipedia.org/wiki/June_1992_lunar_eclipse"
+},
+{
+"date": "1992-06-16",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Andrew Morton book on Diana published",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-06-24",
+"end": null,
+"kind": "news",
+"place": "Motherwell",
+"text": "Ravenscraig steelworks closes",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-07-06",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "BBC soap Eldorado launches",
+"source": "https://en.wikipedia.org/wiki/1992_in_British_television"
+},
+{
+"date": "1992-07-20",
+"end": "1992-07-21",
+"kind": "weather",
+"place": "SE England",
+"text": "Severe thunderstorms",
+"source": "https://www.trevorharley.com/1992.html"
+},
+{
+"date": "1992-07-25",
+"end": "1992-08-09",
+"kind": "news",
+"place": "Barcelona",
+"text": "Olympic Games",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-08-03",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1992-08-12",
+"end": "1992-08-13",
+"kind": "sky",
+"place": "Britain",
+"text": "Perseid meteor shower peak (approx.)",
+"source": "https://en.wikipedia.org/wiki/Perseids"
+},
+{
+"date": "1992-08-15",
+"end": null,
+"kind": "news",
+"place": "England",
+"text": "FA Premier League begins",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-08-30",
+"end": null,
+"kind": "weather",
+"place": "NE Scotland",
+"text": "Record August low pressure, winds to 77 mph",
+"source": "https://www.trevorharley.com/1992.html"
+},
+{
+"date": "1992-08-31",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1992-09-07",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Classic FM launches",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-09-16",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Black Wednesday, pound crisis",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-09-22",
+"end": "1992-09-23",
+"kind": "weather",
+"place": "London",
+"text": "Overnight thunderstorms, widespread flooding",
+"source": "https://www.trevorharley.com/1992.html"
+},
+{
+"date": "1992-09-28",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "The Big Breakfast starts on Channel 4",
+"source": "https://en.wikipedia.org/wiki/1992_in_British_television"
+},
+{
+"date": "1992-09-30",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Smaller 10p coin introduced",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-10-10",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Gladiators debuts on ITV",
+"source": "https://en.wikipedia.org/wiki/1992_in_British_television"
+},
+{
+"date": "1992-10-13",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Coal pit closures announced",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-10-21",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Commodore Amiga 1200 released",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-10-25",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "100,000 march against pit closures",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-10-26",
+"end": null,
+"kind": "weather",
+"place": "Braemar",
+"text": "-7C",
+"source": "https://www.trevorharley.com/1992.html"
+},
+{
+"date": "1992-11-11",
+"end": null,
+"kind": "news",
+"place": "England",
+"text": "Church of England votes for women priests",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-11-20",
+"end": null,
+"kind": "news",
+"place": "Windsor",
+"text": "Windsor Castle fire",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-12-09",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Charles and Diana separation announced",
+"source": "https://en.wikipedia.org/wiki/1992_in_the_United_Kingdom"
+},
+{
+"date": "1992-12-09",
+"end": "1992-12-10",
+"kind": "sky",
+"place": "Britain",
+"text": "Total lunar eclipse, excellent from Britain: partial 22:00, total 23:07-00:21, ends 01:28 GMT; moon very high",
+"source": "https://en.wikipedia.org/wiki/December_1992_lunar_eclipse"
+},
+{
+"date": "1992-12-15",
+"end": "1992-12-16",
+"kind": "weather",
+"place": "Scotland",
+"text": "Heavy snow, 45 cm at Aviemore",
+"source": "https://www.trevorharley.com/1992.html"
+},
+{
+"date": "1992-12-21",
+"end": null,
+"kind": "weather",
+"place": "Grantown-on-Spey",
+"text": "-14.2C",
+"source": "https://www.trevorharley.com/1992.html"
+},
+{
+"date": "1992-12-25",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Christmas number one: Whitney Houston: I Will Always Love You",
+"source": "https://en.wikipedia.org/wiki/List_of_UK_singles_chart_Christmas_number_ones"
+},
+{
+"date": "1992-12-25",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Christmas holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1992-12-28",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Boxing Day holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1993-01-01",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "New Year holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1993-01-04",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "2 January holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1993-01-05",
+"end": null,
+"kind": "news",
+"place": "Shetland",
+"text": "Braer oil tanker wreck",
+"source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom"
+},
+{
+"date": "1993-01-10",
+"end": null,
+"kind": "weather",
+"place": "Scotland/Shetland",
+"text": "Braer Storm, record low Atlantic pressure",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-01-11",
+"end": "1993-01-12",
+"kind": "weather",
+"place": "Scotland",
+"text": "Severe blizzard, then Tay floods at Perth",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-02-12",
+"end": null,
+"kind": "news",
+"place": "Merseyside",
+"text": "James Bulger murder",
+"source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom"
+},
+{
+"date": "1993-02-18",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Unemployment reaches 3 million",
+"source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom"
+},
+{
+"date": "1993-02-21",
+"end": null,
+"kind": "weather",
+"place": "North Sea coast",
+"text": "Storm surge flooding",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-03-20",
+"end": null,
+"kind": "news",
+"place": "Warrington",
+"text": "IRA town-centre bombing",
+"source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom"
+},
+{
+"date": "1993-04-01",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Colour TV licence now £83",
+"source": "https://en.wikipedia.org/wiki/History_of_television_licensing_in_the_United_Kingdom"
+},
+{
+"date": "1993-04-09",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Good Friday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1993-04-12",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Easter Monday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1993-04-22",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Stephen Lawrence murdered",
+"source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom"
+},
+{
+"date": "1993-04-24",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Bishopsgate IRA bomb",
+"source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom"
+},
+{
+"date": "1993-04-26",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Recession officially over",
+"source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom"
+},
+{
+"date": "1993-05-03",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Early May bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1993-05-13",
+"end": "1993-05-15",
+"kind": "weather",
+"place": "Southern Scotland",
+"text": "Snowstorm",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-05-31",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Spring bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1993-06-03",
+"end": "1993-06-05",
+"kind": "news",
+"place": "Scarborough",
+"text": "Clifftop hotel collapses into sea",
+"source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom"
+},
+{
+"date": "1993-06-09",
+"end": "1993-06-12",
+"kind": "weather",
+"place": "Wales/South",
+"text": "Violent thunderstorms and floods",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-07-09",
+"end": null,
+"kind": "weather",
+"place": "London",
+"text": "Sudden temperature drop 18.5C to 10.7C",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-07-09",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Eldorado's last episode",
+"source": "https://en.wikipedia.org/wiki/1993_in_British_television"
+},
+{
+"date": "1993-07-16",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Jurassic Park in cinemas",
+"source": "https://movies.fandom.com/wiki/UK_Theatrical_Releases"
+},
+{
+"date": "1993-08-02",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1993-08-12",
+"end": "1993-08-13",
+"kind": "sky",
+"place": "Britain",
+"text": "Perseid meteor shower peak (approx.)",
+"source": "https://en.wikipedia.org/wiki/Perseids"
+},
+{
+"date": "1993-08-30",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1993-09-27",
+"end": null,
+"kind": "weather",
+"place": "Southern England",
+"text": "Coldest September day since 1918",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-10-16",
+"end": null,
+"kind": "weather",
+"place": "Aberdeen",
+"text": "4 cm of early snow",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-10-17",
+"end": null,
+"kind": "weather",
+"place": "Carnwath",
+"text": "-9.9C",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-11-01",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "First class stamp 25p, second 19p",
+"source": "https://sendlettersonline.co.uk/uk-postage-price-tracker"
+},
+{
+"date": "1993-11-17",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Disney's Aladdin in cinemas",
+"source": "https://movies.fandom.com/wiki/UK_Theatrical_Releases"
+},
+{
+"date": "1993-11-20",
+"end": "1993-11-22",
+"kind": "weather",
+"place": "England",
+"text": "Snow, lying in East Anglia, Kent, north London",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-11-28",
+"end": null,
+"kind": "weather",
+"place": "Braemar",
+"text": "Freezing fog, -15C",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-11-29",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Total lunar eclipse before dawn: partial from 04:41, total 06:03-06:49 GMT, moon low in west and sinking",
+"source": "https://en.wikipedia.org/wiki/November_1993_lunar_eclipse"
+},
+{
+"date": "1993-12-08",
+"end": "1993-12-09",
+"kind": "weather",
+"place": "Southern England",
+"text": "Severe gale and flooding",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-12-15",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Downing Street Declaration on Northern Ireland",
+"source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom"
+},
+{
+"date": "1993-12-25",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Queen's Christmas speech hopes for Northern Ireland peace",
+"source": "https://en.wikipedia.org/wiki/1993_in_the_United_Kingdom"
+},
+{
+"date": "1993-12-25",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Christmas number one: Mr Blobby: Mr Blobby",
+"source": "https://en.wikipedia.org/wiki/List_of_UK_singles_chart_Christmas_number_ones"
+},
+{
+"date": "1993-12-27",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Christmas holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1993-12-28",
+"end": null,
+"kind": "weather",
+"place": "UK",
+"text": "Snow between Christmas and New Year",
+"source": "https://www.trevorharley.com/1993.html"
+},
+{
+"date": "1993-12-28",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Boxing Day holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1994-01-03",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "New Year holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1994-01-04",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "2 January holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1994-01-06",
+"end": "1994-01-07",
+"kind": "weather",
+"place": "N/W of London",
+"text": "Band of heavy snow",
+"source": "https://www.trevorharley.com/1994.html"
+},
+{
+"date": "1994-02-14",
+"end": null,
+"kind": "weather",
+"place": "London",
+"text": "Very cold easterly, snow chaos at rush hour",
+"source": "https://www.trevorharley.com/1994.html"
+},
+{
+"date": "1994-02-17",
+"end": null,
+"kind": "weather",
+"place": "Strathallan, near Perth",
+"text": "-13.8C",
+"source": "https://www.trevorharley.com/1994.html"
+},
+{
+"date": "1994-02-24",
+"end": null,
+"kind": "news",
+"place": "Gloucester",
+"text": "West murder investigation begins (grim news)",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-03-12",
+"end": null,
+"kind": "news",
+"place": "Bristol",
+"text": "First women ordained priests",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-03-19",
+"end": null,
+"kind": "culture",
+"place": "Alton Towers",
+"text": "Nemesis rollercoaster opens",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-04-01",
+"end": null,
+"kind": "weather",
+"place": "Cardiff",
+"text": "100 mph gust",
+"source": "https://www.trevorharley.com/1994.html"
+},
+{
+"date": "1994-04-01",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Colour TV licence now £84.50",
+"source": "https://en.wikipedia.org/wiki/History_of_television_licensing_in_the_United_Kingdom"
+},
+{
+"date": "1994-04-01",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Good Friday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1994-04-04",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Easter Monday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1994-05-02",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Early May bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1994-05-06",
+"end": null,
+"kind": "news",
+"place": "Kent/France",
+"text": "Channel Tunnel opens",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-05-10",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Partial solar eclipse at evening, about 54% London, 47% Highlands, peak about 19:30 BST",
+"source": "https://en.wikipedia.org/wiki/Solar_eclipse_of_May_10,_1994"
+},
+{
+"date": "1994-05-12",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Labour leader John Smith dies",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-05-13",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Four Weddings and a Funeral released",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-05-25",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Small partial lunar eclipse at dawn (03:38 BST onward), moon very low",
+"source": "https://en.wikipedia.org/wiki/May_1994_lunar_eclipse"
+},
+{
+"date": "1994-05-30",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Spring bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1994-06-02",
+"end": null,
+"kind": "news",
+"place": "Mull of Kintyre",
+"text": "RAF Chinook crash",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-06-02",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Blue Peter D-Day special",
+"source": "https://en.wikipedia.org/wiki/1994_in_British_television"
+},
+{
+"date": "1994-06-24",
+"end": null,
+"kind": "weather",
+"place": "SE England",
+"text": "Violent thunderstorms, lightning deaths",
+"source": "https://www.trevorharley.com/1994.html"
+},
+{
+"date": "1994-07-12",
+"end": null,
+"kind": "weather",
+"place": "London/Norfolk",
+"text": "About 33C",
+"source": "https://www.trevorharley.com/1994.html"
+},
+{
+"date": "1994-07-16",
+"end": "1994-07-22",
+"kind": "sky",
+"place": "Jupiter",
+"text": "Comet Shoemaker-Levy 9 fragments hit Jupiter; big news",
+"source": "https://en.wikipedia.org/wiki/Comet_Shoemaker%E2%80%93Levy_9"
+},
+{
+"date": "1994-07-21",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Tony Blair elected Labour leader",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-07-24",
+"end": null,
+"kind": "weather",
+"place": "England",
+"text": "Severe thunderstorms and hail",
+"source": "https://www.trevorharley.com/1994.html"
+},
+{
+"date": "1994-08-01",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1994-08-10",
+"end": null,
+"kind": "weather",
+"place": "London",
+"text": "80 mm of rain in storms",
+"source": "https://www.trevorharley.com/1994.html"
+},
+{
+"date": "1994-08-12",
+"end": "1994-08-13",
+"kind": "sky",
+"place": "Britain",
+"text": "Perseid meteor shower peak (approx.)",
+"source": "https://en.wikipedia.org/wiki/Perseids"
+},
+{
+"date": "1994-08-26",
+"end": null,
+"kind": "news",
+"place": "England",
+"text": "Sunday trading becomes legal",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-08-29",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1994-08-31",
+"end": null,
+"kind": "news",
+"place": "Northern Ireland",
+"text": "IRA ceasefire",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-10-07",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "The Lion King in cinemas",
+"source": "https://movies.fandom.com/wiki/UK_Theatrical_Releases"
+},
+{
+"date": "1994-11-03",
+"end": null,
+"kind": "weather",
+"place": "London",
+"text": "19.1C, record-warm November",
+"source": "https://www.trevorharley.com/1994.html"
+},
+{
+"date": "1994-11-10",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "The Vicar of Dibley debuts",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-11-14",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Eurostar services start",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-11-19",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "First National Lottery draw",
+"source": "https://en.wikipedia.org/wiki/1994_in_the_United_Kingdom"
+},
+{
+"date": "1994-12-10",
+"end": null,
+"kind": "weather",
+"place": "Western Scotland",
+"text": "Extreme rain (170 mm Loch Sloy) and flooding",
+"source": "https://www.trevorharley.com/1994.html"
+},
+{
+"date": "1994-12-25",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Christmas number one: East 17: Stay Another Day",
+"source": "https://en.wikipedia.org/wiki/List_of_UK_singles_chart_Christmas_number_ones"
+},
+{
+"date": "1994-12-26",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Christmas holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1994-12-27",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Boxing Day holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1995-01-02",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "New Year holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1995-01-03",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "2 January holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1995-01-25",
+"end": null,
+"kind": "weather",
+"place": "Leeds",
+"text": "40 cm snow in three hours",
+"source": "https://www.trevorharley.com/1995.html"
+},
+{
+"date": "1995-01-25",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Cantona kicks a spectator",
+"source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom"
+},
+{
+"date": "1995-02-26",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Barings Bank collapses",
+"source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom"
+},
+{
+"date": "1995-03-02",
+"end": null,
+"kind": "weather",
+"place": "London outskirts/Midlands/Wales",
+"text": "Heavy snowfall",
+"source": "https://www.trevorharley.com/1995.html"
+},
+{
+"date": "1995-03-29",
+"end": null,
+"kind": "weather",
+"place": "Altnaharra",
+"text": "-9.8C",
+"source": "https://www.trevorharley.com/1995.html"
+},
+{
+"date": "1995-04-01",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Colour TV licence now £86.50",
+"source": "https://en.wikipedia.org/wiki/History_of_television_licensing_in_the_United_Kingdom"
+},
+{
+"date": "1995-04-14",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Good Friday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1995-04-16",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "PhONEday: telephone area codes change",
+"source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom"
+},
+{
+"date": "1995-04-17",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Easter Monday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1995-05-04",
+"end": "1995-05-07",
+"kind": "weather",
+"place": "Southern England",
+"text": "Early heatwave",
+"source": "https://www.trevorharley.com/1995.html"
+},
+{
+"date": "1995-05-08",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "VE Day 50th anniversary holiday",
+"source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom"
+},
+{
+"date": "1995-05-08",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Early May bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1995-05-29",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Spring bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1995-06-22",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Major resigns party leadership to force vote",
+"source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom"
+},
+{
+"date": "1995-06-28",
+"end": "1995-08-22",
+"kind": "news",
+"place": "UK",
+"text": "Great heatwave and drought summer",
+"source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom"
+},
+{
+"date": "1995-06-30",
+"end": null,
+"kind": "weather",
+"place": "England",
+"text": "Heat to 33C then sharp drop",
+"source": "https://www.trevorharley.com/1995.html"
+},
+{
+"date": "1995-07-04",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Major wins leadership contest",
+"source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom"
+},
+{
+"date": "1995-07-31",
+"end": null,
+"kind": "weather",
+"place": "Heathrow",
+"text": "32.6C",
+"source": "https://www.trevorharley.com/1995.html"
+},
+{
+"date": "1995-08-01",
+"end": "1995-08-02",
+"kind": "weather",
+"place": "Scotland/England",
+"text": "32.1C at Onich; 35.2C in Cambridgeshire",
+"source": "https://www.trevorharley.com/1995.html"
+},
+{
+"date": "1995-08-07",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1995-08-12",
+"end": "1995-08-13",
+"kind": "sky",
+"place": "Britain",
+"text": "Perseid meteor shower peak (approx.)",
+"source": "https://en.wikipedia.org/wiki/Perseids"
+},
+{
+"date": "1995-08-28",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1995-09-01",
+"end": "1995-09-11",
+"kind": "weather",
+"place": "NE Scotland",
+"text": "Very heavy rain and floods; Aberdeen cut off",
+"source": "https://www.trevorharley.com/1995.html"
+},
+{
+"date": "1995-10-02",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Oasis album Morning Glory released",
+"source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom"
+},
+{
+"date": "1995-10-08",
+"end": null,
+"kind": "weather",
+"place": "UK",
+"text": "Unusually warm and sunny",
+"source": "https://www.trevorharley.com/1995.html"
+},
+{
+"date": "1995-11-20",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Diana's Panorama interview",
+"source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom"
+},
+{
+"date": "1995-11-24",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "GoldenEye in cinemas",
+"source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom"
+},
+{
+"date": "1995-12-08",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Head teacher Philip Lawrence killed at school gate",
+"source": "https://en.wikipedia.org/wiki/1995_in_the_United_Kingdom"
+},
+{
+"date": "1995-12-24",
+"end": "1995-12-25",
+"kind": "weather",
+"place": "Scotland",
+"text": "Northerly blizzard, white Christmas",
+"source": "https://www.trevorharley.com/1995.html"
+},
+{
+"date": "1995-12-25",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Christmas number one: Michael Jackson: Earth Song",
+"source": "https://en.wikipedia.org/wiki/List_of_UK_singles_chart_Christmas_number_ones"
+},
+{
+"date": "1995-12-25",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Christmas holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1995-12-26",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Boxing Day holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1995-12-30",
+"end": null,
+"kind": "weather",
+"place": "Altnaharra",
+"text": "Record-equalling -27.2C",
+"source": "https://www.trevorharley.com/1995.html"
+},
+{
+"date": "1996-01-01",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "New Year holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1996-01-02",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "2 January holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1996-01-23",
+"end": "1996-01-26",
+"kind": "weather",
+"place": "Britain",
+"text": "Freezing rain and snowstorms, schools and transport disrupted",
+"source": "https://www.trevorharley.com/1996.html"
+},
+{
+"date": "1996-02-05",
+"end": "1996-02-06",
+"kind": "weather",
+"place": "SW Scotland/NW England",
+"text": "Blizzard",
+"source": "https://www.trevorharley.com/1996.html"
+},
+{
+"date": "1996-02-09",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Docklands IRA bomb",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-02-19",
+"end": "1996-02-20",
+"kind": "weather",
+"place": "Southern England",
+"text": "More snow",
+"source": "https://www.trevorharley.com/1996.html"
+},
+{
+"date": "1996-02-19",
+"end": "1996-02-20",
+"kind": "news",
+"place": "Channel Tunnel",
+"text": "Snow and ice strand Eurostar passengers",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-03-13",
+"end": null,
+"kind": "news",
+"place": "Dunblane",
+"text": "School massacre (handle with great care)",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-03-17",
+"end": null,
+"kind": "news",
+"place": "Windsor",
+"text": "Legoland Windsor opens",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-03-20",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Government links vCJD to BSE beef",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-03-22",
+"end": null,
+"kind": "news",
+"place": "EU",
+"text": "British beef export ban",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-03-22",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Toy Story in cinemas",
+"source": "https://movies.fandom.com/wiki/UK_Theatrical_Releases"
+},
+{
+"date": "1996-03-25",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Comet Hyakutake closest, bright near the pole star, seen all night",
+"source": "https://en.wikipedia.org/wiki/Comet_Hyakutake"
+},
+{
+"date": "1996-04-01",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Colour TV licence now £89.50",
+"source": "https://en.wikipedia.org/wiki/History_of_television_licensing_in_the_United_Kingdom"
+},
+{
+"date": "1996-04-03",
+"end": "1996-04-04",
+"kind": "sky",
+"place": "Britain",
+"text": "Total lunar eclipse: partial 23:21 BST, total 00:27-01:53 BST, ends 02:58 BST; moon about 30 deg up",
+"source": "https://en.wikipedia.org/wiki/April_1996_lunar_eclipse"
+},
+{
+"date": "1996-04-05",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Good Friday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1996-04-08",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Easter Monday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1996-05-06",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Early May bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1996-05-15",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Comet Hale-Bopp becomes faintly naked-eye (month only; day approximate)",
+"source": "https://en.wikipedia.org/wiki/Comet_Hale%E2%80%93Bopp"
+},
+{
+"date": "1996-05-27",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Spring bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1996-06-04",
+"end": null,
+"kind": "news",
+"place": "London-Scotland",
+"text": "Overnight trains relaunched as Caledonian Sleeper",
+"source": "https://en.wikipedia.org/wiki/Caledonian_Sleeper"
+},
+{
+"date": "1996-06-07",
+"end": null,
+"kind": "weather",
+"place": "London",
+"text": "33.1C then violent thunderstorms and hail",
+"source": "https://www.trevorharley.com/1996.html"
+},
+{
+"date": "1996-06-08",
+"end": "1996-06-30",
+"kind": "news",
+"place": "England",
+"text": "Euro 96 football",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-06-15",
+"end": null,
+"kind": "news",
+"place": "Manchester",
+"text": "IRA lorry bomb",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-06-26",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "England lose Euro 96 semi-final on penalties",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-07-08",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "First class stamp 26p, second 20p",
+"source": "https://sendlettersonline.co.uk/uk-postage-price-tracker"
+},
+{
+"date": "1996-07-19",
+"end": "1996-08-09",
+"kind": "news",
+"place": "Atlanta",
+"text": "Olympic Games",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-07-23",
+"end": null,
+"kind": "weather",
+"place": "Aberdeen/Sussex",
+"text": "Violent thunderstorms and flooding",
+"source": "https://www.trevorharley.com/1996.html"
+},
+{
+"date": "1996-08-05",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1996-08-12",
+"end": null,
+"kind": "weather",
+"place": "Kent",
+"text": "Severe storms, Folkestone flood",
+"source": "https://www.trevorharley.com/1996.html"
+},
+{
+"date": "1996-08-12",
+"end": "1996-08-13",
+"kind": "sky",
+"place": "Britain",
+"text": "Perseid meteor shower peak (approx.)",
+"source": "https://en.wikipedia.org/wiki/Perseids"
+},
+{
+"date": "1996-08-26",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1996-08-28",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Charles and Diana divorce finalised",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-09-24",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Cadbury Fuse bar launches",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-09-27",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Total lunar eclipse: partial 02:13 BST, total 03:20-04:29 BST, ends 05:36 BST",
+"source": "https://en.wikipedia.org/wiki/September_1996_lunar_eclipse"
+},
+{
+"date": "1996-10-12",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Partial solar eclipse early afternoon, about 61% London, 64% Highlands, peak about 15:00-15:20 BST",
+"source": "https://en.wikipedia.org/wiki/Solar_eclipse_of_October_12,_1996"
+},
+{
+"date": "1996-10-16",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Handgun ban announced",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-10-27",
+"end": "1996-10-28",
+"kind": "weather",
+"place": "Southern England",
+"text": "Severe gale, remnants of Hurricane Lili",
+"source": "https://www.trevorharley.com/1996.html"
+},
+{
+"date": "1996-11-18",
+"end": null,
+"kind": "news",
+"place": "Channel Tunnel",
+"text": "Tunnel fire",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-11-19",
+"end": null,
+"kind": "weather",
+"place": "Midlands/South",
+"text": "Snow and gales",
+"source": "https://www.trevorharley.com/1996.html"
+},
+{
+"date": "1996-11-30",
+"end": null,
+"kind": "news",
+"place": "Edinburgh",
+"text": "Stone of Scone installed in the Castle",
+"source": "https://en.wikipedia.org/wiki/1996_in_the_United_Kingdom"
+},
+{
+"date": "1996-12-25",
+"end": null,
+"kind": "weather",
+"place": "Aviemore",
+"text": "-13C on Christmas morning",
+"source": "https://www.trevorharley.com/1996.html"
+},
+{
+"date": "1996-12-25",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Christmas number one: Spice Girls: 2 Become 1",
+"source": "https://en.wikipedia.org/wiki/List_of_UK_singles_chart_Christmas_number_ones"
+},
+{
+"date": "1996-12-25",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Christmas holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1996-12-26",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Boxing Day holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1997-01-01",
+"end": "1997-01-03",
+"kind": "weather",
+"place": "England",
+"text": "Severe frost, Thames froze at Marlow",
+"source": "https://www.trevorharley.com/1997.html"
+},
+{
+"date": "1997-01-01",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "New Year holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1997-01-02",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "2 January holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1997-02-05",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Wednesday National Lottery draw begins",
+"source": "https://en.wikipedia.org/wiki/1997_in_British_television"
+},
+{
+"date": "1997-02-22",
+"end": null,
+"kind": "news",
+"place": "Roslin",
+"text": "Dolly the cloned sheep announced",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-03-24",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Deep partial lunar eclipse (92%) before dawn: from 02:58, maximum 04:39 GMT",
+"source": "https://en.wikipedia.org/wiki/March_1997_lunar_eclipse"
+},
+{
+"date": "1997-03-28",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Good Friday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1997-03-30",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Channel 5 launches",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-03-31",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Teletubbies first airs",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-03-31",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Easter Monday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1997-04-01",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Colour TV licence now £91.50",
+"source": "https://en.wikipedia.org/wiki/History_of_television_licensing_in_the_United_Kingdom"
+},
+{
+"date": "1997-04-01",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Comet Hale-Bopp at perihelion, brilliant in evening sky, long tail",
+"source": "https://en.wikipedia.org/wiki/Comet_Hale%E2%80%93Bopp"
+},
+{
+"date": "1997-04-23",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Channel 5 added to satellite",
+"source": "https://en.wikipedia.org/wiki/1997_in_British_television"
+},
+{
+"date": "1997-05-01",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Labour landslide general election",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-05-02",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Tony Blair becomes Prime Minister",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-05-03",
+"end": null,
+"kind": "news",
+"place": "Dublin",
+"text": "UK wins Eurovision",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-05-05",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Early May bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1997-05-06",
+"end": null,
+"kind": "weather",
+"place": "North Wales/north",
+"text": "Late snow",
+"source": "https://www.trevorharley.com/1997.html"
+},
+{
+"date": "1997-05-17",
+"end": null,
+"kind": "weather",
+"place": "London/South",
+"text": "Violent thunderstorms, large hail",
+"source": "https://www.trevorharley.com/1997.html"
+},
+{
+"date": "1997-05-26",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Spring bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1997-06-26",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Harry Potter and the Philosopher's Stone published (real book: keep out of fiction)",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-06-30",
+"end": null,
+"kind": "weather",
+"place": "Cairngorms/Elgin",
+"text": "Summer snow on hills, floods below",
+"source": "https://www.trevorharley.com/1997.html"
+},
+{
+"date": "1997-07-01",
+"end": null,
+"kind": "weather",
+"place": "Moray",
+"text": "Severe flooding at Elgin, Forres, Keith",
+"source": "https://www.trevorharley.com/1997.html"
+},
+{
+"date": "1997-07-01",
+"end": null,
+"kind": "news",
+"place": "Hong Kong",
+"text": "Handover to China",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-08-02",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Bean the film in cinemas",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-08-04",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1997-08-09",
+"end": "1997-08-10",
+"kind": "weather",
+"place": "Essex/Midlands",
+"text": "Over 33C",
+"source": "https://www.trevorharley.com/1997.html"
+},
+{
+"date": "1997-08-12",
+"end": "1997-08-13",
+"kind": "sky",
+"place": "Britain",
+"text": "Perseid meteor shower peak (approx.)",
+"source": "https://en.wikipedia.org/wiki/Perseids"
+},
+{
+"date": "1997-08-21",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Oasis Be Here Now released",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-08-25",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1997-08-31",
+"end": null,
+"kind": "news",
+"place": "Paris",
+"text": "Death of Diana, Princess of Wales",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-09-06",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Diana's funeral",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-09-11",
+"end": null,
+"kind": "news",
+"place": "Scotland",
+"text": "Devolution referendum passes",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-09-13",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Elton John's Candle in the Wind 1997 released",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-09-16",
+"end": null,
+"kind": "sky",
+"place": "Britain",
+"text": "Total lunar eclipse: moon rises already eclipsed about 19:15 BST, total until 20:17, over 21:25 BST",
+"source": "https://en.wikipedia.org/wiki/September_1997_lunar_eclipse"
+},
+{
+"date": "1997-09-19",
+"end": null,
+"kind": "news",
+"place": "Southall",
+"text": "Fatal rail crash",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-10-05",
+"end": null,
+"kind": "weather",
+"place": "Aberdeen",
+"text": "22C",
+"source": "https://www.trevorharley.com/1997.html"
+},
+{
+"date": "1997-12-22",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "BSE inquiry announced",
+"source": "https://en.wikipedia.org/wiki/1997_in_the_United_Kingdom"
+},
+{
+"date": "1997-12-24",
+"end": null,
+"kind": "weather",
+"place": "West UK",
+"text": "Christmas Eve severe gale",
+"source": "https://www.trevorharley.com/1997.html"
+},
+{
+"date": "1997-12-25",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Christmas number one: Spice Girls: Too Much",
+"source": "https://en.wikipedia.org/wiki/List_of_UK_singles_chart_Christmas_number_ones"
+},
+{
+"date": "1997-12-25",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Christmas holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1997-12-26",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Boxing Day holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1998-01-01",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "New Year holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1998-01-02",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "2 January holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1998-01-03",
+"end": "1998-01-04",
+"kind": "weather",
+"place": "Southern England",
+"text": "Damaging gales",
+"source": "https://www.trevorharley.com/1998.html"
+},
+{
+"date": "1998-01-06",
+"end": "1998-01-07",
+"kind": "weather",
+"place": "Selsey",
+"text": "Tornado",
+"source": "https://www.trevorharley.com/1998.html"
+},
+{
+"date": "1998-01-23",
+"end": null,
+"kind": "culture",
+"place": "UK",
+"text": "Titanic in cinemas",
+"source": "https://movies.fandom.com/wiki/UK_Theatrical_Releases"
+},
+{
+"date": "1998-02-13",
+"end": null,
+"kind": "weather",
+"place": "Greenwich",
+"text": "19.7C February record",
+"source": "https://www.trevorharley.com/1998.html"
+},
+{
+"date": "1998-04-01",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Colour TV licence now £97.50",
+"source": "https://en.wikipedia.org/wiki/History_of_television_licensing_in_the_United_Kingdom"
+},
+{
+"date": "1998-04-09",
+"end": "1998-04-10",
+"kind": "weather",
+"place": "Midlands/East Anglia",
+"text": "Severe Easter floods",
+"source": "https://www.trevorharley.com/1998.html"
+},
+{
+"date": "1998-04-10",
+"end": null,
+"kind": "news",
+"place": "Belfast",
+"text": "Good Friday Agreement",
+"source": "https://en.wikipedia.org/wiki/1998_in_the_United_Kingdom"
+},
+{
+"date": "1998-04-10",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Good Friday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1998-04-13",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Easter Monday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1998-05-04",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Early May bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1998-05-25",
+"end": null,
+"kind": "holiday",
+"place": "UK",
+"text": "Spring bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1998-06-15",
+"end": null,
+"kind": "news",
+"place": "UK",
+"text": "Bimetal two pound coin issued",
+"source": "https://en.wikipedia.org/wiki/1998_in_the_United_Kingdom"
+},
+{
+"date": "1998-06-23",
+"end": null,
+"kind": "news",
+"place": "London",
+"text": "Heathrow Express opens",
+"source": "https://en.wikipedia.org/wiki/1998_in_the_United_Kingdom"
+},
+{
+"date": "1998-08-03",
+"end": null,
+"kind": "holiday",
+"place": "Scotland",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+},
+{
+"date": "1998-08-10",
+"end": null,
+"kind": "weather",
+"place": "London",
+"text": "32C",
+"source": "https://www.trevorharley.com/1998.html"
+},
+{
+"date": "1998-08-12",
+"end": "1998-08-13",
+"kind": "sky",
+"place": "Britain",
+"text": "Perseid meteor shower peak (approx.)",
+"source": "https://en.wikipedia.org/wiki/Perseids"
+},
+{
+"date": "1998-08-15",
+"end": null,
+"kind": "news",
+"place": "Omagh",
+"text": "Omagh bombing",
+"source": "https://en.wikipedia.org/wiki/1998_in_the_United_Kingdom"
+},
+{
+"date": "1998-08-31",
+"end": null,
+"kind": "holiday",
+"place": "England and Wales",
+"text": "Summer bank holiday",
+"source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Kingdom"
+}
+]
