@@ -34,7 +34,7 @@
 |---|---|
 | 31 Dec 1926 | Born in a London orphanage; mother Merope Gaunt dies [B6] |
 | 1938 | Dumbledore visits; Riddle starts Hogwarts, Slytherin [B6] |
-| 1942-43 | Opens Chamber; Myrtle killed June 1943; frames Hagrid, who is expelled and kept on as gamekeeper [B2] |
+| 1942-43 | Opens Chamber; Myrtle killed June 1943; frames Hagrid (the diary memory of catching him is dated 13 June), who is expelled and kept on as gamekeeper [B2] |
 | ~1942-43 | Murders his father and grandparents, frames Morfin; asks Slughorn about Horcruxes; diary and ring become Horcruxes (order/year ?) [B6] |
 | 1945 | Leaves school after being Head Boy; works at Borgin and Burkes [B6] |
 | ~1950s | Kills Hepzibah Smith, takes cup and locket, vanishes about ten years [B6] |
@@ -75,7 +75,7 @@ Staff: Dumbledore (Head); McGonagall (Deputy, Gryffindor, Transfiguration); Snap
 ## Summer 1991
 - Sun 23 Jun 1991: Dudley's birthday, zoo; Harry frees a snake [B1 ch2].
 - Wed 24 Jul 1991: first Hogwarts letter to Harry; letters multiply to Tue 30 Jul 1991; Dursleys flee to a hut on a rock [B1 ch3]. (Date other students get letters: not stated.)
-- Wed 31 Jul 1991*: just after midnight Hagrid arrives. Same day: Leaky Cauldron (Quirrell there), Gringotts, Hagrid removes the Stone from vault 713, Madam Malkin's (Harry meets Draco), Flourish and Blotts, Ollivanders (holly, phoenix feather), Hedwig [B1 ch5]. Later that day someone breaks into the emptied vault (Quirrell) [B1]. KNOWS: Dumbledore, Hagrid, goblins (that it was empty). HIDDEN: contents, thief.
+- Wed 31 Jul 1991*: just after midnight Hagrid arrives. Same day: Leaky Cauldron (Quirrell there), Gringotts, Hagrid removes the Stone from vault 713, Madam Malkin's (Harry meets Draco), Flourish and Blotts, apothecary, Eeylops (Hedwig bought), then Ollivanders last (holly, phoenix feather) [B1 ch5]. Later that day someone breaks into the emptied vault (Quirrell) [B1]. KNOWS: Dumbledore, Hagrid, goblins (that it was empty). HIDDEN: contents, thief.
 - ~Aug: Voldemort, angry at the failure, takes closer hold of Quirrell; the turban appears [B1 ch17; timing ?]. HIDDEN from everyone.
 - ~Aug: Prophet reports the Gringotts break-in: nothing taken, vault emptied earlier that day [B1 ch8].
 
@@ -97,7 +97,7 @@ Staff: Dumbledore (Head); McGonagall (Deputy, Gryffindor, Transfiguration); Snap
 
 **Thu 31 Oct 1991* - Halloween** [B1 ch10]
 - Charms: Wingardium Leviosa; Ron's remark; Hermione cries in a girls' toilet all afternoon.
-- Feast; Quirrell runs in ("troll in the dungeon"), faints. Prefects lead houses to dormitories. Harry and Ron knock out the troll with its own club; McGonagall, Snape, Quirrell arrive. Hermione takes the blame: -5 her, +5 each Harry and Ron. The trio are now friends.
+- Feast; Quirrell runs in ("troll in the dungeon"), faints. Prefects lead houses to dormitories. Harry and Ron knock out the troll with its own club; McGonagall, Snape, Quirrell arrive. Hermione takes the blame: -5 her, +5 each Harry and Ron. The trio are now friends. On the way to the toilet Harry and Ron glimpse Snape heading toward the third floor.
 - HIDDEN: Quirrell let the troll in; Snape went to the third floor to head him off and was bitten.
 
 **November**
@@ -109,7 +109,7 @@ Staff: Dumbledore (Head); McGonagall (Deputy, Gryffindor, Transfiguration); Snap
 - ~Mon 9 Dec 1991: McGonagall lists holiday stayers (Harry, Weasleys); Draco mocks Harry [B1 ch12].
 - Snow, frozen lake; twins bewitch snowballs to hit Quirrell's turban. Trio hunts Flamel in the library.
 - ~Mon 23 Dec 1991: Express leaves for Christmas (Hermione goes home).
-- Wed 25 Dec 1991*: feast, crackers; Harry gets the Invisibility Cloak (unsigned note) and a Weasley jumper. That night: Restricted Section, screaming book, the Mirror of Erised.
+- Wed 25 Dec 1991*: feast, crackers; Harry gets the Invisibility Cloak (unsigned note) and a Weasley jumper. That night: Restricted Section, screaming book, the Mirror of Erised. Other presents: a hand-cut flute from Hagrid, 50p from the Dursleys, Chocolate Frogs from Hermione, fudge with the jumper. Ron and brothers stay because Arthur and Molly are visiting Charlie in Romania [B1 ch12].
 - Thu 26 Dec 1991, Fri 27 Dec 1991: back to the Mirror; on the third night Dumbledore is there and says it will be moved (to the Stone's last chamber: HIDDEN).
 
 ## Spring term
@@ -187,7 +187,7 @@ Changes: **Lockhart** DADA; Ginny, Colin Creevey, Luna start; Draco becomes Slyt
 - From ~Mon 9 Nov 1992: trio brews Polyjuice; students move in groups.
 - ~early Dec: holiday list; Draco stays. Hermione raids Snape's stores while Goyle's cauldron blows up.
 - ~Thu 17 Dec 1992 20:00 (a week after the notice*): **Duelling Club**, Lockhart and Snape; Draco conjures a snake; Harry speaks Parseltongue near Justin [B2 ch11]. Much of the school now thinks Harry is the heir.
-- ~Fri 18 Dec 1992: blizzard, Herbology off; **Attack 3: Justin and Nick** petrified; Harry found beside them; Peeves raises the alarm. First visit to Dumbledore's office [B2 ch11-12].
+- ~Fri 18 Dec 1992: blizzard, Herbology off; **Attack 3: Justin and Nick** petrified; Harry found beside them; Peeves raises the alarm. First visit to Dumbledore's office [B2 ch11-12]. Waiting there, Harry sees Fawkes burst into flame and be reborn [B2 ch12].
 - ~Mon 21 Dec 1992: rush to book train seats; few stay (trio, Weasleys, Draco, Crabbe, Goyle).
 - Fri 25 Dec 1992*: Polyjuice. In the Slytherin dungeon common room Draco says he does not know the heir, a Muggle-born died last time, and the Manor has a secret store under the drawing-room floor. Hermione gets cat features; weeks in hospital [B2 ch12].
 
@@ -195,7 +195,7 @@ Changes: **Lockhart** DADA; Ginny, Colin Creevey, Luna start; Draco becomes Slyt
 - ~Sun 3 Jan 1993: students return; rumour that Hermione was attacked.
 - Jan-Feb: Harry and Ron find the diary in Myrtle's flooded toilet (Ginny threw it away) [B2 ch13].
 - ~early Feb: Hermione out. No new attacks; mood lifts; Lockhart takes credit.
-- Sun 14 Feb 1993* (a Sunday, but classes run): Lockhart's Valentine dwarves; Ginny sees Harry has the diary. That evening Riddle shows Harry Hagrid's capture, 1943.
+- Sun 14 Feb 1993* (a Sunday, but classes run): Lockhart's Valentine dwarves; Ginny sees Harry has the diary. That evening Riddle shows Harry Hagrid's capture, 1943. Before that, Draco snatches the diary and Harry gets it back with Expelliarmus [B2 ch13].
 - ~Fri 7 May 1993 (evening before the match): Harry's dormitory ransacked, diary taken (Ginny). Only a Gryffindor could get in.
 - ~Sun 11 Apr 1993 Easter holidays: second-years choose third-year subjects.
 - Spring: Mandrakes turn moody, then party, then climb into each other's pots = nearly ready [B2 ch13-14].
@@ -206,7 +206,7 @@ Changes: **Lockhart** DADA; Ginny, Colin Creevey, Luna start; Draco becomes Slyt
 - ~late May: in the hospital wing they find a torn page in Hermione's fist: basilisk, pipes [B2 ch16].
 - ~Sat 29 May 1993 (days before exams set for 1 June*): Mandrakes to be cut that night. Second wall writing: her skeleton will lie in the Chamber; **Ginny taken**. Students sent to dormitories; train home announced for next day. Harry, Ron and a captured Lockhart go down via Myrtle's sink; rockfall; Harry, Fawkes, the Hat, the sword; basilisk and diary destroyed [B2 ch16-17].
 - Same night: Dumbledore back; Dobby freed; petrified revived; feast in pyjamas; Harry and Ron 200 points each; **Gryffindor wins House Cup** again; exams cancelled; Lockhart, memory gone, leaves; Hagrid returns in the small hours; Lucius sacked as governor [B2 ch18].
-- ~Sat 19 Jun 1993: train home.
+- ~Sat 19 Jun 1993: train home. On the train Ginny reveals that Percy is going out with Penelope Clearwater [B2 ch18].
 
 ### Year 2: an ordinary student sees / hears / reads
 - Evening Prophet 1 Sep: flying Ford Anglia seen by Muggles. Later Prophet: Arthur Weasley fined 50 Galleons over the car, with calls for his resignation; surprise that the attacks have not been reported (Draco reads it at Christmas) [B2 ch5, ch12].
@@ -416,3 +416,4 @@ Staff: **Snape** Head; **Amycus Carrow** (Dark Arts), **Alecto Carrow** (Muggle 
 - https://www.hp-lexicon.org/thing/house-cup/
 - https://www.hp-lexicon.org/2003/08/23/timeline-facts-and-questions/
 - https://www.hp-lexicon.org/2002/01/01/troubles-with-time/
+- Muggles' Guide to Harry Potter (Wikibooks, CC BY-SA 4.0), used for years 1-2: see check-wikibooks.md

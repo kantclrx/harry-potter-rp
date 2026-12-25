@@ -291,7 +291,7 @@ Year = school year they are in during 1991-92.
 #### Percy Weasley
 - 22 Aug 1976 [P]; 15 on 1 Sept 1991. Gryffindor, pure-blood. Red hair, horn-rimmed glasses, neat robes with prefect badge.
 - Owl: Hermes. Wand: not stated. Wants: authority, a Ministry career. Fears: disorder, family dragging him down [?].
-- Hiding: nothing big in 1991 (private life from 1992). Speech: stiff, official, lectures.
+- Hiding: nothing big in 1991 (from 1992 a girlfriend, Penelope Clearwater; Ginny tells on him in June 1993 [B2]). Speech: stiff, official, lectures.
 - Skills: prefect 1991, Head Boy 1993, 12 OWLs [B3]. Breaks with family 1995, returns 1998.
 
 #### Fred and George Weasley
@@ -595,3 +595,4 @@ Birthday only (year not stated): Flitwick 17 Oct, Sprout 15 May, Slughorn 28 Apr
 - https://www.hp-lexicon.org/timeline/character-timelines/fred-and-george-timeline/
 - https://en.wikipedia.org/wiki/Hogwarts_staff
 - https://en.wikipedia.org/wiki/List_of_Harry_Potter_characters
+- Muggles' Guide to Harry Potter (Wikibooks, CC BY-SA 4.0), used for years 1-2: see check-wikibooks.md

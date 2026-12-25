@@ -96,7 +96,7 @@ Columns: incantation | effect | look | counter | who/limit (tag = where seen). "
 | **Mouse-to-snuffbox** | transfiguration | - | reverse | exam [B1] |
 | Lumos | wand light | light at tip | Nox | [B2] |
 | Nox | put out Lumos | - | - | [B3] |
-| Alohomora | unlock | - | stronger locking magic | Standard Book Gr.1 per Hermione [B1] |
+| Alohomora | unlock | - | stronger locking magic | Standard Book Gr.1 per Hermione; she uses it on the third-floor door the midnight-duel night [B1] |
 | Petrificus Totalus | full Body-Bind | limbs snap rigid | Fin / counter-curse | Hermione on Neville; eyes still move [B1] |
 | Locomotor Mortis | Leg-Locker | legs stick | counter-jinx | Malfoy on Neville [B1] |
 | Red sparks (incant. not stated in B1) | distress signal | red sparks | - | forest detention [B1] |
@@ -113,7 +113,7 @@ Columns: incantation | effect | look | counter | who/limit (tag = where seen). "
 ### Year 2
 | Spell | Effect | Look | Counter | Who / limits |
 |---|---|---|---|---|
-| **Expelliarmus** | disarm | scarlet flash | Protego | Duelling Club, Snape [B2] |
+| **Expelliarmus** | disarm | scarlet flash | Protego | Duelling Club, Snape; Harry uses it on Malfoy to get the diary back, Feb 1993 [B2] |
 | Rictusempra | Tickling Charm | silver light jet | Fin | Harry on Draco [B2] |
 | Tarantallegra | forced quickstep | legs jerk | Fin | Draco [B2] |
 | Finite Incantatem | end active spells | - | - | Snape [B2]; not Unforgivables or strong Dark curses |
@@ -440,3 +440,4 @@ Ministry rating: X boring; XX harmless/tameable; XXX competent wizard can cope; 
 - https://potterlex.com/underage_magic
 - https://en.wikibooks.org/wiki/Muggles%27_Guide_to_Harry_Potter/Magic/Underage_Sorcery
 (Search-result summaries only, pages not opened: O.W.L. grades, Gamp's Law, Polyjuice, teacher names.)
+- Muggles' Guide to Harry Potter (Wikibooks, CC BY-SA 4.0), used for years 1-2: see check-wikibooks.md

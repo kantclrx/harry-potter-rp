@@ -146,7 +146,7 @@ Canon below is Gryffindor unless said. Other houses get the same syllabus [D]; t
 
 ## 5. YEAR 2 (1992-93)
 ### Day one (Gryffindor) [B2][L]
-Herbology in Greenhouse Three with Hufflepuff; Transfiguration; lunch; DADA. Hermione outlines all Lockhart lessons on her timetable with little hearts. Ron's wand is broken and taped.
+Double Herbology in Greenhouse Three with Hufflepuff; Transfiguration; lunch; DADA. Hermione outlines all Lockhart lessons on her timetable with little hearts. Ron's wand is broken and taped.
 
 ### Herbology (Gry+Huf)
 - Sprout arrives with bandages (Whomping Willow damage); Lockhart holds Harry back and annoys her.
@@ -179,10 +179,10 @@ Herbology in Greenhouse Three with Hufflepuff; Transfiguration; lunch; DADA. Her
 Continues; no lesson described.
 
 ### Duelling Club (all houses, 8 pm, Great Hall, golden stage) [B2]
-Lockhart and Snape; Snape blasts him with Expelliarmus. Pairs: Harry/Malfoy, Ron/Seamus, Hermione/Millicent (ends in a headlock), Neville/Justin. Malfoy's Serpensortia; Harry speaks Parseltongue; club does not meet again.
+Lockhart and Snape; Snape blasts him with Expelliarmus. Pairs: Harry/Malfoy, Ron/Seamus, Hermione/Millicent (ends in a headlock), Neville/Justin. Malfoy's Serpensortia; Harry speaks Parseltongue; club does not meet again. Malfoy starts before the signal; Ron's broken wand hurts Seamus; Snape overrules Lockhart's choice of Neville and Justin as the demonstration pair and picks Harry and Malfoy.
 
 ### Other
-- Detention for the flying car: Ron polishes trophies without magic with Filch; Harry addresses Lockhart's fan mail, 8 pm to midnight [B2][L].
+- Detention for the flying car: Ron polishes trophies without magic with Filch; Harry addresses Lockhart's fan mail, 8 pm to midnight [B2][L]. Hagrid (early Sept) says Lockhart was the only applicant and people think the DADA post is jinxed [B2].
 - Easter: elective choice. Harry and Ron take Divination and Creatures; Hermione all of them; Neville gets contradictory family advice; Dean stabs blindly [B2].
 - Exams cancelled (end-of-year treat) after the Chamber; Hermione dismayed [B2].
 - Points: -5 Ron by Percy (CS9, prefect); +200 Harry and +200 Ron; Gry wins the Cup [B2][L].
@@ -311,3 +311,4 @@ All student groups need Umbridge's approval in Y5 [B5].
 - https://www.harrypotter.com/features/spells-and-potions-a-first-year-learns-at-hogwarts
 - https://docs.google.com/spreadsheets/d/12tOOi3kgX0W5s5jnRR00AGCIiKW-6A5PlmqrRv9nVrM/ (fan timetable reconstruction, not used as fact)
 - Refused: Harry Potter Wiki (Fandom, 402/403), MuggleNet (403).
+- Muggles' Guide to Harry Potter (Wikibooks, CC BY-SA 4.0), used for years 1-2: see check-wikibooks.md

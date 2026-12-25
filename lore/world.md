@@ -44,9 +44,9 @@ Internal shortcuts: doors behind tapestries, trick stairs [B1][B4]. The Room of 
 |---|---|---|
 | Gryffindor | Tower, portrait of the Fat Lady, spoken password [B1]; climb through the portrait hole | Round, red and gold, squashy armchairs, fire, noticeboard; boys' and girls' spiral stairs; girls' stair turns into a slide if a boy climbs it [B5]; round dorms, five four-posters with red velvet curtains, trunks at foot [B1] |
 | Slytherin | Dungeon; stretch of bare damp stone wall, spoken password [B2] | Long low stone room, greenish lamps, carved chairs [B2]; windows into the lake [B7][P] |
-| Ravenclaw | Top of Ravenclaw Tower; no password: bronze eagle knocker asks a riddle; wrong answer = wait for someone who can [B7] | Wide circular room, blue and bronze silks, arched windows, domed starry ceiling, statue of Ravenclaw by the dorm door [B7] |
+| Ravenclaw | Top of Ravenclaw Tower, west side of the castle [B5]; no password: bronze eagle knocker asks a riddle; wrong answer = wait for someone who can [B7] | Wide circular room, blue and bronze silks, arched windows, domed starry ceiling, statue of Ravenclaw by the dorm door [B7] |
 | Hufflepuff | Barrel stack in the kitchen corridor: tap barrel two from bottom, middle of second row, to the rhythm of "Helga Hufflepuff"; mistake = drenched in vinegar [P] | Round low cosy room, yellow/black, honey wood, plants, ground-level round windows; round doors to dorms, patchwork quilts [P] |
-Dorm mates stay together all seven years; number per dorm varies by year group [B1, ?].
+Dorm mates stay together all seven years; number per dorm varies by year group [B1, ?]. Gryffindor: each stair serves all seven years; girls can go into the boys' dormitories, not the reverse [B5].
 
 ## 5. Passwords (examples actually used)
 Fat Lady / Sir Cadogan: Caput Draconis, Pig Snout [B1]; Wattlebird [B2]; Fortuna Major, Oddsbodikins, "scurvy cur" [B3]; Balderdash, Fairy Lights [B4]; Mimbulus mimbletonia [B5]; Dilligrout, Baubles, Abstinence, Tapeworm, Quid agis [B6]. Slytherin: "pure-blood" (1992) [B2]. Prefects' bathroom: "pine fresh" [B4]. Headmaster: Sherbet Lemon [B2], Cockroach Cluster [B4], Fizzing Whizbee [B5], Acid Pops, Toffee Eclairs [B6], "Dumbledore" (under Snape) [B7]. Passwords change periodically; prefects pass them on [B1].
@@ -196,7 +196,7 @@ Entry: Leaky Cauldron (landlord Tom), back yard, tap the brick (three up, two ac
 | Shop | Sells / note |
 |---|---|
 | Gringotts | white marble bank, goblins [B1] |
-| Ollivanders | wands, "since 382 BC" [B1] |
+| Ollivanders | wands, "since 382 BC"; a single wand on a faded cushion in the window [B1] |
 | Madam Malkin's | robes [B1] |
 | Flourish and Blotts | books [B1-B3] |
 | Potage's Cauldron Shop | cauldrons [B1; name from later material W] |
@@ -352,3 +352,4 @@ Opened:
 - https://en.wikibooks.org/wiki/Muggles'_Guide_to_Harry_Potter/Magic/Money and /Magic/Marauder%27s_Map
 - https://sunrise-sunset.org/gb/fort-william (December only; month table computed locally)
 Also used: web-search snippets (not opened pages) for Sacred Twenty-Eight, 1991 prices, TV. Harry Potter Wiki (fandom) refused fetch (HTTP 402), so it was not used directly.
+- Muggles' Guide to Harry Potter (Wikibooks, CC BY-SA 4.0), used for years 1-2: see check-wikibooks.md

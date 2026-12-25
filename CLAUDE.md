@@ -20,4 +20,4 @@ Thai text roleplay. The Owner is the player; Claude is the game master (GM). Sta
 Events of our own story go in lore/story-events.json (same format as canon-events.json).
 
 ## Files in lore/
-timeline, canon-events.json, birthdays.json, date-conflicts | characters, characters-2 | magic, lessons, world, bestiary-herbarium | history-families | thai-terms (use these spellings) | real-world.md/.json (Britain 1991-98) | gm-research (how to run it) | check-story, check-world (fact-check logs). _FORMAT.md explains the source tags.
+timeline, canon-events.json, birthdays.json, date-conflicts | characters, characters-2 | magic, lessons, world, bestiary-herbarium | history-families | thai-terms (use these spellings) | real-world.md/.json (Britain 1991-98) | gm-research (how to run it) | check-story, check-world, check-wikibooks (fact-check logs), check-book1 (facts read from the book itself, ch. 1-5: these win over every other file). _FORMAT.md explains the source tags.
