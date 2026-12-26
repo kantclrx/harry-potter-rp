@@ -2,7 +2,7 @@
 | Who | Looks | Voice and manner | Wants |
 |---|---|---|---|
 | **แม่ เอลินอร์ เวล** (Elinor, 35, witch who stopped) | thin, straight back; black hair pinned with a pencil, first white strands; light grey eyes, the same as Kant's; cardigan sleeves pulled over her hands | แม่ / ลูก; soft, exact, changes the subject by giving you something to do; goes quiet when afraid; sees spells as THREADS in a knitted cloth | keep him unseen |
-| **พ่อ แดเนียล เวล** (Daniel, 39, Muggle, clock mender) | big shoulders, brown curls going grey, magnifier pushed up on his forehead, ink and oil on his cuffs | พ่อ / ลูก; slow Yorkshire warmth, bad jokes, talks to clocks; calls his wife เอลลี่ and himself พี่ to her | that nobody in the house has to be afraid |
+| **พ่อ แดเนียล เวล** (Daniel, 39, Muggle, clock mender) | big shoulders, brown curls going grey, magnifier pushed up on his forehead, ink and oil on his cuffs | พ่อ / ลูก; slow Yorkshire warmth, bad jokes, talks to clocks; calls his wife เอลลี่ and himself พี่ to her; she calls him แดน | that nobody in the house has to be afraid |
 | **คุณพิม** the shop cat (Pym) | grey tabby, torn left ear | sleeps in the case of the 15th clock, the tall one that does not run | warm places |
 
 ## Not met yet
