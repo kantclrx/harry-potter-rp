@@ -60,5 +60,20 @@
 "weekday_in_book": null,
 "source": "our story",
 "via": "ours"
+},
+{
+"date": "1991-09-01",
+"time": "10:45",
+"place": "King's Cross",
+"who": [
+"Kant Vale"
+],
+"text": "Kant leaves for Hogwarts",
+"end": null,
+"precision": "exact",
+"public": false,
+"weekday_in_book": null,
+"source": "our story",
+"via": "ours"
 }
 ]

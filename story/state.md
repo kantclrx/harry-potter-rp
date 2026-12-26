@@ -1,6 +1,8 @@
-# State (after turn 8)
-- **Now:** Sat 10 Aug 1991, about 16:30, kitchen in Whitby. McGonagall sits at the table with Kant and both parents, two pots of tea gone. The spell round the house is paused so she can be there; start it again when she leaves.
-- **PAUSED at:** she asked outright whether he repaired Ollivander's sign, then laid a matchstick in front of him: turn it into a needle (allowed this once). Mother shakes her head very slightly, father nods. How much does he show? He has never transfigured anything but can guess how at a glance.
+# State (after turn 9)
+- **Now:** Sun 1 Sept 1991, 10:45, King's Cross, London, before the wall between platforms 9 and 10, with both parents (they slept in a small hotel nearby). Train leaves at 11:00. Mother, in hat and scarf, can go no further: her old schoolmates are inside. Father may see him to the train. Pym the cat has hidden in the trunk on the ironed robes and will not come out.
+- **PAUSED at:** goodbye to his mother; whether Pym comes to Hogwarts (a cat is allowed). Toby expects him to sit with him.
+- In August: read all 8 school books; mother told him about Hogwarts every night (she has not named her house or her real surname).
+- McGonagall's plan: in class do no more than the others; **private lessons with her on Thursday evenings** to learn control.
 - Agreed answer if a teacher asks: mother's name is 'Mrs Vale' (he said 'Elinor Vale', left Marsh out by himself; she cut the first name because few at school had it). If asked more: 'ask her yourself'.
 - Has: wand, silver lime, unicorn hair, 11 in (in its tied box; Ollivander hid it from McGonagall). Books, cauldron, robes. Knows: see hero.md.
 - Condition: fine.
@@ -12,7 +14,7 @@
 | Who | What | Since |
 |---|---|---|
 | Mother (Elinor) | saw the tile hang over her head; has worked out that he has wound the spell for a year. She can hear the spell too | T2, 24 Jul 1991 |
-| McGonagall | recognised Elinor; heard the whole story except what Elinor saw; will tell Dumbledore only; the school register will say just 'Mrs Vale'; promised to look after Kant at school. Suspects he restored the sign | T7-T8, 6 and 10 Aug 1991 |
+| McGonagall | recognised Elinor; heard the story except what Elinor saw; tells Dumbledore only; register says just 'Mrs Vale'. Has seen Kant turn all the small wood in the kitchen to needles with a nonsense word; the needle in his mother's hair would not turn back even for her. Compares it with Dumbledore as a boy. Does not know that he SEES spells | T7-T9, Aug 1991 |
 | Father (Daniel) | heard it through the kitchen window; knows Kant sees gears | T3, 24 Jul 1991 |
 | Ollivander | saw him turn to the right two boxes before being told; knows the grey eyes from 1967; got only 'Mrs Vale' and let it rest ; saw the sign repaired; warned him not to do that at school; keeps customers' secrets | T5-T6, 6 Aug 1991 |
 
