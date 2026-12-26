@@ -6,7 +6,7 @@
 | **คุณพิม** the shop cat (Pym) | grey tabby, torn left ear | sleeps in the case of the 15th clock, the tall one that does not run | warm places |
 
 ## Not met yet
-- โทบี้ แฮดลีย์ (Toby Hadley, b. 3 May 1980, Muggle-born, Leeds): round face, sandy hair that stands up at the back, gap in his front teeth, football shirt under his robes; talks when nervous, takes radios apart. ฉัน / นาย.
+- (MET T6, Ollivanders) โทบี้ แฮดลีย์ (Toby Hadley, b. 3 May 1980, Muggle-born, Leeds): round face, sandy hair that stands up at the back, gap in his front teeth, football shirt under his robes; talks when nervous, takes radios apart. Mother: small, drives a bus in Leeds, astonished by everything. Not told anything about Kant. ฉัน / นาย.
 - อิโมเจน ธอร์น (Imogen Thorne, b. 11 Nov 1979, pure-blood family come down in the world): long dark red plait, straight brows, freckles across a sharp nose, mended gloves; quick, proud, notices everything, hates owing anyone. ฉัน / นาย.
 - Canon children with room for a story: Sally-Anne Perks, Neville, Lisa Turpin, Morag MacDougal, Terry Boot. Older: Cedric Diggory.
 - Houses of Toby and Imogen are decided after the Hat has chosen for Kant (one with him, one not).
