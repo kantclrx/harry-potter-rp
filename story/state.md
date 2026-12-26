@@ -1,6 +1,6 @@
-# State (after turn 6)
-- **Now:** Tue 6 Aug 1991, about 16:45, inside Ollivanders with his father, all shopping done (no pet bought; Pym is an option). In the shop: Ollivander, Professor McGonagall, Toby Hadley and his mother (small woman in a bus driver's uniform). Mother is across the street at the ice-cream shop, back turned; McGonagall passed right behind her without seeing. The way out of the Alley leads past the shop.
-- **PAUSED at:** McGonagall, puzzled by eyes she almost knows, says the register shows one magical person at his home, supposes it is his mother, wants to greet her: is she here today?
+# State (after turn 7)
+- **Now:** Tue 6 Aug 1991, evening, train north to Whitby with both parents (father asleep). All shopping done. Kant holds his mother's half wand wrapped in a handkerchief embroidered M. M. (McGonagall gave it to Elinor in her 5th year, never returned).
+- **PAUSED at:** McGonagall will call at the shop on **Sat 10 Aug, 15:00** 'to visit the patient'. His mother can no longer strengthen the spell round the house; Kant can. Hide the door from her, or let her find it (she could help more than anyone, but Dumbledore must then know, and one day Corwin might)? Mother is no longer sure she has decided rightly for 12 years, and asks him.
 - Agreed answer if a teacher asks: mother's name is 'Mrs Vale' (he said 'Elinor Vale', left Marsh out by himself; she cut the first name because few at school had it). If asked more: 'ask her yourself'.
 - Has: wand, silver lime, unicorn hair, 11 in (in its tied box; Ollivander hid it from McGonagall). Books, cauldron, robes. Knows: see hero.md.
 - Condition: fine.
@@ -12,6 +12,7 @@
 | Who | What | Since |
 |---|---|---|
 | Mother (Elinor) | saw the tile hang over her head; has worked out that he has wound the spell for a year. She can hear the spell too | T2, 24 Jul 1991 |
+| McGonagall | caught the lie (he said ill, his father said minding the shop); had already recognised something about the woman at the ice-cream shop and let them leave with her back turned. Knows nothing of his gift; saw the restored sign | T7, 6 Aug 1991 |
 | Father (Daniel) | heard it through the kitchen window; knows Kant sees gears | T3, 24 Jul 1991 |
 | Ollivander | saw him turn to the right two boxes before being told; knows the grey eyes from 1967; got only 'Mrs Vale' and let it rest ; saw the sign repaired; warned him not to do that at school; keeps customers' secrets | T5-T6, 6 Aug 1991 |
 
@@ -21,3 +22,4 @@
 3. He was outside the hiding spell for some minutes in open view. GM decides if anyone saw; mother fears it.
 4. The school sent only an owl. Children of two Muggles get a teacher's visit, so somebody at Hogwarts knows there is magic in this house; how much is unknown. (GM: the Book shows one magical parent, no name. McGonagall noticed and told Dumbledore.)
 5. His first wand spell cleaned the whole shop and restored the gold sign no spell had fixed for generations; people in the street saw the sign, not who did it. McGonagall noticed it.
+6. Toby knows nobody and has asked Kant to sit with him on the train on 1 Sept.

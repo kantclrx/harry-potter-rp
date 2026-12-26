@@ -28,5 +28,37 @@
 "weekday_in_book": null,
 "source": "our story",
 "via": "ours"
+},
+{
+"date": "1991-08-06",
+"time": null,
+"place": "Diagon Alley",
+"who": [
+"Kant Vale",
+"Professor McGonagall",
+"Toby Hadley"
+],
+"text": "Kant buys his wand and meets Toby and McGonagall",
+"end": null,
+"precision": "exact",
+"public": false,
+"weekday_in_book": null,
+"source": "our story",
+"via": "ours"
+},
+{
+"date": "1991-08-10",
+"time": "15:00",
+"place": "Whitby, Church Street",
+"who": [
+"Professor McGonagall"
+],
+"text": "McGonagall comes to visit the Vales",
+"end": null,
+"precision": "exact",
+"public": false,
+"weekday_in_book": null,
+"source": "our story",
+"via": "ours"
 }
 ]
