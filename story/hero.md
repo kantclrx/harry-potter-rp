@@ -7,6 +7,7 @@
 - Speech: ผม to adults and parents (พ่อ / แม่); ฉัน / นาย or เธอ with children. Plain spoken Thai.
 
 ## The gift (what Kant knows)
+(GM: this is how it works, not how to write it. On the page keep gears rare: see play.md.)
 - He sees how a spell is built. To him it is like the back of an open clock: wheels, springs, something driving it, something it stops against. He calls it เฟือง. It also has a beat he can hear.
 - He has known since he was 6. He knows his mother is a witch who stopped; she forbids the subject and will not say why. She learned part of it on 24 Jul 1991 (T2).
 - Without a wand he can: nudge small things, still or start a small mechanism, hold or wind a spell that is already there.
