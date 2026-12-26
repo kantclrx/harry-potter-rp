@@ -8,6 +8,9 @@
 - Her hiding spell is built into the 14 clocks of the shop. It bends attention away: letters, owls, wizards passing by. It needs winding with magic; she stopped daring to use any, and it has been running down. **Kant has kept it alive for a year** (she knows since T2). The other half of her wand is in the tall clock in the shop.
 - Daniel knows she is a witch who ran from "her brother's people". He does not know what she saw.
 
+- Her wand (bought 1967): silver lime, unicorn hair. Half is in the shop's 15th clock, half burned as proof of death.
+- Ollivander (T5) suspects she lives. He will not volunteer it; but he answers Corwin's or a Death Eater's questions only as bravely as an old man can.
+
 ## 2. Who wants him
 - **Corwin Aldermere**, 41: pleaded Imperius in 1981; respected ward-maker, contracts with Gringotts and the Ministry; elegant, patient, sad about his "dead" sister, and means it. Wants a Reader back in the family. He sells the wards he once broke. First trace: his mark in the ironwork of old wards; in person not before year 2, unless Kant is exposed.
 - **Quirrell and what he carries**, year 1: needs to get past the Stone's protections. A child who can read spells is a key. He notices Kant about October, tests him kindly, then uses fear. This runs beside the book's plot, not instead of it. Kant must not learn what is under the turban before he earns it: he sees that Quirrell's magic has **two beats**, one of them not his.
