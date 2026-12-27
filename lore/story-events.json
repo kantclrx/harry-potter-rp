@@ -90,5 +90,23 @@
 "weekday_in_book": null,
 "source": "our story",
 "via": "ours"
+},
+{
+"date": "1991-09-04",
+"end": null,
+"time": "17:30",
+"precision": "exact",
+"place": "Hogwarts, by the lake",
+"who": [
+"Kant Vale",
+"Sally-Anne Perks",
+"Toby Hadley",
+"Imogen Thorne"
+],
+"public": false,
+"text": "Kant frees Sally-Anne from the forgetting spell",
+"weekday_in_book": null,
+"source": "our story",
+"via": "ours"
 }
 ]
