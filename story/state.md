@@ -1,6 +1,6 @@
-# State (after turn 13)
-- **Now:** Sun 1 Sept 1991, about 23:00, Gryffindor boys' dormitory, 7th floor: round room, 6 beds (Kant's by the window, next to Harry; Ron, Neville, Seamus, Dean). Pym is with him. Lessons start Mon 2 Sept. The hiding spell at home was wound to last until Christmas.
-- **PAUSED at:** Harry, whispering, has told him that the Hat wanted Slytherin and that he begged it not to ('don't tell anyone'); Kant has not answered yet. Pym has just backed away in fear from Ron's rat, which was awake, stared back and crept under the blanket.
+# State (after turn 14)
+- **Now:** Mon 2 Sept 1991, about 09:05, top of the stairs, 3rd floor, with Sally-Anne. First lesson has begun; he is late. The hiding spell at home was wound to last until Christmas.
+- **PAUSED at:** two things at once: (a) Sally-Anne's name is vanishing letter by letter from her own timetable ('mine always do that'); (b) Harry and Ron, lost, have just run right on the 3rd floor, towards the forbidden corridor (canon: Filch catches them, Quirrell gets them off).
 - **House: GRYFFINDOR** (his answer: go in and see, carefully). Head of House McGonagall. Password: Caput Draconis.
 - In August: read all 8 school books; mother told him about Hogwarts every night (she has not named her house or her real surname).
 - McGonagall's plan: in class do no more than the others; **private lessons with her on Thursday evenings** to learn control.
@@ -10,6 +10,7 @@
 
 ## Player goals
 - Learn magic for real. Find out why his mother stopped.
+- **Long-term (Owner, T14):** Kant and Sally-Anne grow closer over the years and in the end marry. GM: they are 11 now, so it is plain friendship; it grows slowly with the school years; the wedding belongs to their adult life; always innocent, per the content rule. She has her own mind and wishes: earned, never automatic.
 
 ## Who knows what about his gift
 | Who | What | Since |
@@ -31,4 +32,4 @@
 10. The Hat knows his family: 'eyes like these again, I thought the whole line was gone'. It will tell no one else; it told Kant that the last child with his eyes would read the door first and went to RAVENCLAW (he thinks of his mother, who never says her house). Flitwick dropped his goblet when he saw Kant; Dumbledore smiled at him.
 11. Third-floor right-hand corridor is forbidden 'to all who do not wish to die a most painful death', the same evening the Hat asked him about a door.
 12. Harry's scar holds some leftover magic; it hurts Kant's eyes to look at it. It stung Harry at the feast.
-13. Nobody at the Slytherin table seems to notice Sally-Anne: the bread basket went past her. Kant waved; she waved back and took the whole basket.
+13. Sally-Anne is forgotten by people within a minute (bread basket at the feast; her prefect counted 'everyone' and left without her; Ron greeted her twice). Her written name fades too. Kant remembers her.
