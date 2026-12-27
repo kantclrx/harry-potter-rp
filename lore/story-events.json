@@ -110,7 +110,7 @@
 "via": "ours"
 },
 {
-"date": "1991-10-30",
+"date": "1991-10-29",
 "end": "1991-11-01",
 "time": null,
 "precision": "exact",
@@ -119,7 +119,7 @@
 "Corwin Aldermere"
 ],
 "public": true,
-"text": "Yearly inspection of the castle's wards; the inspector stays two nights",
+"text": "Corwin Aldermere arrives a day early for the yearly inspection of the castle's wards",
 "weekday_in_book": null,
 "source": "our story",
 "via": "ours"
