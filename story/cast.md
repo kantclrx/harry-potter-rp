@@ -16,3 +16,5 @@
 - Sally-Anne's mother (T21): remembers her again, writes long guilty loving letters, 'will learn her from the beginning'. Her father has not written.
 - ศาสตราจารย์ฟลิตวิก (Flitwick): tiny, white hair and moustache, squeaky, weeps easily; ฉัน / เธอ; kept Elinor's notebook dusted for 12 years.
 - Toby (T25): has a bit of gravel in his knee since he was 7, called Dave (เดฟ).
+- Sally-Anne (T27): really good at Potions, second only to Hermione; hums a Muggle lullaby, 7 stirs to a verse, instead of counting.
+- Snape (T26-27): cold help; 'pathetic' and 'it will do'; asked who Dave is.
