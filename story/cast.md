@@ -19,3 +19,4 @@
 - Sally-Anne (T27): really good at Potions, second only to Hermione; hums a Muggle lullaby, 7 stirs to a verse, instead of counting.
 - Snape (T26-27): cold help; 'pathetic' and 'it will do'; asked who Dave is.
 - **คุณเพิร์กส์** (Mr Perks, T28): Sally-Anne's father, wizard clerk for lost-property claims; small, stooped, coat buttoned wrong, hat crushed in his hand; ผม / พ่อ; rules every line (she has it from him). Frightened of grey eyes; shook Kant's hand. Asked Corwin openly in 1986 and lost his memory of it.
+- **ลุงคอร์วิน แอลเดอร์เมียร์** (Corwin, 41, MET T29): tall, black hair combed smooth, grey at the temples, light grey eyes like Kant's and Elinor's, dark blue cloak, gloves; soft pleasant voice, kneels to talk to children, listens; ฉัน / เธอ. Carries the burnt half of his sister's wand in a handkerchief.
