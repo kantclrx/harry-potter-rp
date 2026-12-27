@@ -1,6 +1,6 @@
-# State (after turn 15)
-- **Now:** Mon 2 Sept 1991, about 09:20, Charms corridor, 3rd floor, by the small door of a hidden stair, outside the Charms classroom (Gryffindor's first lesson, Flitwick). Sally-Anne should be in History of Magic further along. The hiding spell at home was wound to last until Christmas.
-- **PAUSED at:** he has just seen, looking at her properly for the first time, that somebody has cast a spell on Sally-Anne: finer than spider thread, wound tightly round her from head to foot. It is why her name fades and people forget her. She thinks he is staring at something on her face. Tell her or not?
+# State (after turn 16)
+- **Now:** Mon 2 Sept 1991, about 12:50, under the big tree by the lake, hot day, with Sally-Anne, Toby, Imogen, Harry and Ron. The hiding spell at home was wound to last until Christmas.
+- **PAUSED at:** all five wrote Sally-Anne's name on the back of a hand; the ink faded on four, only on Kant's it stays black (nobody knows why). Looking at the knot at her wrist he recognises the workmanship: the same kind of knot as in his mother's hiding spell. He alone knows this; he has told nobody yet.
 - **House: GRYFFINDOR** (his answer: go in and see, carefully). Head of House McGonagall. Password: Caput Draconis.
 - In August: read all 8 school books; mother told him about Hogwarts every night (she has not named her house or her real surname).
 - McGonagall's plan: in class do no more than the others; **private lessons with her on Thursday evenings** to learn control.
@@ -18,6 +18,8 @@
 | Mother (Elinor) | saw the tile hang over her head; has worked out that he has wound the spell for a year. She can hear the spell too | T2, 24 Jul 1991 |
 | McGonagall | recognised Elinor; heard the story except what Elinor saw; tells Dumbledore only; register says just 'Mrs Vale'. Has seen Kant turn all the small wood in the kitchen to needles with a nonsense word; the needle in his mother's hair would not turn back even for her. Compares it with Dumbledore as a boy. Does not know that he SEES spells | T7-T9, Aug 1991 |
 | Imogen Thorne | saw a door shut and lock without wand or hand; suspects him; saw him change the subject and takes that as half an answer; 'I have 7 years to ask' | T11-T12, 1 Sept 1991 |
+| Harry, Ron, Toby | he can tell when a spell is near ('I can more or less make it out'); counted: train door, trick step, tapestry | T16, 2 Sept 1991 |
+| Sally-Anne Perks | the same; knows there is a spell on her because he saw it | T16 |
 | Father (Daniel) | heard it through the kitchen window; knows Kant sees gears | T3, 24 Jul 1991 |
 | Ollivander | saw him turn to the right two boxes before being told; knows the grey eyes from 1967; got only 'Mrs Vale' and let it rest ; saw the sign repaired; warned him not to do that at school; keeps customers' secrets | T5-T6, 6 Aug 1991 |
 
@@ -32,5 +34,5 @@
 10. The Hat knows his family: 'eyes like these again, I thought the whole line was gone'. It will tell no one else; it told Kant that the last child with his eyes would read the door first and went to RAVENCLAW (he thinks of his mother, who never says her house). Flitwick dropped his goblet when he saw Kant; Dumbledore smiled at him.
 11. The forbidden door, 3rd floor right: simple lock (he could open it); something very large breathes behind it, smell of old meat. Kant and Sally-Anne alone saw Professor Quirrell stand there afterwards with his hand on the door, steady, no stammer: 'Not yet. There must be a way.' Harry and Ron did not see it. Quirrell got them out of trouble with Filch first.
 12. Harry's scar holds some leftover magic; it hurts Kant's eyes to look at it. It stung Harry at the feast.
-13. Sally-Anne is forgotten by people within a minute, and her written name fades: a SPELL somebody put on her (T15). Who, when and why unknown. Kant remembers her.
+13. Sally-Anne: a SPELL somebody put on her makes people forget her and fades her name, a little more each year (her mother forgets to call her to meals, at first once a month, now nearly daily). She believed it was because she was dull; Kant told her it was never her fault. Imogen: such a spell needs a hired craftsman and costs a lot. Toby's fear: it will go on until nobody sees her at all. The knot looks like the work in Kant's home.
 14. Hidden stair: behind the boar tapestry in the forbidden corridor, down to a small door beside the Charms classroom. Known to Kant, Sally-Anne, Harry, Ron.

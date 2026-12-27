@@ -44,3 +44,10 @@ Reading takes a clear look and some moments. He can be lied to like anyone. Neve
 - Scabbers is Pettigrew (T13): Pym knows it is not a rat. Kant has not looked at it properly; living things are a blur to him in year 1, so a look gives only 'something is off'. If he works it out early, let the canon change honestly.
 - 'The last child with his eyes' at the Hat = Elinor, Ravenclaw.
 - T15: Quirrell does not know he was seen, but he saw 4 sets of footprints and will wonder who found the tapestry. Kant has not yet seen his 'two beats' (keep for October). Next lesson with him is a chance. The spell on Sally-Anne: a year-1 look shows only that it is there, fine, old and tight; not who or why; pulling at it blindly could hurt her.
+
+## 6. The spell on Sally-Anne (fixed at T16)
+- Maker: Corwin Aldermere, about 1986. Her father, a wizard clerk who checked wards for insurance claims, noticed that houses warded by Corwin were the ones that got robbed (the Thornes among them). Corwin offered to 'protect' his small daughter: the spell takes her place in people's minds, slowly, unless he lifts it. It was meant to keep the father silent. It worked too well: the father has forgotten what he knew, and half forgotten her. Her mother is a Muggle.
+- So one hand ties three threads: Imogen's ruined family, Sally-Anne, Kant's blood. Corwin learned the knot in the same house as Elinor; that is all the knot proves. Kant may suspect his mother first; let it hurt, answer it fairly when he asks her.
+- Why Kant remembers her: a Reader's look slips past the spell; what he writes holds because he sees it while writing.
+- What it takes to undo (about spring 1992 or later, his own key moment, step by step): find the first knot, know the family's way of untying, and someone who truly remembers her on the other side. Pulling blindly hurts her. It tightens around each birthday.
+- This replaces 'in person not before year 2' only as a TRACE: Corwin himself still stays off stage in year 1 unless Kant writes home or asks the wrong person about the knot.
