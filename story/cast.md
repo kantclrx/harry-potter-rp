@@ -10,4 +10,4 @@
 - (MET T10, train) อิโมเจน ธอร์น (Imogen Thorne, b. 11 Nov 1979, pure-blood family come down in the world): thin and tall for her age, long dark red plait, dark brown eyes, straight brows, freckles across a sharp nose, mended gloves; quick, proud, notices everything, hates owing anyone. ฉัน / นาย.
 - (MET T11, boat) แซลลี่-แอน เพิร์กส์ (Sally-Anne Perks): small, short light-brown hair, big fawn eyes; very quiet, asks permission for everything. ฉัน / นาย, เธอ.
 - Canon children with room for a story: Neville, Lisa Turpin, Morag MacDougal, Terry Boot. Older: Cedric Diggory.
-- Toby, Sally-Anne and Imogen are sorted BEFORE Kant (alphabet), so fix their houses first; his own answers decide his.
+- Houses: Toby HUFFLEPUFF, Sally-Anne SLYTHERIN, Imogen RAVENCLAW (T12). People tend to forget Sally-Anne's name; she expects it. (GM: that forgetting is not natural; see gm-secrets 5.)
