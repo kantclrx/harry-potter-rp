@@ -1,11 +1,11 @@
-# State (after turn 16)
-- **Now:** Mon 2 Sept 1991, about 12:50, under the big tree by the lake, hot day, with Sally-Anne, Toby, Imogen, Harry and Ron. The hiding spell at home was wound to last until Christmas.
-- **PAUSED at:** all five wrote Sally-Anne's name on the back of a hand; the ink faded on four, only on Kant's it stays black (nobody knows why). Looking at the knot at her wrist he recognises the workmanship: the same kind of knot as in his mother's hiding spell. He alone knows this; he has told nobody yet.
+# State (after turn 17)
+- **Now:** Wed 4 Sept 1991, about 08:40, Gryffindor common room by the fire, before lessons. The hiding spell at home was wound to last until Christmas; an owl gets through if his knot is on the envelope.
+- **PAUSED at:** he has burnt mother's letter except the last paragraph (for Sally-Anne: 'in Whitby one more person can remember your name'), and found in the envelope a piece of grey wool with the same knot, tied by mother with magic, and one word: 'practise'. Tomorrow, Thu 5 Sept, evening: first private lesson with McGonagall. (Canon: Astronomy Wed midnight; Fri 6 Sept Potions with Slytherin, Hagrid's tea.)
 - **House: GRYFFINDOR** (his answer: go in and see, carefully). Head of House McGonagall. Password: Caput Draconis.
 - In August: read all 8 school books; mother told him about Hogwarts every night (she has not named her house or her real surname).
 - McGonagall's plan: in class do no more than the others; **private lessons with her on Thursday evenings** to learn control.
 - Agreed answer if a teacher asks: mother's name is 'Mrs Vale' (he said 'Elinor Vale', left Marsh out by himself; she cut the first name because few at school had it). If asked more: 'ask her yourself'.
-- Has: wand, silver lime, unicorn hair, 11 in (in its tied box; Ollivander hid it from McGonagall). Books, cauldron, robes. Knows: see hero.md.
+- Has: practice knot (grey wool, mother's magic in it); wand, silver lime, unicorn hair, 11 in (in its tied box; Ollivander hid it from McGonagall). Books, cauldron, robes. Knows: see hero.md.
 - Condition: fine.
 
 ## Player goals
@@ -34,5 +34,5 @@
 10. The Hat knows his family: 'eyes like these again, I thought the whole line was gone'. It will tell no one else; it told Kant that the last child with his eyes would read the door first and went to RAVENCLAW (he thinks of his mother, who never says her house). Flitwick dropped his goblet when he saw Kant; Dumbledore smiled at him.
 11. The forbidden door, 3rd floor right: simple lock (he could open it); something very large breathes behind it, smell of old meat. Kant and Sally-Anne alone saw Professor Quirrell stand there afterwards with his hand on the door, steady, no stammer: 'Not yet. There must be a way.' Harry and Ron did not see it. Quirrell got them out of trouble with Filch first.
 12. Harry's scar holds some leftover magic; it hurts Kant's eyes to look at it. It stung Harry at the feast.
-13. Sally-Anne: a SPELL somebody put on her makes people forget her and fades her name, a little more each year (her mother forgets to call her to meals, at first once a month, now nearly daily). She believed it was because she was dull; Kant told her it was never her fault. Imogen: such a spell needs a hired craftsman and costs a lot. Toby's fear: it will go on until nobody sees her at all. The knot looks like the work in Kant's home.
+13. Sally-Anne: a SPELL somebody put on her makes people forget her and fades her name, a little more each year (her mother forgets to call her to meals, at first once a month, now nearly daily). She believed it was because she was dull; Kant told her it was never her fault. Imogen: such a spell needs a hired craftsman and costs a lot. Toby's fear: it will go on until nobody sees her at all. Mother's letter: she did not tie it. Her father taught the knot to 2 children only, her and her brother, so it is Corwin (not named on paper). Do NOT untie it yet: a thread runs back to the maker; he would know at once and ask who in the world can. Why he did this to a small girl is unknown. Kant can not say his name in writing. Friends know only that he 'asked at home'.
 14. Hidden stair: behind the boar tapestry in the forbidden corridor, down to a small door beside the Charms classroom. Known to Kant, Sally-Anne, Harry, Ron.
