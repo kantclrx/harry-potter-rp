@@ -1,9 +1,11 @@
-# State (after turn 20)
-- **Now:** Thu 5 Sept 1991, about 20:30, McGonagall's study, first floor. The hiding spell at home was wound to last until Christmas; an owl gets through if his knot is on the envelope.
-- **PAUSED at:** he has just read the surname under his uncle's letter: Corwin ALDERMERE (แอลเดอร์เมียร์), so 'Marsh' was a lie; McGonagall realises that his mother had not told him. **Corwin comes to inspect the castle's wards on Wed 30 Oct and stays 2 nights** (governors' contract, every year). 55 days. (Canon next: Fri 6 Sept Potions with Slytherin, Hagrid's tea.)
+# State (after turn 21)
+- **Now:** Sat 12 Oct 1991, about 21:00, Flitwick's study. The hiding spell at home was wound to last until Christmas; an owl gets through if his knot is on the envelope.
+- **PAUSED at:** he holds his mother's old spell notebook (blue, 'Elinor Aldermere, Ravenclaw', begun in her 5th year). She tried to invent the very spell he has just made; the line 'name of the spell:' is blank and Flitwick holds out a quill: THE PLAYER NAMES IT. Flitwick believes she died 12 years ago and has just noticed Kant's eyes. **Corwin comes on Wed 30 Oct (18 days), 2 nights.** Not done yet: ask mother about 'Marsh'; tell the friends about Corwin; plan for the visit.
 - **House: GRYFFINDOR** (his answer: go in and see, carefully). Head of House McGonagall. Password: Caput Draconis.
 - In August: read all 8 school books; mother told him about Hogwarts every night (she has not named her house or her real surname).
-- **Rule from McGonagall (T19): no wand on PEOPLE until he can turn one single match out of 100, ten times running.** Best so far: 4 matches. (He freed Sally-Anne the evening before the rule.) 'Your magic does what you want, not what you order.'
+- McGonagall's rule (no wand on people) was LIFTED on 3 Oct: he turned one match of 100 ten times running. 'As much as necessary.' Thursday lessons go on.
+- **Spells he has (T21):** Lumos, Nox, Reparo, Alohomora, Accio, Wingardium Leviosa, Incendio, Scourgify, Colloportus, Finite, matches/needles at will, and most of the first two years' books; black notebook 'spells I do not know yet', kept and crossed off with a ruler by Sally-Anne. Learning Protego.
+- **HIS OWN SPELL (T21, name to come):** silver dust from the wand settles on everything magical and lets everybody see the magic as light for some minutes. It shows the maker's threads; it makes no light at all on Harry's scar, only a small black point. It also lights the decoy line in his pocket, running south.
 - McGonagall's plan: in class do no more than the others; **private lessons with her on Thursday evenings** to learn control.
 - Agreed answer if a teacher asks: mother's name is 'Mrs Vale' (he said 'Elinor Vale', left Marsh out by himself; she cut the first name because few at school had it). If asked more: 'ask her yourself'.
 - Has: grey wool in his robe pocket with the DECOY KNOT: Corwin's warning thread is tied to it, so he believes the spell on Sally-Anne still holds (never untie, burn or lose it); mother's paragraph about Sally-Anne's name (she has it, crumpled); wand, silver lime, unicorn hair, 11 in (in its tied box; Ollivander hid it from McGonagall). Books, cauldron, robes. Knows: see hero.md.
@@ -19,7 +21,8 @@
 | Mother (Elinor) | saw the tile hang over her head; has worked out that he has wound the spell for a year. She can hear the spell too | T2, 24 Jul 1991 |
 | McGonagall | EVERYTHING about his gift (he told her, T20): he sees how spells are built since he was 6; he freed Sally-Anne; the decoy wool; that Corwin tied the knot. Knows mother's story except what she saw. Tells Dumbledore only. Had not known Corwin did such things to a child. Not told: what he and Sally-Anne saw Quirrell do | T7-T20 |
 | Imogen Thorne | saw a door shut and lock without wand or hand; suspects him; saw him change the subject and takes that as half an answer; 'I have 7 years to ask' | T11-T12, 1 Sept 1991 |
-| Harry, Ron, Toby | he can tell when a spell is near ('I can more or less make it out'); counted: train door, trick step, tapestry | T16, 2 Sept 1991 |
+| Harry, Ron, Toby, Imogen, Sally-Anne | he SEES magic; he showed them what it looks like | T16-T21 |
+| Flitwick | he invented the seeing spell that Elinor Aldermere could not finish; noticed his eyes, talked himself out of it | T21, 12 Oct 1991 |
 | Sally-Anne Perks | the same; knows there is a spell on her because he saw it | T16 |
 | Father (Daniel) | heard it through the kitchen window; knows Kant sees gears | T3, 24 Jul 1991 |
 | Ollivander | saw him turn to the right two boxes before being told; knows the grey eyes from 1967; got only 'Mrs Vale' and let it rest ; saw the sign repaired; warned him not to do that at school; keeps customers' secrets | T5-T6, 6 Aug 1991 |
@@ -34,6 +37,7 @@
 9. Draco Malfoy, called rude to his face and shut out by a door, will remember the name Vale. Goyle has 4 cat scratches.
 10. The Hat knows his family: 'eyes like these again, I thought the whole line was gone'. It will tell no one else; it told Kant that the last child with his eyes would read the door first and went to RAVENCLAW (he thinks of his mother, who never says her house). Flitwick dropped his goblet when he saw Kant; Dumbledore smiled at him.
 11. The forbidden door, 3rd floor right: simple lock (he could open it); something very large breathes behind it, smell of old meat. Kant and Sally-Anne alone saw Professor Quirrell stand there afterwards with his hand on the door, steady, no stammer: 'Not yet. There must be a way.' Harry and Ron did not see it. Quirrell got them out of trouble with Filch first.
-12. Harry's scar holds some leftover magic; it hurts Kant's eyes to look at it. It stung Harry at the feast.
+12. Harry's scar holds some leftover magic that hurts Kant's eyes; under the new spell it is one small black point which the dust will not go near. Only Kant noticed.
 13. **Sally-Anne is free (T18, 4 Sept 1991).** Everyone remembers her again and her name stays written. The maker was Corwin (mother's letter); why he did it to a small girl is unknown. His thread now holds on to the wool in Kant's pocket. Her parents should be remembering her too. Kant told her only that the maker is very good and might notice; not that he is his uncle.
+15. Behind the forbidden door: a three-headed dog standing on a trapdoor (Harry, Ron, Hermione, Neville saw it 12 Sept). Quirrell was looking for a way past it. Sally-Anne knows; Harry and Ron have not been told about Quirrell.
 14. Hidden stair: behind the boar tapestry in the forbidden corridor, down to a small door beside the Charms classroom. Known to Kant, Sally-Anne, Harry, Ron.

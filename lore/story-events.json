@@ -123,5 +123,20 @@
 "weekday_in_book": null,
 "source": "our story",
 "via": "ours"
+},
+{
+"date": "1991-10-12",
+"end": null,
+"time": "20:00",
+"precision": "exact",
+"place": "Hogwarts, unused classroom, 3rd floor",
+"who": [
+"Kant Vale"
+],
+"public": false,
+"text": "Kant invents a spell that lets others see magic",
+"weekday_in_book": null,
+"source": "our story",
+"via": "ours"
 }
 ]

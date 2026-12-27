@@ -12,3 +12,6 @@
 - Canon children with room for a story: Neville, Lisa Turpin, Morag MacDougal, Terry Boot. Older: Cedric Diggory.
 - Houses: Toby HUFFLEPUFF, Sally-Anne SLYTHERIN, Imogen RAVENCLAW (T12). People tend to forget Sally-Anne's name; she expects it. (GM: that forgetting is not natural; see gm-secrets 5.)
 - Gryffindor dormitory (T13): Harry (bed next to Kant's; told him the Slytherin secret, earlier than in the books), Ron (friendly at once because of the Malfoy door), Neville, Seamus, Dean. ฉัน / นาย. Fred and George want to meet Pym.
+- Hermione (T21): neighbour at the library window table; began hostile, now lends him books with corrections. Still lonely among the others (Halloween to come).
+- Sally-Anne's mother (T21): remembers her again, writes long guilty loving letters, 'will learn her from the beginning'. Her father has not written.
+- ศาสตราจารย์ฟลิตวิก (Flitwick): tiny, white hair and moustache, squeaky, weeps easily; ฉัน / เธอ; kept Elinor's notebook dusted for 12 years.
