@@ -1,14 +1,14 @@
-# State (after turn 21)
-- **Now:** Sat 12 Oct 1991, about 21:00, Flitwick's study. The hiding spell at home was wound to last until Christmas; an owl gets through if his knot is on the envelope.
-- **PAUSED at:** he holds his mother's old spell notebook (blue, 'Elinor Aldermere, Ravenclaw', begun in her 5th year). She tried to invent the very spell he has just made; the line 'name of the spell:' is blank and Flitwick holds out a quill: THE PLAYER NAMES IT. Flitwick believes she died 12 years ago and has just noticed Kant's eyes. **Corwin comes on Wed 30 Oct (18 days), 2 nights.** Not done yet: ask mother about 'Marsh'; tell the friends about Corwin; plan for the visit.
+# State (after turn 22)
+- **Now:** Sat 12 Oct 1991, near midnight, in bed behind the curtains, Gryffindor dormitory, rain, Pym on his feet. The hiding spell at home was wound to last until Christmas; an owl gets through if his knot is on the envelope.
+- **PAUSED at:** in the notebook he found an old moving photograph: mother at 15 and Corwin in his early 20s, kind, holding her hat; in the 4th round the young man stopped laughing, looked straight at Kant, then at the robe with the wool, and tilted his head. Pym hissed. **Corwin comes on Wed 30 Oct (18 days), 2 nights.** Not done yet: ask mother about 'Marsh'; tell the friends about Corwin; plan for the visit; give mother her notebook.
 - **House: GRYFFINDOR** (his answer: go in and see, carefully). Head of House McGonagall. Password: Caput Draconis.
 - In August: read all 8 school books; mother told him about Hogwarts every night (she has not named her house or her real surname).
 - McGonagall's rule (no wand on people) was LIFTED on 3 Oct: he turned one match of 100 ten times running. 'As much as necessary.' Thursday lessons go on.
 - **Spells he has (T21):** Lumos, Nox, Reparo, Alohomora, Accio, Wingardium Leviosa, Incendio, Scourgify, Colloportus, Finite, matches/needles at will, and most of the first two years' books; black notebook 'spells I do not know yet', kept and crossed off with a ruler by Sally-Anne. Learning Protego.
-- **HIS OWN SPELL (T21, name to come):** silver dust from the wand settles on everything magical and lets everybody see the magic as light for some minutes. It shows the maker's threads; it makes no light at all on Harry's scar, only a small black point. It also lights the decoy line in his pocket, running south.
+- **HIS OWN SPELL: LUMINA VERA (ลูมินา เวรา; named by the player, T22):** silver dust from the wand settles on everything magical and lets everybody see the magic as light for some minutes. It shows the maker's threads; it makes no light at all on Harry's scar, only a small black point. It also lights the decoy line in his pocket, running south.
 - McGonagall's plan: in class do no more than the others; **private lessons with her on Thursday evenings** to learn control.
 - Agreed answer if a teacher asks: mother's name is 'Mrs Vale' (he said 'Elinor Vale', left Marsh out by himself; she cut the first name because few at school had it). If asked more: 'ask her yourself'.
-- Has: grey wool in his robe pocket with the DECOY KNOT: Corwin's warning thread is tied to it, so he believes the spell on Sally-Anne still holds (never untie, burn or lose it); mother's paragraph about Sally-Anne's name (she has it, crumpled); wand, silver lime, unicorn hair, 11 in (in its tied box; Ollivander hid it from McGonagall). Books, cauldron, robes. Knows: see hero.md.
+- Has: mother's blue notebook with Corwin's kind notes in the margins ('have you eaten?', 'don't give up, Nor') and their photograph; grey wool in his robe pocket with the DECOY KNOT: Corwin's warning thread is tied to it, so he believes the spell on Sally-Anne still holds (never untie, burn or lose it); mother's paragraph about Sally-Anne's name (she has it, crumpled); wand, silver lime, unicorn hair, 11 in (in its tied box; Ollivander hid it from McGonagall). Books, cauldron, robes. Knows: see hero.md.
 - Condition: fine.
 
 ## Player goals
@@ -22,7 +22,7 @@
 | McGonagall | EVERYTHING about his gift (he told her, T20): he sees how spells are built since he was 6; he freed Sally-Anne; the decoy wool; that Corwin tied the knot. Knows mother's story except what she saw. Tells Dumbledore only. Had not known Corwin did such things to a child. Not told: what he and Sally-Anne saw Quirrell do | T7-T20 |
 | Imogen Thorne | saw a door shut and lock without wand or hand; suspects him; saw him change the subject and takes that as half an answer; 'I have 7 years to ask' | T11-T12, 1 Sept 1991 |
 | Harry, Ron, Toby, Imogen, Sally-Anne | he SEES magic; he showed them what it looks like | T16-T21 |
-| Flitwick | he invented the seeing spell that Elinor Aldermere could not finish; noticed his eyes, talked himself out of it | T21, 12 Oct 1991 |
+| Flitwick | Kant finished Elinor Aldermere's spell; from the eyes and the handwriting he has guessed that she lives and is his mother; refuses to ask, forbids an answer, sends her 'full marks' | T21-T22, 12 Oct 1991 |
 | Sally-Anne Perks | the same; knows there is a spell on her because he saw it | T16 |
 | Father (Daniel) | heard it through the kitchen window; knows Kant sees gears | T3, 24 Jul 1991 |
 | Ollivander | saw him turn to the right two boxes before being told; knows the grey eyes from 1967; got only 'Mrs Vale' and let it rest ; saw the sign repaired; warned him not to do that at school; keeps customers' secrets | T5-T6, 6 Aug 1991 |
