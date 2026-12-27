@@ -1,6 +1,7 @@
-# State (after turn 25)
-- **Now:** Wed 16 Oct 1991, about noon, corridor behind the half-open door of the Defence classroom. The hiding spell at home was wound to last until Christmas; an owl gets through if his knot is on the envelope.
-- **PAUSED at:** pretending to tie his shoe, he has overheard Quirrell, alone, answer somebody who is not there: 'Yes ... that craftsman ... the 30th, yes.' Quirrell does not know. But SNAPE is standing over Kant, a finger on his lips. **Corwin comes on Wed 30 Oct (14 days), 2 nights.** Agreed with Harry: he steps on Kant's foot when the scar hurts and Kant looks what is near. Friends do not yet know what he saw today. Not done yet: ask mother about 'Marsh'; plan for the visit; tell McGonagall about Quirrell; give mother her notebook.
+# State (after turn 26)
+- **Now:** Wed 16 Oct 1991, about 12:45, empty dungeon corridor, alone with Quirrell. The hiding spell at home was wound to last until Christmas; an owl gets through if his knot is on the envelope.
+- **PAUSED at:** Quirrell has brought him the quill he left in class, and bends down to find his eyes. Snape has just forbidden him to meet Quirrell's eyes or be alone with him. **Corwin comes on Wed 30 Oct (14 days), 2 nights.** Friends do not yet know what he saw today, nor about Snape. Not done yet: ask mother about 'Marsh'; tell her that Snape knows; plan for the visit; tell McGonagall about Quirrell; give mother her notebook.
+- **Snape's bargain (T26):** 'detention' every night for 13 nights from tonight (Thursdays McGonagall first): Kant himself brews EYE DROPS that change the colour of his eyes for 3 days (ready Tue 29 Oct; Corwin detects any concealing spell but despises potions), and each night Snape goes into his mind until Kant can throw him out. Forbidden: Quirrell's eyes, being alone with him, eavesdropping. Has the empty bottle. Gryffindor -5.
 - **House: GRYFFINDOR** (his answer: go in and see, carefully). Head of House McGonagall. Password: Caput Draconis.
 - In August: read all 8 school books; mother told him about Hogwarts every night (she has not named her house or her real surname).
 - McGonagall's rule (no wand on people) was LIFTED on 3 Oct: he turned one match of 100 ten times running. 'As much as necessary.' Thursday lessons go on.
@@ -24,6 +25,7 @@
 | Harry, Ron, Toby, Imogen, Sally-Anne | he SEES magic; he showed them what it looks like. Since T23 also: his uncle Corwin Aldermere served Voldemort, thinks mother is dead and must go on thinking so, cursed Sally-Anne, probably made the Thornes' ward, comes on 30 Oct. Told about the black point in Harry's scar too (T25). Not told: what mother saw (Kant does not know it either) | T16-T23 |
 | Flitwick | Kant finished Elinor Aldermere's spell; from the eyes and the handwriting he has guessed that she lives and is his mother; refuses to ask, forbids an answer, sends her 'full marks' | T21-T22, 12 Oct 1991 |
 | Sally-Anne Perks | the same; knows there is a spell on her because he saw it | T16 |
+| Snape | read his mind (dice failed 5 vs 15): mother lives and is Elinor Aldermere, the wool, Sally-Anne's knot, the photograph. Knew Corwin; Elinor once mended his bag strap when he was in year 1. Helps, coldly; vexed that Dumbledore had not told him | T26, 16 Oct 1991 |
 | Father (Daniel) | heard it through the kitchen window; knows Kant sees gears | T3, 24 Jul 1991 |
 | Ollivander | saw him turn to the right two boxes before being told; knows the grey eyes from 1967; got only 'Mrs Vale' and let it rest ; saw the sign repaired; warned him not to do that at school; keeps customers' secrets | T5-T6, 6 Aug 1991 |
 
