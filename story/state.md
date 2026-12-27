@@ -1,6 +1,6 @@
-# State (after turn 14)
-- **Now:** Mon 2 Sept 1991, about 09:05, top of the stairs, 3rd floor, with Sally-Anne. First lesson has begun; he is late. The hiding spell at home was wound to last until Christmas.
-- **PAUSED at:** two things at once: (a) Sally-Anne's name is vanishing letter by letter from her own timetable ('mine always do that'); (b) Harry and Ron, lost, have just run right on the 3rd floor, towards the forbidden corridor (canon: Filch catches them, Quirrell gets them off).
+# State (after turn 15)
+- **Now:** Mon 2 Sept 1991, about 09:20, Charms corridor, 3rd floor, by the small door of a hidden stair, outside the Charms classroom (Gryffindor's first lesson, Flitwick). Sally-Anne should be in History of Magic further along. The hiding spell at home was wound to last until Christmas.
+- **PAUSED at:** he has just seen, looking at her properly for the first time, that somebody has cast a spell on Sally-Anne: finer than spider thread, wound tightly round her from head to foot. It is why her name fades and people forget her. She thinks he is staring at something on her face. Tell her or not?
 - **House: GRYFFINDOR** (his answer: go in and see, carefully). Head of House McGonagall. Password: Caput Draconis.
 - In August: read all 8 school books; mother told him about Hogwarts every night (she has not named her house or her real surname).
 - McGonagall's plan: in class do no more than the others; **private lessons with her on Thursday evenings** to learn control.
@@ -30,6 +30,7 @@
 8. Imogen: her family's ward, promised never to fail, failed one night; the house was emptied and the things turned up in a dealer's shop. The ward-maker blamed the family for bad care. She has not named him (Kant did not ask).
 9. Draco Malfoy, called rude to his face and shut out by a door, will remember the name Vale. Goyle has 4 cat scratches.
 10. The Hat knows his family: 'eyes like these again, I thought the whole line was gone'. It will tell no one else; it told Kant that the last child with his eyes would read the door first and went to RAVENCLAW (he thinks of his mother, who never says her house). Flitwick dropped his goblet when he saw Kant; Dumbledore smiled at him.
-11. Third-floor right-hand corridor is forbidden 'to all who do not wish to die a most painful death', the same evening the Hat asked him about a door.
+11. The forbidden door, 3rd floor right: simple lock (he could open it); something very large breathes behind it, smell of old meat. Kant and Sally-Anne alone saw Professor Quirrell stand there afterwards with his hand on the door, steady, no stammer: 'Not yet. There must be a way.' Harry and Ron did not see it. Quirrell got them out of trouble with Filch first.
 12. Harry's scar holds some leftover magic; it hurts Kant's eyes to look at it. It stung Harry at the feast.
-13. Sally-Anne is forgotten by people within a minute (bread basket at the feast; her prefect counted 'everyone' and left without her; Ron greeted her twice). Her written name fades too. Kant remembers her.
+13. Sally-Anne is forgotten by people within a minute, and her written name fades: a SPELL somebody put on her (T15). Who, when and why unknown. Kant remembers her.
+14. Hidden stair: behind the boar tapestry in the forbidden corridor, down to a small door beside the Charms classroom. Known to Kant, Sally-Anne, Harry, Ron.
