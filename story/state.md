@@ -1,8 +1,9 @@
-# State (after turn 18)
-- **Now:** Wed 4 Sept 1991, about 18:30, Great Hall, dinner. The hiding spell at home was wound to last until Christmas; an owl gets through if his knot is on the envelope.
-- **PAUSED at:** the whole Slytherin table sees Sally-Anne for the first time and she beams at him; the wool in his pocket has just twitched once, as if someone far away tested the line. Tonight: Astronomy at midnight. Thu 5 Sept, evening: first private lesson with McGonagall. (Canon: Fri 6 Sept Potions with Slytherin, Hagrid's tea.)
+# State (after turn 19)
+- **Now:** Thu 5 Sept 1991, about 20:15, McGonagall's study, first floor, door shut, two cups of tea. The hiding spell at home was wound to last until Christmas; an owl gets through if his knot is on the envelope.
+- **PAUSED at:** McGonagall has seen the thread cuts on his 4 fingers. She forgot a pupil she had called to the Hat herself, remembered her over the soup last night, and knows that somebody did that to a child in her school and somebody else undid it. She has poured him tea and waits. What does he tell her? (Canon next: Fri 6 Sept Potions with Slytherin, Hagrid's tea.)
 - **House: GRYFFINDOR** (his answer: go in and see, carefully). Head of House McGonagall. Password: Caput Draconis.
 - In August: read all 8 school books; mother told him about Hogwarts every night (she has not named her house or her real surname).
+- **Rule from McGonagall (T19): no wand on PEOPLE until he can turn one single match out of 100, ten times running.** Best so far: 4 matches. (He freed Sally-Anne the evening before the rule.) 'Your magic does what you want, not what you order.'
 - McGonagall's plan: in class do no more than the others; **private lessons with her on Thursday evenings** to learn control.
 - Agreed answer if a teacher asks: mother's name is 'Mrs Vale' (he said 'Elinor Vale', left Marsh out by himself; she cut the first name because few at school had it). If asked more: 'ask her yourself'.
 - Has: grey wool in his robe pocket with the DECOY KNOT: Corwin's warning thread is tied to it, so he believes the spell on Sally-Anne still holds (never untie, burn or lose it); mother's paragraph about Sally-Anne's name (she has it, crumpled); wand, silver lime, unicorn hair, 11 in (in its tied box; Ollivander hid it from McGonagall). Books, cauldron, robes. Knows: see hero.md.
