@@ -75,5 +75,20 @@
 "weekday_in_book": null,
 "source": "our story",
 "via": "ours"
+},
+{
+"date": "1991-09-01",
+"end": null,
+"time": "21:00",
+"precision": "exact",
+"place": "Hogwarts, Great Hall",
+"who": [
+"Kant Vale"
+],
+"public": true,
+"text": "Kant is sorted into Gryffindor",
+"weekday_in_book": null,
+"source": "our story",
+"via": "ours"
 }
 ]

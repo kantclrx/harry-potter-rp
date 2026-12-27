@@ -11,3 +11,4 @@
 - (MET T11, boat) แซลลี่-แอน เพิร์กส์ (Sally-Anne Perks): small, short light-brown hair, big fawn eyes; very quiet, asks permission for everything. ฉัน / นาย, เธอ.
 - Canon children with room for a story: Neville, Lisa Turpin, Morag MacDougal, Terry Boot. Older: Cedric Diggory.
 - Houses: Toby HUFFLEPUFF, Sally-Anne SLYTHERIN, Imogen RAVENCLAW (T12). People tend to forget Sally-Anne's name; she expects it. (GM: that forgetting is not natural; see gm-secrets 5.)
+- Gryffindor dormitory (T13): Harry (bed next to Kant's; told him the Slytherin secret, earlier than in the books), Ron (friendly at once because of the Malfoy door), Neville, Seamus, Dean. ฉัน / นาย. Fred and George want to meet Pym.

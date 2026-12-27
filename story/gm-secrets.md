@@ -41,3 +41,5 @@ Reading takes a clear look and some moments. He can be lied to like anyone. Neve
 - Toby Hadley: terrified the letter was a mistake; will be tempted to let Kant do his work.
 - Imogen Thorne: her family lost everything to a ward that failed; the ward-maker was Corwin Aldermere. If she learns Kant's blood before he tells her, it breaks something.
 - Sally-Anne Perks (Slytherin): something makes people lose hold of her, a little more every year; she thinks it is her own fault. Kant can hold on to her name because he can see the spell if he looks properly. In the books she is at the Sorting and gone by fifth year. Why she disappears is ours to tell, and Kant's to prevent.
+- Scabbers is Pettigrew (T13): Pym knows it is not a rat. Kant has not looked at it properly; living things are a blur to him in year 1, so a look gives only 'something is off'. If he works it out early, let the canon change honestly.
+- 'The last child with his eyes' at the Hat = Elinor, Ravenclaw.
