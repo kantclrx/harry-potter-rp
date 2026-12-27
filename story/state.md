@@ -1,6 +1,6 @@
-# State (after turn 19)
-- **Now:** Thu 5 Sept 1991, about 20:15, McGonagall's study, first floor, door shut, two cups of tea. The hiding spell at home was wound to last until Christmas; an owl gets through if his knot is on the envelope.
-- **PAUSED at:** McGonagall has seen the thread cuts on his 4 fingers. She forgot a pupil she had called to the Hat herself, remembered her over the soup last night, and knows that somebody did that to a child in her school and somebody else undid it. She has poured him tea and waits. What does he tell her? (Canon next: Fri 6 Sept Potions with Slytherin, Hagrid's tea.)
+# State (after turn 20)
+- **Now:** Thu 5 Sept 1991, about 20:30, McGonagall's study, first floor. The hiding spell at home was wound to last until Christmas; an owl gets through if his knot is on the envelope.
+- **PAUSED at:** he has just read the surname under his uncle's letter: Corwin ALDERMERE (แอลเดอร์เมียร์), so 'Marsh' was a lie; McGonagall realises that his mother had not told him. **Corwin comes to inspect the castle's wards on Wed 30 Oct and stays 2 nights** (governors' contract, every year). 55 days. (Canon next: Fri 6 Sept Potions with Slytherin, Hagrid's tea.)
 - **House: GRYFFINDOR** (his answer: go in and see, carefully). Head of House McGonagall. Password: Caput Draconis.
 - In August: read all 8 school books; mother told him about Hogwarts every night (she has not named her house or her real surname).
 - **Rule from McGonagall (T19): no wand on PEOPLE until he can turn one single match out of 100, ten times running.** Best so far: 4 matches. (He freed Sally-Anne the evening before the rule.) 'Your magic does what you want, not what you order.'
@@ -17,7 +17,7 @@
 | Who | What | Since |
 |---|---|---|
 | Mother (Elinor) | saw the tile hang over her head; has worked out that he has wound the spell for a year. She can hear the spell too | T2, 24 Jul 1991 |
-| McGonagall | recognised Elinor; heard the story except what Elinor saw; tells Dumbledore only; register says just 'Mrs Vale'. Has seen Kant turn all the small wood in the kitchen to needles with a nonsense word; the needle in his mother's hair would not turn back even for her. Compares it with Dumbledore as a boy. Does not know that he SEES spells | T7-T9, Aug 1991 |
+| McGonagall | EVERYTHING about his gift (he told her, T20): he sees how spells are built since he was 6; he freed Sally-Anne; the decoy wool; that Corwin tied the knot. Knows mother's story except what she saw. Tells Dumbledore only. Had not known Corwin did such things to a child. Not told: what he and Sally-Anne saw Quirrell do | T7-T20 |
 | Imogen Thorne | saw a door shut and lock without wand or hand; suspects him; saw him change the subject and takes that as half an answer; 'I have 7 years to ask' | T11-T12, 1 Sept 1991 |
 | Harry, Ron, Toby | he can tell when a spell is near ('I can more or less make it out'); counted: train door, trick step, tapestry | T16, 2 Sept 1991 |
 | Sally-Anne Perks | the same; knows there is a spell on her because he saw it | T16 |
@@ -29,8 +29,8 @@
 4. The school sent only an owl. Children of two Muggles get a teacher's visit, so somebody at Hogwarts knows there is magic in this house; how much is unknown. (GM: the Book shows one magical parent, no name. McGonagall noticed and told Dumbledore.)
 5. His first wand spell cleaned the whole shop and restored the gold sign no spell had fixed for generations; people in the street saw the sign, not who did it. McGonagall noticed it.
 6. Mother's wish: find at least one friend (she was so busy being good at school that she forgot to).
-7. McGonagall began a surname with 'แอล' and mother cut in with 'Vale'. Kant noticed it did not sound like Marsh.
-8. Imogen: her family's ward, promised never to fail, failed one night; the house was emptied and the things turned up in a dealer's shop. The ward-maker blamed the family for bad care. She has not named him (Kant did not ask).
+7. Mother's real maiden name is Aldermere; she lied to him ('Marsh'). Why? He has not asked her yet.
+8. Imogen: her family's ward, promised never to fail, failed one night; the house was emptied and the things turned up in a dealer's shop. The ward-maker blamed the family for bad care. She has not named him. Kant suspects it is his uncle, 'the best ward-maker in England' (T20); he has not told her.
 9. Draco Malfoy, called rude to his face and shut out by a door, will remember the name Vale. Goyle has 4 cat scratches.
 10. The Hat knows his family: 'eyes like these again, I thought the whole line was gone'. It will tell no one else; it told Kant that the last child with his eyes would read the door first and went to RAVENCLAW (he thinks of his mother, who never says her house). Flitwick dropped his goblet when he saw Kant; Dumbledore smiled at him.
 11. The forbidden door, 3rd floor right: simple lock (he could open it); something very large breathes behind it, smell of old meat. Kant and Sally-Anne alone saw Professor Quirrell stand there afterwards with his hand on the door, steady, no stammer: 'Not yet. There must be a way.' Harry and Ron did not see it. Quirrell got them out of trouble with Filch first.

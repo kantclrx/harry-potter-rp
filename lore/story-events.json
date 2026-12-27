@@ -108,5 +108,20 @@
 "weekday_in_book": null,
 "source": "our story",
 "via": "ours"
+},
+{
+"date": "1991-10-30",
+"end": "1991-11-01",
+"time": null,
+"precision": "exact",
+"place": "Hogwarts",
+"who": [
+"Corwin Aldermere"
+],
+"public": true,
+"text": "Yearly inspection of the castle's wards; the inspector stays two nights",
+"weekday_in_book": null,
+"source": "our story",
+"via": "ours"
 }
 ]
