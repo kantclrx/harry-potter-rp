@@ -138,5 +138,23 @@
 "weekday_in_book": null,
 "source": "our story",
 "via": "ours"
+},
+{
+"date": "1991-10-30",
+"end": null,
+"time": "09:00",
+"precision": "exact",
+"place": "Hogwarts",
+"who": [
+"Kant Vale",
+"Corwin Aldermere",
+"Quirinus Quirrell",
+"Severus Snape"
+],
+"public": true,
+"text": "Kant walks round the castle's wards with the inspector, Quirrell and Snape",
+"weekday_in_book": null,
+"source": "our story",
+"via": "ours"
 }
 ]
